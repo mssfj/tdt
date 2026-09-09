@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "version": "5.6",
+  "format": "UTF-8 text; no PDF",
+  "new_training_performed_for_document": false,
+  "test_reevaluated": false,
+  "records": 54,
+  "conditions": 18,
+  "new_experimental_runs": 45,
+  "historical_baseline_runs": 9,
+  "interval_rows": 135000,
+  "artifact_hashes_verified": 344,
+  "inherited_v551_sha256": "2c44b9ff9bddc6e2cb245c1969234d415a24b04347965e543382761964e164e2",
+  "output_sha256": "64997759f71954a5bfb9e020c6b46a0f67395323b0ecd8b11b3a046a82dfde2e",
+  "output_bytes": 312326,
+  "sources": {
+    "doc/TDT-v5.5.1_離散状態遷移学習理論.txt": "2c44b9ff9bddc6e2cb245c1969234d415a24b04347965e543382761964e164e2",
+    "tdt_mnist/results/e8-multifire-3000-20260909/artifacts_sha256.json": "0aef2b91fba90f8f56257898d5a5588ca3f195d5d6396a6a055962234f9c0f4b",
+    "tdt_mnist/results/e8-multifire-3000-20260909/per_seed.csv": "215809daece1db2b85a69d0dde917e3cce3f2912ea627a7f8bc07fcb1049d8d4",
+    "tdt_mnist/results/e8-multifire-3000-20260909/aggregate.csv": "4c22ceab5af40f5dd3c6639b460a1241a41b8adef517c1581eccc59fc784add2",
+    "tdt_mnist/results/e8-multifire-3000-20260909/interval_fires.csv": "8229cbd922a1ad83e59cd7102423dfa040cf5efa88a8a1645ce5a13158d1b409",
+    "tdt_mnist/results/e8-multifire-3000-20260909/paired_effects.csv": "a1833fea419e069d28e63c3f9d6f328b1253265f04e02cceb1331c211f974a00",
+    "tdt_mnist/results/e8-multifire-3000-20260909/paired_effects_vs_k8.csv": "f4ed562fcaa15853c90ddcf33f8ed81cf7e996e6793c640bbee5563c1b8a0778",
+    "tdt_mnist/results/e8-multifire-3000-20260909/audit.json": "11848d459ae45d5bbc2355c61c58581947632ff50811b2a8b1ade8649839ad3a",
+    "tdt_mnist/results/e8-multifire-3000-20260909/sources/train.py": "fdf2e23d12686827473539c2baa5e0d4752652cc5c1581161f6b16f44a60980e",
+    "tdt_mnist/results/e8-multifire-3000-20260909/sources/activation_quantization.py": "a4d5f9bc0d6734f00719534bdd6a3e1adaee8346638eb45175acf21151354638"
+  }
+}
