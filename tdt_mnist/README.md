@@ -1,5 +1,29 @@
 # TDT-DによるMNIST学習
 
+## E22: カウンタ保持のOracle再検証（2026-09-12）
+
+全リセット／未発火分保持／256区間保持／1024区間保持／完全保持の5方式、各seed0/1/2。
+E17a・K128・k32・Θ8・b128・3,000区間。各60監査区間で保持あり更新と今回の票だけの更新を独立4,096例で対比較する。
+全15run・45,000区間・900Oracle監査区間を完了。生票からの全区間再生監査と45状態の独立数値再検証は合格。
+保持効果の95% CIは全4方式で0をまたぎ、今回の3seedでは明確な優位を確定できない。
+結果: [E22報告](results/e22-counter-retention-20260912/README.md)、[比較図](results/e22-counter-retention-20260912/oracle_comparison.png)。
+計画: [E22_COUNTER_RETENTION_PROTOCOL.md](E22_COUNTER_RETENTION_PROTOCOL.md)。
+出力: [results/e22-counter-retention-20260912/](results/e22-counter-retention-20260912/)。
+完了はstatus.jsonのcompleteとaudit.jsonのpassedで確認する。
+
+
+## E21: v5.7条件のOracle再評価（2026-09-12）
+
+E21a–e: K128・b128・3,000区間、(k,Θ)=(32,8)/(16,8)/(32,12)/(32,14)/(32,16)、各seed0/1/2。
+独立4,096例を使い、各runの事前指定60区間で合法な単独更新と5通りの集合更新を評価する。
+Oracleは学習に介入しない。実行計画: [E21_ORACLE_PROTOCOL.md](E21_ORACLE_PROTOCOL.md)。
+結果・進捗: [results/e21-oracle-20260912-r3/](results/e21-oracle-20260912-r3/)。
+全15run・45,000区間・900Oracle監査区間を完了。全区間監査と45状態の独立数値再検証は合格。
+結果: [E21報告](results/e21-oracle-20260912-r3/README.md)、[比較図](results/e21-oracle-20260912-r3/oracle_comparison.png)。
+全5条件の平均Oracle損失変化は負、閾値12の95% CIは0をまたぐ。3seedの探索的評価。
+初回ディレクトリはOracleの数値照合失敗記録で、本学習を開始していない。
+
+
 `TDT-v4_離散状態遷移学習理論.pdf`の同期型edge evidence方式を試す実験です。
 学習対象は最初から最後まで3値重みで、逆伝播・STE・潜在浮動小数点重みは使いません。
 
