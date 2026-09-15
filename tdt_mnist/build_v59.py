@@ -13,7 +13,7 @@ from experiment_v59 import ROOT,HERE,dump
 from report_v59 import collect
 from plateau_v59 import curve,plateau,lineage
 
-LABELS={'ste_fixed':'backprop+STE／固定スケール','ste_dynamic':'backprop+STE／動的スケール','current':'現行C8 TDT','improved':'探索最良forward-only拡張','adjacent_improved':'隣接制約下の最良拡張'}
+LABELS={'ste_fixed':'backprop+STE／固定スケール','ste_dynamic':'backprop+STE／動的スケール','current':'現行C8 TDT（調整後）','improved':'探索最良forward-only拡張','adjacent_improved':'隣接制約下の最良拡張'}
 
 def read(path):return json.loads(path.read_text())
 def avg_sd(values,percent=False):
@@ -70,7 +70,7 @@ def main():
     lines.extend(['','seed0は設定探索に使用し、TDTでは選ばれたE28の結果を再利用する。E29でseed1/2を同じ段階的手順で実行する。seed0を新しい独立反復として数えない。',
     '', '## 6. E25–E27：初期探索',
     '各条件3,000区間、seed0。E25は現行C8則のK・b・閾値・同時更新数・batch・保持、E26は実数証拠・ridge推定・訓練guard・層別選択、E27は単独隣接辺を直接測定する方式を比較した。',
-    '直接辺方式は選択b座標それぞれの±隣接候補とstayを測定し、有益な候補を最大k個選ぶ。現行票蓄積則そのものではなく、離散forward-only学習の診断・改善方式として区別する。',
+    '直接辺方式は選択b座標それぞれの±隣接候補とstayを測定し、有益な候補を最大k個選ぶ。直接辺方式の候補数は2b+1で、設定ファイルに残るKとカウンタ閾値はこの方式では使わない。現行票蓄積則そのものではなく、離散forward-only学習の診断・改善方式として区別する。',
     'guardは学習集合から別に取ったbatchで集合更新の前後を逐次forward比較し、損失が減るときのみ適用する。独立診断集合やvalidationの値を更新採否へ戻さない。'])
     screen=[r for r in rows if r['experiment'] in ['E25','E26','E27']]
     lines.append(table([['条件','validation精度 %','validation損失','選択区間']]+[[r['id'],f'{100*r["validation_accuracy"]:.3f}',f'{r["validation_loss"]:.6f}',r['best_step']] for r in screen]))
@@ -79,7 +79,7 @@ def main():
     '', '## 7. E28：延長、追加介入、頭打ち判定',
     '有力経路を12,000区間へ延長し、スケール探索、Kとbatchの組合せ、更新数縮小、単独辺batch2048、回帰batch512を追加した。さらに少数座標・大batchのノイズ低減、S下限0.003/0.01、層別の独立Sを試した。',
     '停止基準は、連続する2つの6,000区間窓で、累積最良validation損失の相対改善が各0.2%未満、累積最高validation精度の改善が各0.1ポイント未満。少なくとも24,000区間まで延長し、改善が続く場合はさらに延長する。',
-    '現行C8、C8+guard、有力な直接辺系の経路をそれぞれ停止基準まで延長し、短期順位だけで最終到達点を決めない。',
+    '現行C8、C8+guard、有力な直接辺系の経路をそれぞれ停止基準まで延長し、短期順位だけで最終到達点を決めない。通常延長は24k→48k→96kまで倍増し、それ以後は12k刻みで確認する。96k以後の間隔はguard付き96kの進行中に変更した実行計画であり、初期から固定された評価時点ではない。停止基準自体は変えていない。',
     '通常延長が停止基準を満たしても更新数縮小を追加し、直接辺方式ではmin_gainを0へ下げた。改善が再開する場合はその経路も再び停止基準まで続けた。',
     '隣接制約下の最良経路の後に、各座標の他の2つの三値状態を測定するfull-state拡張を6000区間試した。b16/B8192/k1、min_gain0、訓練guard8192。±1間の直接反転を許す別のforward-only拡張であり、元の隣接制約を満たすTDTとは分ける。改善すれば再び停止基準まで延長する。',
     'さらに最良経路から、b4・学習50000例全件・k1・full-state・min_gain0・guardなしの6000区間を試した。復元抽出ではなく全学習集合を毎回使い、測定のmini-batch標本誤差を除く。候補BMMと通常forwardの数値差は残る。改善すれば停止基準まで延長する。',

@@ -40,9 +40,9 @@ def to_plateau(parent,label):
         s=summary(parent);end=s['end_step'];p=plateau(parent)
         records.append(dict(id=parent,**p))
         dump(ROOT/'plateau'/f'E28-{label}-decisions.json',records)
-        # Every finalist receives at least 24k, then doubles if still improving.
+        # At least 24k, double through 96k; then check fixed 12k extensions.
         if end>=24000 and p['passed']:break
-        target=24000 if end<24000 else end*2
+        target=24000 if end<24000 else (end*2 if end<96000 else end+12000)
         parent=child(parent,f'E28-final-{label}-{target//1000}k-s0',target-end)
     # A smaller update regime is checked even after ordinary extension stops.
     cfg=summary(parent)['config'];end=summary(parent)['end_step']
