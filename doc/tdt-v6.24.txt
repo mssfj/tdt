@@ -1,0 +1,6 @@
+TDT v6.24 — E74不採択・E75全状態変更実験（2026-09-20 UTC）
+同じ推論条件でBackprop+STEを上回る学習則という目標は未達。許可済み実験を継続、test0。
+E74のrms/raw/momentum各30秒はすべてCE選択モデルが親E71の97.64%、CE0.07637000694274902のままでfailed_short_screen。追加反復/長時間確認なし。結果アーカイブCRC/SHA256確認済み。
+E75を開始。親E71 seed0 best、B8192、radius0.01、reset。隣接変更対照rmsと、-1から+1/逆方向も直接候補にできるfull_rms/full_momentumを各30秒比較。入力/モデル/固定scale/三値重みは同じ。score*(new-old)で3到達先を評価し、最大32重みをnested変更。通常FP32選択と独立guardで採否。逆伝播/STE/潜在重みなし。
+fullstate_moment_engine.pyを作成。audit_fullstate_moment_cpu.pyの独立NumPy総当たり、ゼロ/tie、合法性/stay/変更数/直接符号変更確認がpassed。GPU audit_v60_e75.pyはE68の全16層有限差分監査を基本とし全状態候補の最大差2を許容する。E75_FULLSTATE_MOMENT_PROTOCOL.mdで開始前登録済み。
+実行session85510、ログ/tmp/tdt-e75.log、root tdt_mnist/results/e75-v60-20260920。report_v60_e75.pyで集計。対照より高精度/低CEかつ親+0.04pp以上/低CEなら最小CE候補を追加データ順seed1/2各30秒へ。独立モデルseedではない。現在未判定、凍結ソースを変更しない。次ターンで同じsessionの生存または終了を確認する。

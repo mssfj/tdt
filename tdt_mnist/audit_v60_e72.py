@@ -24,14 +24,17 @@ def audit(engines,select,guard,c,s,x,y,batch,full,out):
         for k,z2 in zip(KS,proposals):
             base=c[OFF[l]:OFF[l+1]];assert z2.dtype==torch.int8 and bool((z2.abs()<=1).all()) and bool(((z2-base).abs()<=1).all()) and int((z2!=base).sum())<=k
         assert bool(torch.isfinite(e.first).all()) and bool(torch.isfinite(e.second).all())
+        record=dict(layer=l,relative_l2=rel)
         if e.moment!='raw':
             g_used=e.preconditioned_gradient if hasattr(e,'preconditioned_gradient') else e.gradient
             assert torch.allclose(e.first,g_used*.1,atol=1e-8,rtol=1e-6)
+            assert torch.allclose(e.second,g_used.square()*.01,atol=1e-8,rtol=1e-6)
             if hasattr(e,'metric'):
                 shaped=e.preconditioned_gradient.view_as(m[l]);raw=e.gradient.view_as(m[l])
                 residual=float((shaped@e.metric-raw).norm()/raw.norm().clamp_min(1e-12));assert residual<1e-3
-                assert float((shaped*raw).sum())>=-1e-9
-        e.reset_statistics();records.append(dict(layer=l,relative_l2=rel))
+                alignment=float((shaped*raw).sum());assert alignment>=-1e-9
+                record.update(metric_relative_residual=residual,direction_inner_product=alignment)
+        e.reset_statistics();records.append(record)
     ref=float(F.cross_entropy(model_forward(xx,m,'relu'),yy))
     for ev in [select,guard]:
         losses=ev.losses(c,s,None,None,x,y,np.tile(np.arange(batch),(ev.p,1)));assert np.max(abs(losses-ref))<1e-6

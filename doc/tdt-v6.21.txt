@@ -1,0 +1,5 @@
+TDT v6.21 — E72不採択・E73短時間比較開始（2026-09-20 UTC）
+目的はMATCHED_STE_LEARNING_RULE_PROTOCOL.mdどおり。同じ推論条件でBackprop+STE超え。未達。許可済み実験を継続。
+E72追加seed完了。対照rms→補正metric1：seed1 93.22→93.04%、CE0.2265319172→0.2349692577。seed2 93.38→93.82%、CE0.2126364033→0.2152250309。両seedで精度/CE改善という条件を満たさず、failed_short_replication。長時間確認せず、test0。FINAL_DECISION.jsonとdoc/TDT-v6.0_E72_入力感度補正.md参照。アーカイブCRC/SHA256検証済み。
+E73はE71 seed0最良モデル97.64%を共通親としてB8192・統計reset・半径0.01対照、0.002/0.005/0.02候補の各30秒比較。全条件同じ親とデータ順。E73_LATE_RADIUS_PROTOCOL.mdに選択/追加データ順確認基準を事前登録。audit_v60_e68.pyの半径可変・全16層監査を再利用。GPU稼働session1171、ログ/tmp/tdt-e73.log。root tdt_mnist/results/e73-v60-20260920。数値監査中を含め未完なら再起動せず同じsessionを確認する。
+合格は対照より高精度/低CEかつ親+0.04pp/低CE。複数なら最小CEを選択。候補だけ対照とデータ順seed1/2各30秒へ。これは独立モデルseedでない。次ターンでsession1171とsummary/FINISHEDを確認し結果を判定する。

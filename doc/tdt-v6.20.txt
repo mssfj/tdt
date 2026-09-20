@@ -1,0 +1,15 @@
+TDT v6.20 — E71確定・E72追加seed確認中（2026-09-20 UTC）
+
+目的は9×10入力・99954三値重み・16層・固定scale・A8など同じ推論条件でBackprop+STEを上回る学習則の開発。逆伝播/STE/潜在連続重みを候補方式で使わない。短時間探索→有望候補のみ長時間。testは凍結後。
+
+E71はseed0で固定plateau条件に達し終了。学習3765.1317403898574秒、CE最良validation97.64%、CE0.07637000694274902、best step58003。対照STE seed0の98.10%に未達。残り長時間seed省略、未採択、test0。FINAL_STATUS.jsonを確認済み。アーカイブdoc/TDT-v6.0_E71_実験データ.zipは39ファイル、CRC/SHA256確認済み。学習曲線・確定報告・凍結ソースを含む。
+
+E72は入力二次モーメントHによる感度D=G H^-1補正。E72_INPUT_METRIC_PROTOCOL.mdに事前登録。原初期化・ReLU・B128・各30秒。CPU監査と全16層GPU有限差分/候補/補正方程式監査を通過したseed0比較：
+RMS対照: 93.34%, CE0.22055102767944335。
+補正lambda0.1: 92.72%, CE0.27572821044921875。
+補正lambda1.0: 93.98%, CE0.21735810012817383。
+CE最小checkpointでの値。lambda1.0が対照+0.30ppかつ低CEを満たすので選択。SELECTION.json保存済み。
+
+現在seed1/2で対照rmsと候補metric1を各30秒ずつ逐次実行中。exec session78401。ログ/tmp/tdt-e72-s1.log、/tmp/tdt-e72-s2.log。root tdt_mnist/results/e72-v60-20260920。train_v60_e72.pyのFINISHED-s{seed}.jsonとsummary.jsonを確認する。両追加seedで精度かつCE改善した場合のみ次段階へ。未確認の段階で採択や再現成功と報告しない。test0。
+
+E72開始前に、開始ゲートをファイル保存より前に移動し、GPU監査にsecond moment初回一致チェックと補正残差/内積の数値保存を追加した。学習則は変更していない。現在の凍結ソースを変更しない。次ターンはsession78401の生存/終了を確認して確定結果を集計する。

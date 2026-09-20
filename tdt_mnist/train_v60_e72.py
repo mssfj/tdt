@@ -1,4 +1,4 @@
-"""E43 short proposal-engine learning screen, enabled after numerical preflight."""
+"""E72 short input-metric proposal screen, gated on E71 failure and preflight."""
 import gc,json,time,csv
 from pathlib import Path
 import numpy as np
@@ -58,6 +58,8 @@ def train(mode,data,seed=0):
 def main():
     import argparse,ast,hashlib
     parser=argparse.ArgumentParser();parser.add_argument('--seed',type=int,default=0);parser.add_argument('--modes',nargs='+',default=['rms','metric01','metric1']);args=parser.parse_args()
+    assert json.loads((HERE/'results/e71-v60-20260920/FINAL_STATUS.json').read_text())['status']=='failed_matched_ste_seed'
+    assert json.loads((HERE/'input_metric_cpu_audit.json').read_text())['passed']
     src=ROOT/'sources';src.mkdir(parents=True,exist_ok=True)
     todo=[Path(__file__).stem,'audit_v60_e61'];seen=set()
     while todo:
@@ -74,8 +76,6 @@ def main():
         q=src/name
         if q.exists():assert q.read_bytes()==(HERE/name).read_bytes()
         else:q.write_bytes((HERE/name).read_bytes())
-    assert json.loads((HERE/'results/e71-v60-20260920/FINAL_STATUS.json').read_text())['status']=='failed_matched_ste_seed'
-    assert json.loads((HERE/'input_metric_cpu_audit.json').read_text())['passed']
     setup(args.seed);started=time.perf_counter();data=datasets();sync();dump(ROOT/f'data-s{args.seed}.json',dict(seconds=time.perf_counter()-started))
     for mode in args.modes:train(mode,data,args.seed)
     dump(ROOT/f'FINISHED-s{args.seed}.json',dict(status='complete',modes=args.modes,seconds_per_run=30,test_evaluations=0))

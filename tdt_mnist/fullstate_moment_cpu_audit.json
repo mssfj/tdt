@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "independent_numpy_oracle": true,
+  "cases": [
+    {
+      "case": 0,
+      "passed": true,
+      "sign_flips": 51
+    },
+    {
+      "case": 1,
+      "passed": true,
+      "sign_flips": 0
+    },
+    {
+      "case": 2,
+      "passed": true,
+      "sign_flips": 63
+    }
+  ]
+}
