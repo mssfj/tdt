@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "numpy_oracle": true,
+  "rms_special_case": true,
+  "rows": [
+    {
+      "case": 0,
+      "power": 0.25,
+      "passed": true
+    },
+    {
+      "case": 0,
+      "power": 0.375,
+      "passed": true
+    },
+    {
+      "case": 0,
+      "power": 0.5,
+      "passed": true
+    },
+    {
+      "case": 1,
+      "power": 0.25,
+      "passed": true
+    },
+    {
+      "case": 1,
+      "power": 0.375,
+      "passed": true
+    },
+    {
+      "case": 1,
+      "power": 0.5,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "power": 0.25,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "power": 0.375,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "power": 0.5,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+TDT v6.25 — E75不採択・E76後半直接辺比較開始（2026-09-20 UTC）
+目的は同じ推論条件でBackprop+STEを上回る学習則。目標未達、test0。許可済み実験を継続。
+E75のrms/full_rms/full_momentumはすべてCE最小checkpointが親E71の97.64%、CE0.07637000694274902。FINAL_DECISION.jsonはfailed_short_screen。追加seed/長時間実験なし。report_v60_e75.pyとdoc/TDT-v6.0_E75_三値全状態変更.mdに確定結果保存済み。E75アーカイブは未作成（次回以降に保存）。
+E76はE71 seed0 bestを共通親に各30秒。rms有限差分対照に対し、既存DirectEngineによるdirect_adj/direct_fullの個別三値変更損失差で提案する複合方式を比較。B8192、64重み抽出、nested最大32、通常FP32選択/独立guard。min_gain1e-5。提案suffixは安定コード積の近似であり通常FP32と完全同一ではない。直接辺アルゴリズム自体を新規発明とは主張しない。
+E76_LATE_DIRECT_PROTOCOL.mdに事前登録。直接辺の監査audit_v60_e76.pyは既存E61を全16層へ拡張し、各4重み×2方向のscalar/vector損失差1e-6未満、全層共有pool/合法性/FP32採否を確認。対照はE68有限差分監査。
+実行session86004、ログ/tmp/tdt-e76.log、root tdt_mnist/results/e76-v60-20260920。report_v60_e76.pyで集計・選択。対照より高精度/低CEかつ親+0.04pp以上/低CEなら最小CE候補だけ追加データ順seed1/2各30秒へ。独立モデルseedではない。現在未判定、凍結ソースを変更しない。次ターンでは同じsessionの稼働/終了を確認し、再起動しない。

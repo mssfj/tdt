@@ -1,0 +1,6 @@
+TDT v6.26 — E76不採択・E77初期正規化指数比較（2026-09-20 UTC）
+目標は同じ推論条件でBackprop+STEを上回る学習則。未達。test0。許可済み実験継続。
+E76はrms/direct_adj/direct_fullの各30秒すべてCE選択モデルがE71親97.64%/CE0.07637000694274902。failed_short_screen、追加反復/長時間なし。E75アーカイブは今回53ファイルでCRC/SHA256検証済み。E76アーカイブは未作成。
+E77は原初期化からの短時間比較に戻る。9×10/99954三値/16層/ReLU/A8/固定scale、B128/radius0.05、各30秒。標準RMSはscore=mhat/(vhat^0.5+1e-8)、候補power025/power0375は指数0.25/0.375で感度の大きさを一部残す仮説。一次/二次betaと隣接nested32・通常FP32採否は共通。E77_FRACTIONAL_MOMENT_PROTOCOL.mdに開始前登録。
+fractional_moment_engine.py、audit_fractional_moment_cpu.pyを作成。CPU独立NumPy順位付け、ゼロ/tie、合法性、指数0.5の既存RMS候補一致を9ケースで確認済み。audit_v60_e77.pyは全16層感度scalar/vector1%未満、共有pool、初回一次/二次統計、合法性、FP32採否を監査する。
+現在session87679、ログ/tmp/tdt-e77.log、root tdt_mnist/results/e77-v60-20260920。report_v60_e77.pyで集計/事前登録選択を行う。seed0で対照+0.30ppかつ低CEを満たす候補の最小CEを選択し、追加初期化seed1/2各30秒で対照と比較。両方高精度/低CEが必要。現在未判定。凍結ソースを変更しない。
