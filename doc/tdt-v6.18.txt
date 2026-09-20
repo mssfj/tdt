@@ -1,0 +1,8 @@
+# TDT-v6.18 E70通過、E71最終確認開始
+目標同条件STE精度超え、goal active/未達。包括許可済み処理の再確認不要。最新の停止/比較ルールを変えず継続。
+E70完了：同一E67R2 seed0 bestからの再標本化確認。追加stream1対照96.94/候補97.14%、stream2対照97.04/候補97.14%。CEも両方改善、親97.04%以上なので事前条件通過。E68選択に使ったstream0は対照97.04/候補97.16%。すべて同じ親codes/scales一致確認。独立モデルseed再現性ではない。test0。
+E71最終確認開始：原初期化から0〜30秒B128/r0.05、30秒でresetしB512/r0.05、900秒でresetしてB8192/r0.01。ReLU・9x10・99954三値重み・16層・A8・固定scale、全座標FD感度一次0.9/二次0.99の正規化、隣接nested32上限、独立guard。学習率的連続潜在重み/STE/BPなし。E67のbestを学習に持ち込まない（数値監査でのみ使用）。
+各seed最大7200秒、1500秒以上かつ最終段階600秒以上経過後、過去600秒best CE相対改善0.001未満なら停滞停止。CE最小checkpoint、validation30秒ごとと境界。途中graph構築/保存/評価は学習時計内、初期準備・監査・データ別記。seed0 STE98.10%未達なら残り長時間省略。全3seed通過しても追加seed3/4/5と凍結後test比較が必要。
+コードtrain_v60_e71.py、E71_FINAL_PROTOCOL.md。既存E67R2から後半スケジュールと半径を追加しtrain/buildの実signatureとAST上の呼出し引数を突合検証。mainはE70 RESAMPLING_STATUS.passedを必須とする。snapshotsにE70判定を凍結。使用batch/radius各組で全16層数値監査。B128監査通過を確認、残り監査/学習は実行中。
+results/e71-v60-20260920、/tmp/tdt-e71.log、session70903。再開時はプロセス/summary/FINAL_STATUSを確認し、観測タイムアウトだけで再起動しない。
+E68/E69（path修正版R2含む）/E70をdoc/TDT-v6.0_E68-E70_実験データ.zipへ検証付き保存。STE対照s0bestと直接辺s0bestとE67R2親bestも診断再現用に収録。E71は進行中で未ZIP。E48-E59のZIP化未処理だが元保存。過去の失敗判定を変更していない。commit/pushなし。

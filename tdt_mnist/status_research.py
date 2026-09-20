@@ -2,7 +2,7 @@
 from pathlib import Path
 import json
 h=Path(__file__).resolve().parent
-for eid in [66,67,'67r2']:
+for eid in [70,71]:
  r=h/f'results/e{eid}-v60-20260920';print(f'E{eid}')
  for branch in ['screen','trajectories']:
   for d in sorted((r/branch).glob('*')):

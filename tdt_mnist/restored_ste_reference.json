@@ -1,0 +1,29 @@
+{
+  "source": "/root/tdt/doc/TDT-v5.9_\u5b9f\u9a13\u30c7\u30fc\u30bf.zip",
+  "files": [
+    {
+      "path": "tdt_mnist/results/e23-e30-v59-20260915/runs/E24-fixed-s0/best.pt",
+      "sha256": "10554b8e9fc71da7941d784a1670966a6a8b7588093dd2fd632a6a4ef554c4b2"
+    },
+    {
+      "path": "tdt_mnist/results/e23-e30-v59-20260915/runs/E24-fixed-s0/summary.json",
+      "sha256": "0c4d71755d04406b84169159f8e093f55a4984df16c6b18a30910fe174ad41c1"
+    },
+    {
+      "path": "tdt_mnist/results/e23-e30-v59-20260915/runs/E24-fixed-s1/best.pt",
+      "sha256": "74054ae86160c121a92394f484fef6c625d90dc8be31f49b91f72453efc16b47"
+    },
+    {
+      "path": "tdt_mnist/results/e23-e30-v59-20260915/runs/E24-fixed-s1/summary.json",
+      "sha256": "ba35bb01cb8cefe804aee42c832276e9ebd994f06131863eb46ec13812df35c9"
+    },
+    {
+      "path": "tdt_mnist/results/e23-e30-v59-20260915/runs/E24-fixed-s2/best.pt",
+      "sha256": "615c6887826cf406873264bd8c947c447fbf4b487e498d4f2333102c9718d68c"
+    },
+    {
+      "path": "tdt_mnist/results/e23-e30-v59-20260915/runs/E24-fixed-s2/summary.json",
+      "sha256": "951367a9bbbe11dc93d99ed79a17f61f9fdd26cf2cf386238ffcbecd3df550c3"
+    }
+  ]
+}

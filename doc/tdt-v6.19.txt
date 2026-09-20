@@ -1,0 +1,8 @@
+# TDT-v6.19 E71後半継続、次候補準備
+研究目標同条件STE超え、goal active/未達。許可済み処理は確認不要。E71は実行中、条件を変更していない。
+E71：900秒の予定どおり大batch8192/radius0.01へ切替（graph再構築完了時計911.14秒）。1231秒時点のCE選択モデル97.22%、CE0.088807051、対応STE98.10%未達。session70903、/tmp/tdt-e71.log、results/e71-v60-20260920。report_v60_e71.pyはbest.ptを検証して報告更新、plot_v60_e71.pyはE67R2とE71のCE選択曲線を描画。観測タイムアウトを停止とみなさず実プロセス/summaryを確認する。
+保存initial checkpointのcodes/scalesがinitial(0)と完全一致、統計ゼロ、requires_gradFalse、凍結sources全hash一致をinitial_and_source_audit.jsonで確認。数値監査も全batch/radiusで通過。ユーザーの「感度とは？」に、各層出力の順方向有限差分、局所入力との積、RMS統計、実候補のCE/guard選択、三値維持・BP/STEなしを説明済み。doc/TDT-v6.0_E71_学習則と感度.md。
+未整理だったE48-E59をpackage_v60_e48_e59.pyでZIP化、280原ファイル・47checkpoint、int8三値99954/有限正scale16とZIP/hashを検証。先行E46親等はE42-E47ZIP併用と明示。
+次候補E72は準備のみ。E71がfailed_matched_ste_seedで終了した場合だけ実行可能にする。入力二次モーメントC=X^T X/B、H=C+lambda*mean(diagC)Iを用いD=G H^{-1}で感度を補正しRMS統計へ。lambda0.1/1.0と通常RMS対照、各原初期化30秒。推論モデルは変更せずCは補正だけに使用。input_metric_moment_engine.py、audit_input_metric_cpu.py、input_metric_cpu_audit.json、audit_v60_e72.py、train_v60_e72.py、E72_INPUT_METRIC_PROTOCOL.md。CPU独立倍精度参照/残差1e-4を確認。GPU監査/学習は未実施、最終確認と同時に実行しない。
+原論文の要旨を読んだDLP/FFzeroと独自仮説の区別をFORWARD_ONLY_RESEARCH_NOTES.mdへ記録。今回条件での性能の証拠や保証には使わない。実行中方式の変更根拠にも使っていない。
+E71まだ未ZIP（実行中）。E68-E70、E67/R2、E66、E64-E65、E61-E63、E48-E59等の完了アーカイブは検証済み。commit/pushなし。
