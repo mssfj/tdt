@@ -1,0 +1,10 @@
+# TDT-v6.13 感度正規化の短時間改善を再現
+目的・許可はMATCHED_STE_LEARNING_RULE_PROTOCOL.md/EXPERIMENT_AUTHORIZATION.mdを維持。goal active、STE最終精度超え未達。ユーザーは許可済み処理の確認不要と明示。新たな承認を会話で求めず目的内実験を進める。
+E64：ReLU・9x10・99954三値重み・16層・A8・固定scale、原初期化30秒。全出力座標の対称有限差分感度を一次beta0.9、二次beta0.99で蓄積して正規化、バイアス補正。統計は順位付けだけに使い潜在重みとしてforwardに使わない。隣接nested0/1/2/4/8/16/32、選択と独立guardは通常FP32。逆伝播なし。
+seed0 direct89.52/raw87.38/momentum91.18/rms93.30%。事前条件でrms選択。
+seed0 direct89.52% vs rms93.30%, 差+3.78ポイント、CE 0.380018→0.227552。
+seed1 direct90.24% vs rms93.18%, 差+2.94ポイント、CE 0.373100→0.222048。
+seed2 direct89.34% vs rms93.26%, 差+3.92ポイント、CE 0.379454→0.213227。
+全3seedで精度・CE改善、初期codes/scales完全一致。全16層scalar/vector有限差分感度誤差1%未満・graph/pool・合法性・採否の監査通過。初期学習改善であり最終採択ではない。test0。
+E65実行中：E64 rms各seed last30秒を共通親、B512、追加30秒、direct/rms_reset/rms_carryをseed0比較。統計リセットと引継ぎの差を分離。監査後carryだけ親statisticsを完全復元。rms候補がdirectより+0.30ポイントかつ低CEなら最小CE1候補とdirectを追加seed1/2各30秒。再開時/tmp/tdt-e65.logとresults/e65-v60-20260920/summaryを確認し重複実行しない。
+E65のtrain/report/事前プロトコルは保存済み。mainはE64 REPLICATION_STATUS.passedを必須にする。学習実行セッション22582。E61〜E63はZIPとhash保存/検証済み、E64は未ZIP（元データ凍結sources保持）。E48〜E59も未ZIPだが元データ保持。過去判定変更なし。commit/pushなし。

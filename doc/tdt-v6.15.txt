@@ -1,0 +1,11 @@
+# TDT-v6.15 E67最終精度確認開始
+goal active。目的：同条件Backprop+STEを上回る精度、逆伝播/STE/潜在連続重みなし。ReLU・9x10・99954三値重み・16層・A8・固定scale。全目的内実験/ファイル保存/途中確認許可済み、再確認不要。
+E66完了：後半バッチ拡大と統計リセットの交差比較。seed0 B512carry95.74、B512reset96.10、B2048carry96.22、B2048reset96.18%。CE選択でB2048carryを候補にしたが、追加seed1は95.64→95.90%、seed2は95.76→95.68%。全seed CE改善でもseed2精度低下で既定条件未達。B2048拡大は不採用、B512継続へ戻す。FINAL_DECISION.jsonに凍結。結果に合わせて条件を緩めない。
+E64初期とE65途中の全3seed改善を根拠に、RMS正規化感度蓄積方式の最終精度確認E67を開始。原初期化、0〜30秒B128、30秒で統計リセットしてB512、その後B512継続。全座標対称有限差分半径0.05RMS(下限0.1)、一次beta0.9/二次beta0.99、バイアス補正/epsilon1e-8。合法隣接辺を上位nested0/1/2/4/8/16/32で評価し通常FP32選択・独立guard。
+最大3600秒/seed、validation30秒ごとと境界、CE最小checkpoint選択（1e-7）。900秒以上かつ最終段階開始から600秒経過後、過去600秒のbest CE相対改善0.001未満なら停滞停止。途中の停止規則変更なし。初期準備/監査/データ費用別記、途中のgraph構築・validation・保存は学習時計に含む。
+seed0から順次、対応STE validation98.10/98.50/98.30%を上回らなければ残り長時間省略。全3seed通過でも採択ではなく追加seed3/4/5の同条件STE比較と凍結後test確認が必要。最終test平均のSTE超えを必須、99%は追加希望目標として別判定。詳細E67_FINAL_PROTOCOL.md。
+train_v60_e67.py、results/e67-v60-20260920、/tmp/tdt-e67.log。実行session18760。監査は使用batch128/512の全16層、既存E65途中checkpointを検査にだけ使用し学習は原初期化から。起動前にAST構文確認。E66最終decisionもsourcesへ凍結。再開時にはプロセス/summary/FINAL_STATUSを確認し、タイムアウトだけで再起動しない。
+status_research.pyはE65/E66/E67の正式CE選択結果と、長時間実験の観測途中値を区別して表示。現在まだE67結果未確認。E64-E65全データZIP検証済み、E66未ZIP（元保存）、E61-E63ZIP検証済み。E48-E59未ZIPは継続課題。commit/pushなし。
+
+追記：E67初版はpreflight通過後、mainからtrainへstagesを渡し忘れTypeError。学習開始前、更新0。FAILED_BEFORE_TRAINING.json/failure.logと元sourcesを保存。
+E67R2はその引数漏れのみ修正（root/snapshot識別を別版へ変更）。実関数signatureとmainの呼出し引数をASTで突合して検証。train_v60_e67r2.py、E67R2_LAUNCH_FIX.md、results/e67r2-v60-20260920、/tmp/tdt-e67r2.log、session94728。元のE67は再起動しない。R2学習/停止/採択条件は同じ。status_research.pyはR2も表示する。

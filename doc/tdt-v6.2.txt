@@ -1,0 +1,41 @@
+# TDT-v6.2 E38完了・再開記録
+更新日：2026-09-20 UTC
+
+目的：三値重み・逆伝播なし学習で、約10万重み・16層のbackprop+STEとの精度・計算費差を縮める。背景はtdt-v6.0.txt、E35/E36/E37aはtdt-v6.1.txt参照。
+今回のユーザー指示：「『出力層だけk1』を初期・途中状態でも確認する実験を行ってください」。E38として計画を固定して実施し、全run・全診断が完了した。
+
+## 実施
+元のE34途中checkpointがないため、新しい基準全層k8の状態取得を3seed×120秒実行。提案B128・16方向・半径0.05・別train guard B128、16層循環。新しいscheduler seed680000+seed。初期/30秒/120秒の9checkpointをstates/に保存し、旧E34の再現とは扱わない。
+両方策は出力層だけ異なるため、各状態で出力層のk1/k8を同じ提案順位で比較。3seed×3状態×32反復=288条件、k1/k8×guard B128/B512で1152比較。
+提案とguardは非重複。diagnosticは全5000例（利用歴あり）を使用し、候補・guardへ戻さない。反復を独立学習seedとして数えない。公式test評価0回。
+GPU RTX5060 Ti、PyTorch2.12.0a0+0291f960b6.nv26.04.48445190、FP32 IEEE。状態取得ループ合計360.56秒、診断283.55秒。Graph準備・データ準備は別。
+
+## 結果
+主比較guard B128、出力層のguard後診断損失差（変更後−変更前、負が改善、不採用0）：
+状態 | k1の3seed平均 | k8の3seed平均 | k1が有利なseed数
+初期 | -0.0320070 | -0.1290917 | 0/3
+30秒 | -0.0001583 | +0.0006746 | 3/3
+120秒 | -0.0001581 | +0.0006475 | 3/3
+初期はk8有利、途中はk1有利という状態依存性を確認した。同じguard数なら計上した提案・guard費用は等しい（FLOPsや実学習費用等価の主張ではない）。
+副比較B512では30秒は3seedともk1有利だが、120秒はseed0がk8有利。guard増大とk1の組合せが常に優れるとは言えない。
+基準方式120秒時点のvalidation精度はseed0/1/2=88.56/88.08/88.80%。出力層k1の継続学習精度ではない。
+
+## 結論と次候補
+「初期から出力層k1を固定」は支持されない。
+「初期はk8、途中から出力層のみk1へ切り替える」を次の学習比較候補とする。
+30秒が最適な切替時刻と証明したわけではない。基準方式の軌道上での単発診断であり、新方策自身の軌道、最終精度、収束、C8優位は未検証。
+次のE39案（未登録・未実施）：同じ初期seedから基準全層k8と固定時点で出力層のみk1へ切り替える方式を短時間学習で比較し、validation損失・精度・実時間・提案仕事量を評価。設定はtestで選ばない。今回の結果だけで長時間の改善を断定しない。
+
+## 保存・監査
+計画：tdt_mnist/E38_INITIAL_INTERMEDIATE_PROTOCOL.md
+実行：python -B tdt_mnist/experiment_v60_e38.py
+集計：python -B tdt_mnist/report_v60_e38.py
+結果root：tdt_mnist/results/e38-v60-20260920/
+states/s{0,1,2}/initial.pt、budget-30.pt、budget-120.pt（全9個）。states/はruns/除外規則の対象外。
+diagnostics/*.json（288個）、audits/*.json（9個）、summary.json、decision.json、by-stage-seed-guard.csv、manifest.json、FINISHED.json、sources/。
+Graph/eager全seed全16層一致、学習中の隣接三値制約、全層suffix再構成、9状態validation損失再評価、診断前後の元モデル・checkpoint不変、隠れ層方策同一、提案とguardの非重複を確認。
+報告：doc/TDT-v6.0_E38_初期途中確認.md
+配布ZIP：doc/TDT-v6.0_E38_実験データ.zip（9checkpoint・コード・計画・全診断を含む）、同名.zip.sha256。
+パッケージ作成：python -B tdt_mnist/package_v60_e38.py（既存ZIPは上書きしない）。
+既存結果の変更なし。source照合があるため実験コード変更後に同じ出力先へ再実行しない。取得途中runは自動再開せず明示停止する設計。今回は全run完了、実行キューなし。
+commit/pushは実施していない。E35以降の未コミットファイルを保持する。

@@ -1,0 +1,53 @@
+{
+  "source": "v5.9 final_selection/all_runs and publication ZIP",
+  "rows": [
+    {
+      "id": "E28-final-improved-refined-114000-s0",
+      "seed": "0",
+      "validation_accuracy": "0.9704",
+      "validation_loss": "0.10044750690460205",
+      "test_accuracy": "0.9683",
+      "lineage_seconds": "10316.478592332453"
+    },
+    {
+      "id": "E28-fullbatch-156000-s0",
+      "seed": "0",
+      "validation_accuracy": "0.9724",
+      "validation_loss": "0.09243121242523193",
+      "test_accuracy": "0.9706",
+      "lineage_seconds": "16544.474635340273"
+    },
+    {
+      "id": "E29-improved-p07-s1",
+      "seed": "1",
+      "validation_accuracy": "0.9688",
+      "validation_loss": "0.10152319393157959",
+      "test_accuracy": "0.9699",
+      "lineage_seconds": "10314.263001549989"
+    },
+    {
+      "id": "E29-improved-p07-s2",
+      "seed": "2",
+      "validation_accuracy": "0.9708",
+      "validation_loss": "0.1036004934310913",
+      "test_accuracy": "0.9696",
+      "lineage_seconds": "10314.544309571385"
+    },
+    {
+      "id": "E29-improved-p11-s1",
+      "seed": "1",
+      "validation_accuracy": "0.9742",
+      "validation_loss": "0.09070432109832764",
+      "test_accuracy": "0.9738",
+      "lineage_seconds": "16542.943383589387"
+    },
+    {
+      "id": "E29-improved-p11-s2",
+      "seed": "2",
+      "validation_accuracy": "0.975",
+      "validation_loss": "0.09231357364654541",
+      "test_accuracy": "0.9719",
+      "lineage_seconds": "16542.622347548604"
+    }
+  ]
+}

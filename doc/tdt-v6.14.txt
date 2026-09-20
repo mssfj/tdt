@@ -1,0 +1,8 @@
+# TDT-v6.14 感度蓄積の途中改善も再現
+目標は同条件Backprop+STE精度超え、goal active/未達。ユーザーの包括許可あり、確認不要で目的内実験を継続。推論条件ReLU・9x10・99954三値重み・16層・A8・固定scale。統計は順位付けだけでforwardの潜在重みではない。
+E65完了：E64 rms各seed last30秒の共通親からB512追加30秒。seed0 direct93.72/rms_reset95.74/rms_carry95.22%。CE最小でrms_reset選択。
+追加seed1 direct93.48 vs reset95.60、seed2 direct93.78 vsreset95.24%。全3seedでCE/accuracy改善。原初期化から概算学習60秒（各段階の準備/監査別）。対応親codes/scales完全一致確認、数値監査通過。短時間改善であり最終採択/STE超え未達。test0。
+seed1 direct終端93.38%を一度進捗に使ったが、正式なCE選択値93.48%に訂正済み。
+E66実行中：E65 rms_reset seed0 last（原初期化から60秒）を共通親とし、b512_carry/b512_reset/b2048_carry/b2048_reset各追加30秒。バッチと統計リセットの交差比較。基準b512_carryを+0.20ポイントかつ低CEで上回る候補の最小CEを選択し追加seed1/2で確認。未通過ならB512継続維持、優位は主張しない。各条件で監査後に統計を完全復元/ゼロ化。E66_BATCH_MOMENT_PROTOCOL.md、train/report_v60_e66.py。/tmp/tdt-e66.log、results/e66-v60-20260920、実行セッション93336。
+初期E64と途中E65の再現により最終精度確認に値する候補となった。E66結果と必要な追加seedを確認した後に手順・停止条件・予算を凍結し、原初期化から長時間最終確認へ進む。まだ最終プロトコルは未登録・長時間実験未開始。STE対照validationseed0/1/2=98.10/98.50/98.30%。最終testは候補凍結と複数seed確認の後のみ。
+E64/E65の全結果をdoc/TDT-v6.0_E64-E65_実験データ.zipへ検証付き保存。E66は進行中で未収録。E61-E63zip検証済み。E48-E59のZIP化未処理、元データ保持。過去結果/判定を変更していない。commit/pushなし。

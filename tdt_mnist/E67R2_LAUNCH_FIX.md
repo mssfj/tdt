@@ -1,0 +1,3 @@
+# E67R2 起動引数修正
+E67は使用batch128/512の数値監査後、mainからtrainへstagesを渡していないTypeErrorで停止。学習は開始しておらず重み更新0。元sources、preflight、ログ、FAILED_BEFORE_TRAINING.jsonを保持する。
+R2は呼出しにstagesを追加し結果rootを分ける。学習則・原初期化・段階・乱数・評価/停止/比較条件はE67_FINAL_PROTOCOL.mdから変更しない。再実行前に実関数signatureとAST上のmain内呼出しの引数が一致することを検査する。

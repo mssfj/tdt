@@ -1,0 +1,8 @@
+# TDT-v6.9 E60 解像度比較完了
+更新日：2026-09-20 UTC
+99%目標・backpropなし・三値・要因分離・短時間探索/長時間最終確認の方針はv6.8とACCURACY99_ATTRIBUTION_PROTOCOL.mdを維持。
+E60はSiLU・隣接直接辺64・B128・独立guard・16層幅81を固定し、各原初期化seed0から30秒。native 9x10/90入力99954重み、low784は9x10→nearest28x28、mid784は14x14→nearest28x28、high784は原28x28。後3条件は156168重み、checkpointで初期codes/scales完全一致確認。
+validation CE最小checkpoint：native90.76%、low78489.62%、mid78488.30%、high78486.30%。後3条件の比較で高解像度化だけでは短時間精度は改善しなかった。事前条件（low784より+0.30ポイントかつ低CE）未達、追加seed・長時間延長なし。test0、採択なし、99%未達。
+これは初期30秒の効率であり収束上限の比較ではない。学習則は共通なので学習則変更の寄与は測定していない。native対low784には容量・初期化・画素複製の交絡がある。高解像度画像の局所構造を利用する接続や特徴化は今後の検討対象だが、まだ実験していない。
+結果：tdt_mnist/results/e60-v60-20260920/。SCREEN_FINISHED.jsonあり。全条件audit.json passed。過去モジュールを変更せず、依存15モジュールをsourcesに隔離し、入力次元とデータ変換のみ変更。manifestに元/凍結SHAを記録。実行時E60_CONDITIONとE60_SEEDを指定。集計器tdt_mnist/report_v60_e60.py。報告doc/TDT-v6.0_E60_解像度比較.md。
+全E60 GPU学習終了。実行キューなし。過去E48〜E59未ZIPは継続課題、元データ保持。

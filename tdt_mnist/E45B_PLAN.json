@@ -1,0 +1,24 @@
+{
+  "experiment": "E45B",
+  "activation": "silu",
+  "seconds": 30,
+  "modes": [
+    "basis",
+    "direct64"
+  ],
+  "selection": "validation CE minimum checkpoint accuracy",
+  "proposal": "Shared ordinary FP32 prefix; stable code-product suffix for single legal edge loss changes; top nested 0,1,2,4,8,16,32; actual ordinary FP32 candidate CE and independent guard",
+  "batches": [
+    128,
+    128,
+    128
+  ],
+  "edge_min_gain": 1e-05,
+  "test_evaluations": 0,
+  "adoption": "unchanged strongest v5.9 direct reference",
+  "rule": "If direct64 improves both additional seeds and their mean by >=0.5pp, freeze direct64 as finalist, with larger late-stage batches registered before any long final accuracy run. No long discovery grid.",
+  "seeds": [
+    1,
+    2
+  ]
+}

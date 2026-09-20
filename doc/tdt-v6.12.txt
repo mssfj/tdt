@@ -1,0 +1,8 @@
+# TDT-v6.12 学習則探索E61-E64
+目標：同入力/推論構成のBackprop+STEを超える精度。ReLU・9x10・99954三値重み・16層・固定scale・A8。目標active、未達。初期短時間の改善を最終採択と混同しない。ユーザーは目的内実験、tdt配下アクセス、保存、途中確認をすべて許可し再確認不要と指定。EXPERIMENT_AUTHORIZATION.md参照。
+E61完了：辺CE差を三値状態別に蓄積、優先32+ランダム32。EMA0.5の原初期化30秒は全3seedでcontrolより精度・CE改善。accuracy差+1.36/+1.06/+1.40ポイント。候補90.54/91.06/90.58%、対照89.18/90.00/89.18%。ただし最終精度未達。
+E62完了：共通のE61 control last30秒からB2048追加30秒。control92.44/92.66/92.58、EMA0.5 92.86/92.66/92.74%。全seed CE改善だがseed1 accuracy同率のため事前移行条件未達。長時間へ進めない。
+E63完了：逆伝播なしv5.9最強直接辺seed0best97.24%からB8192全状態各30秒、control/priority/EMA0.5はCE選択best親97.24、EMA0.9はCE0.091883954・accuracy97.20%。精度改善条件未達。親時間16544.475秒を別途必要とし、無料warmstartとしない。test0、採択なし。
+E64実行中：感度蓄積に変更。全出力座標の対称有限差分から局所重み感度を得るraw、beta0.9一次momentum、beta0.9一次/beta0.99二次の平方根で割るrmsを比較。履歴は順位付け統計で、forwardは三値重みのみ。強い短時間対照directも同時期に再測定。各原初期化seed0・30秒、B128、ReLU。momentum/rmsがdirectより+0.30ポイントかつdirect/rawより低CEなら最小CE1候補を追加seedへ。全16層scalar/vector感度誤差<1%、graph/pool/合法性/採否器監査。初回統計を検証し監査後ゼロリセット。
+E64 sources/resultsはresults/e64-v60-20260920、ログ/tmp/tdt-e64.log。train_v60_e64.py、moment_vector_engine.py、audit_v60_e64.py、E64_MOMENT_PROTOCOL.md。再開は現プロセスとsummaryを確認し重複起動しない。
+E61〜E63の全checkpoint・凍結sources・報告をdoc/TDT-v6.0_E61-E63_実験データ.zipへ保存。E64は進行中なのでこのZIPに含めない。過去E48〜E59のZIP化は未処理、元データ保持。commit/pushなし。

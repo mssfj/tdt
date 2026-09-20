@@ -1,0 +1,47 @@
+# TDT-v6.3 E39完了・再開記録
+更新日：2026-09-20 UTC
+
+目的：三値重み・逆伝播なし学習で、約10万重み・16層のbackprop+STEとの精度・計算費差を縮める。背景はtdt-v6.0.txt〜tdt-v6.2.txtを参照。
+今回のユーザー指示：「『初期はk8、途中から出力層だけk1』が基準方式のvalidation精度を上回るか確認してください」。E39を事前登録して実学習比較を完了した。
+
+## 実施
+3seedで初期全層k8を約30秒学習。その同一重み・scales・乱数・更新番号から2方式へ分岐。
+基準：全層k8継続。切替：出力層15だけk1、他層k8継続。
+双方とも共通prefixの実費を含む120秒pilot。prefixは実際には一度だけ実行し、比較上は双方に計上。基準はC8ではなくE34由来の出力摂動提案法。
+B128提案/B128 guard、16方向、半径0.05、16層循環、逐次forward guard。scheduler seed700000+seed。guard batchを毎step無条件に生成し、分岐後も同じ更新番号では乱数消費を揃える。切替時刻・方式・seedは結果を見て変更しない。
+主指標：validation損失最小checkpointの精度。最高精度checkpointは選ばない。副指標：120秒時点の精度・損失。公式test評価0回、diagnostic評価0回。
+
+## 結果
+主比較（validation CE最小checkpoint）：
+seed | 全層k8精度 | 遅延切替精度 | 対応差ポイント
+0 | 87.62% | 88.96% | +1.34
+1 | 88.58% | 88.52% | -0.06
+2 | 88.86% | 87.44% | -1.42
+平均±標本SD：基準88.3533±0.6503%、切替88.3067±0.7821%。対応差-0.0467±1.3800ポイント。
+精度向上は1/3seed。平均でも上回らず、改善を確認できなかった。
+最終状態精度：基準88.16/88.30/88.86%、切替88.46/88.02/87.44%。平均基準88.4400%、切替87.9733%。最終状態でも向上は1/3seed。
+seed1は切替のvalidation損失がわずかに小さいが精度は低い。損失改善と精度改善を混同しない。
+
+## 費用と監査
+実際の学習ループ合計630.60秒（共有prefix3本+branch6本）。GPU/データ準備・分岐復元・再評価監査は別。各比較の計上時間は約120秒＋最後の評価超過。
+実際の切替時点：seed0/1/2=30.154/30.154/30.156秒。切替後最初の出力層stepからk1。
+最終更新数：基準10897/11094/10980、切替11078/11191/11026。実時間予算のため更新数は一致しない。仕事量もsummaryに保存し、FLOPs比とはしない。
+全seed全16層k8＋出力k1のGraph/eager一致、同一方向でk1がk8の部分集合、隣接三値制約、切替出力層最大1変更、開始重み・乱数・step一致、prefix不変、選択bestと最終checkpointのvalidation再評価を確認。
+
+## 解釈と次段階
+E38の基準方式軌道上の単発更新診断で見られた優位は、今回も継続学習精度へ安定して移らなかった。
+この遅延切替を精度改善アルゴリズムとして採択しない。現状で新しいv6方式の精度改善は実証できていない。
+結論は120秒pilotに限定し、600秒以降の不可能性や理論限界は主張しない。C8/STEとの直接比較や30秒の最適性も未検証。
+次候補は未登録・未実施。必要なら両方式自身の保存best/last状態で更新品質・出力層以外の停滞を比較し、局所診断と学習結果の不一致を調べる。結果に合わせた切替時刻探索や長時間学習を自動では開始していない。
+
+## 保存
+計画：tdt_mnist/E39_SWITCH_LEARNING_PROTOCOL.md
+実行：python -B tdt_mnist/experiment_v60_e39.py
+集計：python -B tdt_mnist/report_v60_e39.py
+結果root：tdt_mnist/results/e39-v60-20260920/
+trajectories/{prefix,baseline,switch}-s{0,1,2}/ にstart.pt/best.pt/last.pt（全27checkpoint）、config/start/progress/summary.json、metrics.csv。
+summary.json、paired-results.csv、learning-curves.png、manifest.json、audits/、sources/、FINISHED.json。
+報告：doc/TDT-v6.0_E39_切替学習比較.md
+配布：doc/TDT-v6.0_E39_実験データ.zip（全27checkpoint・全記録・コード）、同名.zip.sha256。
+作成：python -B tdt_mnist/package_v60_e39.py（既存ZIPは上書きしない）。
+全run完了、実行キューなし。既存E34〜E38を変更していない。commit/push未実施。未コミット成果物を保持する。

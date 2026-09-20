@@ -1,0 +1,29 @@
+# TDT-v6.7 進行記録
+更新日：2026-09-20 UTC
+
+目的・採択基準はv6.6と同じ。v5.9最強直接辺のvalidation seed0/1/2=97.24/97.42/97.50%、平均97.3866667%を、原初期化から全経路を数えたより短い時間で上回る。探索は各30秒、長時間は固定方式の最終精度確認のみ。test使用0。ユーザーはLeaky ReLU傾き0.5も指定し、実行済み。
+
+E44の全座標提案ではReLU87.98、Leaky0.1=87.88、Leaky0.5=88.18、SiLU88.32%。E46の高速直接辺64では89.50/89.84/88.82/90.64%。0.5は更新則によって効果が異なり、現候補はSiLU。SiLUはE44B追加seedでReLUより改善、直接辺64はE45B追加seedで全座標方式より改善。
+
+E48最終確認は終了。不採択。
+SiLU、高速直接辺64、30秒まで隣接B128、1800秒まで全状態B2048、以後全状態B8192。候補だけ丸め安定な整数コード積代理suffix、候補選択/独立guard/validationは通常FP32。三値99954重み、16層、固定スケール、A8、逆伝播/STEなし。
+原初期化seed0から学習し、事前登録の直近900秒CE停滞条件により5836.03秒で終了。準備2.33秒、データ1.03秒、合計5839.39秒。最小CEcheckpointはval CE0.100864263、accuracy97.20%。最終モデル97.04%。比較seed0は97.24%、16544.47秒。時間は短いが精度が0.04ポイント未達。基準を緩めず採択しない。残りseed1/2の長時間確認を省略。
+主指標を途中の最高accuracyへ差し替えない。全3seed通過後の追加seed確認もまだ未実施。
+E48 root=tdt_mnist/results/e48-v60-20260920/。trajectories/s0にinitial/best/stage境界/last、summary、metrics、progress。FINAL_STATUS.json=failed_matched_seed。監査はB128/2048/8192、最大GPU約3.125GB。実行は終了、E48キューなし。
+説明doc/TDT-v6.0_E48_方式説明.md。結果E48_最終精度確認.md。report_v60_e48.py、status_v60_e48.py。
+
+以下はE48 bestを共通親とした短時間追加探索。親学習時間は無料扱いしない。
+E49：候補集合を全training50000例で選択。guard8192（対照）97.20、fulltrain97.16、fulltrain-zero（辺改善下限0）97.18%。CEは改善したがaccuracy条件未達、長時間延長しない。各30秒。
+E50：重み固定、学習後の活性化を8条件比較。ReLU、Leaky0.1/0.5、SiLU、x sigmoid(beta x) beta0.8/1.25/1.5/2.0。選択はtraining CE最小。元のSiLUが最良で切替なし。準備/監査2.37秒、評価1.73秒。validationで他候補に差し替えない。
+E51：候補提案も通常FP32へ統一。変更層を通常F.linearで再計算、同じbatch形状で逐次suffix。全16層で実際に重みを変更した全forwardと一致。30秒290step（代理対照167step）、準備35.05秒。主精度97.20据え置き、終端97.02。延長しない。raw workの代理式引継ぎはroot/work-accounting-correction.jsonに補正（時間・精度は不変）。
+E52：個別辺提案も全training50000例で集計し集合採否も全件。通常FP32、端数mask、改善下限0。30秒39step/23更新/135変更、CE0.100348だが主精度97.12。精度維持条件未達、延長しない。workは有効例数であり端数paddingを除きFLOPsではない。
+E53：best/lastの三値合意を全training CEで選択する後処理。全体でlastを選択した後に候補が同状態同士へ退化する実装上の問題があった。
+E53R2：固定best/lastの2状態を不変に保持し5候補（現在/best/合意ゼロ優先/合意非零優先/last）へ修正。全体1回と各層1回の計17比較、約1.66秒。全件CEはlastを選択し、主精度は親97.20のまま。改善なし。初版と修正版の両方を保存。
+
+E54実行中：training画像だけの微小平行移動。元の50k画像・ラベル・分割は同じ、9x10 pool後に上下左右0.25/0.5画素をbilinear移動し黒padding、半数は原入力完全維持。乱数790000固定。validationは一切変換しない。これは学習入力を変えるアルゴリズム変更であり、同じ数値入力の比較とは言わない。外部データなし。
+E52と同じ全件厳密提案/全件選択で各30秒、E48bestから開始。SiLU/三値/固定スケール/A8を維持。主精度97.20を落とさずCE0.2%以上低下なら候補保持。最終採択条件は不変。train_v60_e54.py、training_translation.py、E54_TRANSLATION_PROTOCOL.md。ログ/tmp/tdt-e54.log。結果root e54-v60-20260920。再開時は現プロセス・summary・SCREEN_FINISHEDを確認し、上書き再実行しない。
+
+新ソース：suffix_direct_engine_v3/v4.py、full_training_evaluator.py、activation_calibration_v60.py、exact_suffix_direct_engine.py、full_batch_exact_engine.py、audit_full_training.py、audit_exact_suffix.py、audit_full_exact.pyなど。各root/sourcesに凍結コピー。
+報告はdoc/TDT-v6.0_E48〜E52の各md。E53/E54は未集計。E42〜E47はdoc/TDT-v6.0_E42-E47_実験データ.zip（138checkpoint/450ファイル）に保存、SHA-256=95929278514d8597ca7b5e341247e65dd4f652aa2412ad0048df6916fbca9863。E48以降はまだ未ZIP。
+ユーザーの「今学習している方式について教えてください」には、SiLU＋高速直接辺64、候補/選択/確認の分離、バッチ拡大、三値維持・逆伝播なしを説明済み。その後E48が終了し短時間探索を継続している。ユーザーから停止・中断の指示はない。
+commit/pushなし。未コミットの過去成果を保持。E48学習方式・停止条件を実行中に変更していない。E49以降はそれぞれ別の事前登録・短時間実験。採択可能な改善方式はまだ見つかっていない。

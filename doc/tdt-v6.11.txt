@@ -1,0 +1,7 @@
+# TDT-v6.11 学習則開発再開
+ユーザー指示により「同条件Backprop+STEを上回る精度」の達成まで実験を継続。goal active。短時間探索/有望候補の最終確認のみ長時間、test候補選択に使用しない。
+E61：ReLU・9x10・99954三値重み・16層を固定。隣接直接辺64・B128・独立guard、各原初期化30秒。候補辺のCE差を現在の三値状態に対応させて蓄積。候補座標を良い履歴32+ランダム32で抽出し再評価。beta0.5移動平均で順位を決める。モデルは三値のまま、統計はforward重みとして使わずSTE/BP/潜在重みなし。
+seed0 control89.18/priority89.82/ema05 90.54/ema09 90.04%。事前条件でema05選択。
+追加seed1 control90.00 vs ema05 91.06%、seed2 89.18 vs90.58%。全3seedで精度・CE改善、対応初期codes/scales完全一致確認。初期学習の改善でありSTE最終98.30%超えは未達。採択なし。
+E62：実行中。共通のE61 control各seed last30秒からB2048・追加30秒、control/priority/ema05をseed0比較。履歴リセット。ema05がcontrolより+0.30ポイントかつ低CEなら追加seed1/2へ。結果未確認なので再開時summary/logを先に確認し重複実行しない。/tmp/tdt-e62.log、results/e62-v60-20260920。
+E61全データresults/e61-v60-20260920、凍結依存sources、監査、initial/best/last、REPLICATION_STATUSあり。報告doc/TDT-v6.0_E61_評価蓄積比較.md。E62プロトコルE62_MID_MEMORY_PROTOCOL.md、報告器report_v60_e62.py。過去ソースを保持。commit/pushなし。

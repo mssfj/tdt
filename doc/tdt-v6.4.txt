@@ -1,0 +1,44 @@
+# TDT-v6.4 E40完了記録
+更新日：2026-09-20 UTC
+
+ユーザー指示：精度の改善につながるアルゴリズムを発見する実験を継続。
+E39の否定的結果を受け、E40「実測損失による更新数選択＋独立確認」を登録・実行した。
+目的・背景はtdt-v6.0〜v6.3.txt参照。逆伝播なし・三値重み・約100k/16層を維持。
+
+## 新方式
+各層の出力摂動推定で隣接三値変更を順位付けし、上位k=0,1,2,4,8,16,32の候補を作成。
+提案B128とは別のtrain B128で候補の実損失を比較し、最小候補をさらに別train B128で確認。strictな改善時のみ更新。3batchは各stepで非重複。
+基準は同じ候補生成器の固定k8＋独立guard（C8ではない）。候補選択の追加時間を含む120秒/方式、初期seed0/1/2。scheduler710000+seed。
+主指標はvalidation CE最小checkpointの精度。公式test・diagnostic評価0回。
+
+## 結果
+seed | 固定k8 | 適応選択 | 差ポイント
+0 | 88.38% | 89.04% | +0.66
+1 | 88.40% | 88.50% | +0.10
+2 | 88.80% | 89.32% | +0.52
+平均±標本SD：固定88.5267±0.2369%、適応88.9533±0.4168%。対応差+0.4267±0.2914ポイント。
+主指標は3/3seed改善。v6の新しい方式で初めて、固定k8に対する実学習pilot精度の一貫した改善を確認した。
+ただし最終120秒状態は固定88.38/88.44/88.56%、適応89.04/88.50/88.54%で、seed2は適応が0.02ポイント低い。安定性・収束の証明ではない。
+seed1のCEは適応の方がわずかに高い（0.421349対0.420405）。全seedで損失が改善したとは言わない。
+
+## 費用・挙動
+6runの学習ループ合計721.09秒、Graph/data準備・監査は別。
+固定更新数10578/10509/10378、適応7949/7812/7842。同時間の更新回数は約25%少ない。
+受理した候補のk32枠の割合は0〜30秒26.0%、60〜120秒16.6%。k1枠は14.3%→18.6%。大きい枠ほど実変更数も必ず同じとは限らない。
+追加選択のlayer-example費用を計上。総FLOPsではない。
+各seed全16層Graph/eager一致、旧k8との完全一致、候補の合法性/包含関係、評価器の通常forward一致、全学習中三値制約、best/last再評価を確認。
+
+## 限界・継続
+これは120秒の固定k8対照に対する改善であり、C8/STE・長時間収束・testでの優位は未確認。
+最大変更数32、実測選択、独立確認の寄与は分離していない。
+E40を見て追加seed3/4/5の確認実験E41を別計画で登録した。方式・予算・採択指標を変えず、同じvalidation集合で初期乱数に対する再現性を確認する。E41の結果は別に記録し、E40の3seedと区別する。
+
+## 保存
+計画：tdt_mnist/E40_ADAPTIVE_CARDINALITY_PROTOCOL.md
+実行/集計：tdt_mnist/experiment_v60_e40.py、report_v60_e40.py
+結果：tdt_mnist/results/e40-v60-20260920/
+trajectories/{baseline,adaptive}-s{0,1,2}/ にinitial/best/budget-30/budget-60/budget-120/last.pt（全36checkpoint）、metrics/config/progress/summary。
+summary.json、paired-results.csv、cardinality-by-time.csv、learning-curves.png、manifest.json、audits/、sources/、FINISHED.json。
+報告：doc/TDT-v6.0_E40_適応更新数比較.md
+配布：doc/TDT-v6.0_E40_実験データ.zip と同名.zip.sha256。全36checkpointを含む。
+E40は全run完了。E41は別root results/e41-v60-20260920/。既存実験出力を変更せず、commit/push未実施。
