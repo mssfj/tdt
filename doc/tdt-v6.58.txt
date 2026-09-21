@@ -1,0 +1,8 @@
+TDT v6.58 — E106複数摂動幅の感度平均、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE105実施は進捗、本ターンE106を新規実施。
+E106_MULTIRADIUS_PROTOCOL.md事前登録。原初期化seed0各30秒、ReLU/9×10/99954三値/16層/A8/固定scale/B128/nested32/通常FP32選択・独立guard、逆伝播/STE/潜在連続重みなし、test0。
+対照rmsは出力RMS比半径.05の対称有限差分、small_pairは.025/.05、wide_pairは.025/.1の完全な重み感度を等重み平均し、その後既存の一次.9/二乗.99RMS正規化。追加prefix/suffix費用を時間/workへ全計上。真の微分を厳密回復すると主張しない。
+実初期化で全16層の各半径scalar有限差分を独立に計算して平均し、vector複合感度との相対1%未満、共有pool正逆eager/graph一致、初回統計、合法性、FP32採否を監査して合格。原初期化codes/scalesと凍結ソース一致をINTEGRITY_AUDIT.jsonで確認。
+CE選択結果: rms93.54%/CE.21028505401611328、small_pair93.44%/.2201597423553467、wide_pair93.38%/.23130471725463866。failed_short_screen、追加seed・長時間なし。
+root tdt_mnist/results/e106-v60-20260921、report_v60_e106.py、ログ/tmp/tdt-e106.log、session8766 exit0。GPU学習終了。次回別仮説の短時間探索へ。
+E105アーカイブ67ファイル、CRC/個別SHA256/全体SHA256合格。E106未アーカイブ、全結果とソース保存済み。

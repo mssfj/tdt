@@ -1,0 +1,7 @@
+TDT v6.57 — E105後期統計引継ぎ正規化、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE104追加seed検証確定は進捗、本ターンE105を新規実施。
+E105_CARRIED_NORMALIZATION_PROTOCOL.md事前登録。共通E71 seed0 best（97.64%/CE.07637000694274902、親学習3765.13秒）には全16層t653のfirst/secondが保存済み。各30秒、ReLU/9×10/99954三値/16層/A8/固定scale/B8192/radius.01/nested32/通常FP32選択・独立guard。逆伝播/STE/潜在連続重みなし、test0。同一親データ順比較。
+rmsは親統計引継ぎ/指数.5、resetは統計ゼロ/指数.5の補助対照、power025/power0375は親統計引継ぎ/指数.25/.375。指数付き正規化の既存CPU候補監査を要求。実親/B8192で全16層監査後、引継ぎtensorとtの完全一致・次の1統計更新のNumPy式一致を確認し再び親統計を復元。initial.ptにも統計を保存、全4条件の親重み/scaleと初期統計をINITIAL_AUDIT.jsonで確認。凍結20ソース一致。
+CE選択結果: rms/reset/power0375は親97.64%/CE.07637000694274902、power025は97.64%/.07586769247055054。power025はCE改善したが精度同率、failed_short_screen。追加順・長時間なし。統計リセットだけが停滞の原因とは今回示せなかった。
+root tdt_mnist/results/e105-v60-20260921、report_v60_e105.py、ログ/tmp/tdt-e105.log、session84026 exit0。GPU学習終了。次回新仮説へ。
+E104は前回94ファイルをCRC/個別SHA256/全体SHA256確認してアーカイブ済み。E105未アーカイブ、全結果とソース保存済み。

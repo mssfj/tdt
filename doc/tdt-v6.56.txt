@@ -1,0 +1,9 @@
+TDT v6.56 — E104独立seed検証、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンはE104screen通過と追加seed開始、本ターンは同session1841実在確認から終了/結果確定の進捗。
+root tdt_mnist/results/e104-v60-20260921、report_v60_e104.py、ログ/tmp/tdt-e104-replication.log。FINAL_DECISION failed_short_replication。全7条件の原初期化codes/scales一致・全16層感度/全group候補監査・凍結22ソース一致をINTEGRITY_AUDIT.jsonで確認。
+原初期化/B128/radius.05/ReLU/9×10/99954三値/16層/A8/固定scale/各30秒。候補pooledは残差ブロック2層のRMSscoreを連結して同時に最大32重み変更。通常FP32選択/独立guard、逆伝播/STE/潜在連続重みなし、test0。
+seed0対照93.38%/CE.2221870677947998→pooled93.72%/.21943152275085448、screen通過。
+seed1対照92.66%/.24200188598632813→pooled93.56%/.2273338150024414、pass。
+seed2対照93.32%/.23313994216918946→pooled93.06%/.22861948165893556、CEは改善したが精度低下でfail。
+全seedでCE改善したが精度改善は全seedで再現せず未採択。判定基準を変更しない。途中状態や長時間確認は開始しない。E83の実装は次段階に備えて読んだだけで新実験なし。GPU学習終了、次回は新仮説へ。
+E104全結果を保存。E103アーカイブ49ファイルは前回確認済み。
