@@ -1,0 +1,4 @@
+TDT v6.73 — E115誤分類率併用採否は基準未達（2026-09-21 UTC）
+
+E115 session37134 exit0、failed_short_screen。各30秒、rms97.64%/CE0.07637000694274902、p01 97.66%/0.07622079811096191、p05 97.64%/0.07637000694274902。p01は精度CE改善だが精度+0.02ppで事前+0.04pp基準未達。追加データ順/長時間なし、test0。checkpointは通常validation CE最小選択。
+全3条件共通E71親code/scale/SHA一致、全16層感度と複合score独立full forward+NumPy参照監査合格、凍結ソース一致をINTEGRITY_AUDIT.jsonに保存。CPU312ケース合格。確定結果をCRC/ファイルSHA256/ZIP SHA256検証付きで保全する。現在GPU学習終了、目標未達。

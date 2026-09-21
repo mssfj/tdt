@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "numpy_input_metric_oracle": true,
+  "rows": [
+    {
+      "power": 0.5,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "power": 0.5,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "power": 0.5,
+      "case": "unequal",
+      "passed": true
+    },
+    {
+      "power": 0.5,
+      "case": "duplicate",
+      "passed": true
+    },
+    {
+      "power": 1.0,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "power": 1.0,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "power": 1.0,
+      "case": "unequal",
+      "passed": true
+    },
+    {
+      "power": 1.0,
+      "case": "duplicate",
+      "passed": true
+    }
+  ]
+}

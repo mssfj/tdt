@@ -1,0 +1,5 @@
+TDT v6.61 — E109評価バッチ配分不採択（2026-09-21 UTC）
+
+E109各30秒終了、session50973 exit0。対照rms93.42%/CE0.2233704628、select512 93.66%/0.2070569969、guard512 93.64%/0.2099650925。感度B128固定、選択/guardの片側のみ128→512、追加forward費用込み。両候補とも精度CE改善だが最大+0.24ppで事前基準+0.30pp未達、failed_short_screen。追加seed/長時間なし、test0。
+全3条件原初期化code/scale一致、全16層感度・実batch全候補forward監査合格、凍結ソース一致。report_v60_e109.pyとFINAL_DECISION.jsonに記録。E109アーカイブ未作成。E107/E108アーカイブCRC・各ファイルSHA256・全ZIP SHA256検証済み。
+強いBackprop+STE超えの目標は未達。短時間結果から最終精度改善とは判断しない。次は別仮説の短時間探索を事前登録して実施する。

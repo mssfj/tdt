@@ -1,0 +1,5 @@
+TDT v6.68 — E113後半感度方向一致の短時間比較開始（2026-09-21 UTC）
+
+E112最終未達後、E113_LATE_AGREEMENT_PROTOCOL.md事前登録。E71 best.ptを共通親（97.64%、CE.07637000694）、B8192/radius.01/reset、rms対agree各30秒。agreeはRMSscoreと現在感度gが同符号の座標だけscore保持、他0。合法隣接nested32、FP32選択/独立guard。追加データ順再現基準は既存後半比較と同じ、独立初期化seedではない。
+CPU独立候補列挙204ケース合格。GPU全16層既存感度監査と、agree各層3batch候補の独立列挙一致を実行後reset。session80872稼働中、ログ/tmp/tdt-e113.log、report_v60_e113.py。現在rms学習まで確認。完了まで同じsessionを確認し重複起動しない。FINAL_DECISION.jsonは全条件完了後。test0、長時間なし、目標未達。
+E112アーカイブ49ファイルCRC/各ファイルSHA256/ZIP SHA256検証完了。E113未完了なのでアーカイブ未作成。

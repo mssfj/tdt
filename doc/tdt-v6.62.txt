@@ -1,0 +1,6 @@
+TDT v6.62 — E110両評価バッチ拡大、独立seed再現確認中（2026-09-21 UTC）
+
+E110原初期化seed0各30秒完了、session58736 exit0。rms93.56%/CE0.2208025627、both256 93.92%/0.2070536549、both512 94.02%/0.2034008369。両候補が対照+0.30pp以上かつ低CE、事前規則により最小CEのboth512を選択。E109の失敗判定は変更しない。
+E110_EVALUATION_ALLOCATION_PROTOCOL.md事前登録。感度推定B128/radius.05固定、選択/独立guardのみ両512に拡大。追加forward時間/work込み、同一ReLU/入力/三値数/モデル/初期化条件。全16層感度と実サイズ候補forward監査後reset。
+独立初期化seed1/2、rms対both512各30秒を順次開始。session12840はseed1実験→report→seed2実験→reportのシェル。ログ/tmp/tdt-e110-s1.log、/tmp/tdt-e110-s2.log。同じsessionと実プロセスを再確認し、稼働中は重複起動しない。双方seedで精度/CE厳密改善が必要。まだ再現未確認、最終精度改善未証明、test0。
+E109アーカイブ54ファイルCRC/ファイルSHA256/ZIP SHA256検証完了。E110最終アーカイブ未作成。

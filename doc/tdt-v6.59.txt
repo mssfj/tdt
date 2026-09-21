@@ -1,0 +1,8 @@
+TDT v6.59 — E107入力変位補正、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE106実施は進捗、本ターンE107を新規実施。
+E107_DISPLACEMENT_PROTOCOL.md事前登録。原初期化seed0各30秒、ReLU/9×10/99954三値/16層/A8/固定scale/B128/radius.05/nested32/通常FP32選択・独立guard、逆伝播/STE/潜在連続重みなし、test0。
+RMS後scoreへ入力Xの列別q=mean(X^2)、metric=q/max(mean(q),1e-12)+.1を用いた1/metric^power補正。対照rmsは補正なし、p05 power.5/p1 power1。追加forwardを時間/workへ計上。E72はRMS前の全二次モーメント逆行列補正であり、本実験はRMS後の対角補正。
+CPU独立NumPy8ケース、GPU全16層感度/共有pool/統計/合法性/FP32採否およびmetric/補正scoreのNumPy一致に合格。原初期化codes/scales一致、凍結21ソース一致確認済み。
+CE選択結果: rms93.42%/CE.2188353847503662、p05 92.82%/.2406779197692871、p1 92.40%/.2543464569091797。failed_short_screen、追加seed・長時間なし。
+root tdt_mnist/results/e107-v60-20260921、report_v60_e107.py、ログ/tmp/tdt-e107.log、session26571 exit0。GPU学習終了。次回別仮説の短時間探索へ。
+E106アーカイブ54ファイル、CRC/個別SHA256/全体SHA256合格。E107未アーカイブ、全結果とソース保存済み。

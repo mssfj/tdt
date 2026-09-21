@@ -1,0 +1,5 @@
+TDT v6.63 — E110再現合格・E111途中比較開始（2026-09-21 UTC）
+
+E110 passed_short_replication、session12840 exit0。対照→both512 seed0 93.56→94.02%、seed1 93.40→93.76%、seed2 93.22→93.56%。全seed低CE、追加2seed再現基準合格。原初期化全7条件一致、全16層感度・実batch候補forward監査合格、凍結ソース一致。最終精度改善/STE超えは未証明、test0。
+E111は各seed0/1/2のE110 both512 last.ptを共通親、感度B512/radius.05/reset固定、選択/独立guard各512対各2048、追加各30秒。E111_MID_EVALUATION_PROTOCOL.md事前登録。全3seed高精度/低CEかつ平均+0.10pp以上が必要。未達なら途中拡大を採用せず初期効果のみの最終確認を別途設計。
+E111 session84218はseed0→report→seed1→report→seed2→report。ログ/tmp/tdt-e111-s0.log、s1、s2。現在同一sessionを確認して進め、重複GPU起動しない。親・ソース凍結、監査後reset。E111未完了、アーカイブ未作成。E110は確定結果をCRC/ファイルSHA256/ZIP SHA256検証付きで保全する。

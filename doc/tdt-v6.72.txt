@@ -1,0 +1,5 @@
+TDT v6.72 — E115誤分類率併用採否の短時間比較開始（2026-09-21 UTC）
+
+E114終了後、E115_CLASSIFICATION_SCORE_PROTOCOL.md事前登録。E71 seed0 best.pt共通親97.64%/CE.07637000694、感度B8192/radius.01/reset、標準RMS感度提案/nested32固定。選択/独立guardのscoreをCE+lambda*誤分類率、rms0/p01 .1/p05 .5各30秒。候補生成感度はCE、validationおよびcheckpoint選択も通常CEを維持。複合scoreで採用された更新がCE単独改善とは限らない。
+CPU独立NumPy logsumexp/argmax参照312ケース合格。GPU全16層感度監査は通常CE器、実複合score器の選択7/guard2候補は独立full forward+NumPy参照1e-6未満で監査後reset。全依存ソース凍結、準備監査別記、test0。
+稼働session37134、ログ/tmp/tdt-e115.log、report_v60_e115.py。結果未確定、同一sessionを確認して進め重複起動しない。対照より高精度低CEかつ親+0.04pp以上低CEの候補を選び同一親の追加データ順1/2確認、独立モデルseedではない。未達長時間なし。E114以前アーカイブ検証済み、E115未完了のため未作成。目標未達。
