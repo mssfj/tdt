@@ -1,0 +1,7 @@
+TDT v6.35 — E85不採択・E86感度方式の活性化比較（2026-09-21 UTC）
+主目標は同条件Backprop+STE超えの学習則。未達、test0。包括許可に従い継続。
+E85各30秒: guarded93.64%/CE0.21046573638916016、selection_only92.84%/CE0.2480544689178467、pooled93.48%/CE0.21425315818786622。failed_short_screen、追加seed/長時間なし。E85アーカイブ未作成。E84以前は保管済み。
+E86は現在のRMS感度方式を固定しReLU/leaky05（負側傾き0.5）/SiLUを原初期化seed0各30秒で比較。ユーザー指定の活性化検証を感度方式で行う。モデルの入力/三値数/層数/A8/scale等は共通だが、活性化は推論条件の差である。その寄与を学習則改善とは呼ばない。
+B128/radius.05、一次.9/二次.99、隣接nested32、FP32選択/独立guard、逆伝播/STE/潜在連続重みなし。E86_ACTIVATION_PROTOCOL.mdに事前登録。audit_v60_e86.pyで全16層有限差分/共有pool/初回統計/合法性/FP32採否を各活性化で監査し、engine/evaluator/validation一致を確保する。
+対照ReLU+0.30pp以上かつ低CEなら最小CE候補を追加初期化seed1/2各30秒へ、両方高精度/低CEなら同じ活性化のBackprop+STE対照を用意する交差比較へ。ReLU-STEだけに勝っても学習則の採択とはしない。未達なら長時間なし。
+現在session28594、ログ/tmp/tdt-e86.log、root tdt_mnist/results/e86-v60-20260921。report_v60_e86.pyで集計/選択。現在未判定、凍結ソースを変更しない。次ターンは同じsessionの稼働/終了を確認する。

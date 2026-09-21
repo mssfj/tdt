@@ -1,0 +1,9 @@
+TDT v6.33 — E83途中変更不採択・E84最終精度確認中（2026-09-21 UTC）
+主目標は同条件Backprop+STE超えの学習則、未達、test0。包括許可に従い実験継続。
+E83確定: rms→beta099の精度 seed1 95.50→95.46%、seed2 95.40→95.78%、seed3 95.32→95.70%。CEは全seed改善、平均精度+0.24ppだが全seed高精度条件を満たさずfailed_short_replication。途中もbeta.99にする方式は採用しない。E83アーカイブはCRC/SHA256検証済み。親はE82アーカイブに保存。
+E84はE82で再現した初期beta.99のみ採用し、途中はE71のbeta.9へ戻す最終確認。原初期化、0秒B128/radius.05/beta.99、30秒resetしてB512/radius.05/beta.9、900秒resetしてB8192/radius.01/beta.9。beta2.99/モデル/FP32採否等は同じ。E84_FINAL_PROTOCOL.mdに事前登録し依存ソース・判定を20ファイル凍結。
+最大7200秒/seed。1500秒以上かつ最終stage600秒以上かつ直近600秒best CE改善率0.1%未満で停止。30秒間隔CE最小checkpoint。seed0/1/2で対応STE98.10/98.50/98.30%を厳密に上回る必要。未達なら残り長時間seed省略。全3seed合格しても追加seed/凍結後testが必要。未採択、test0。
+現在実行session90851、ログ/tmp/tdt-e84.log、root tdt_mnist/results/e84-v60-20260921。全stage数値監査通過。audit_v60_e84_initial.pyでseed0原初期化code/scale一致、全16層統計ゼロ、beta配列.99/.9/.9、凍結ソース20ファイル一致を確認済み。
+report_v60_e84.pyの直近観測は学習660.239秒、CE最良96.70%、CE0.10778376903533936、beststep27557。STE98.10%未達だが実行中。途中の値を最終としない。次ターンは同じsessionの稼働/終了とreportを確認し、実行中のソース/条件を変更しない。E84は未完了なのでアーカイブ未作成。
+
+追記：E84は予定900秒でstage2へ入り、再構築完了時計910.98秒でB8192/radius0.01/beta1=0.9へ移行した。930.3秒の通常validationは96.48%/CE0.10946618、CE最良checkpointは96.70%/CE0.10778376903533936を保持。session90851を再pollし稼働確認。plot_v60_e84.pyでE71/E84をE84観測済み時間範囲で比較するlearning-curves.pngを保存。長時間確認継続、未採択、test0。

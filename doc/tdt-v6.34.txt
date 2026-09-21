@@ -1,0 +1,6 @@
+TDT v6.34 — E84最終未達・E85更新採否比較（2026-09-21 UTC）
+主目標は同条件Backprop+STEを超える学習則。未達、test0。包括許可に従い継続。
+E84終了。seed0最良CE選択validation97.50%、CE0.08496527366638183、beststep54855、学習3041.624654382秒。固定plateau停止、matched STE98.10%未達、残り長時間seed省略、未採択。E71最終97.64%もこのseedでは上回らず、初期短時間の改善が最終に残る証拠は得られなかった。E84アーカイブ/最終曲線を作成、CRC/SHA256確認済み。E83までのアーカイブも完了。
+E85は原初期化・標準RMS(.9/.99)・B128/radius.05・nested32で、更新採否だけを比較。guarded対照は選択差<0かつ独立guard差<0。selection_onlyは選択差<0なら採択しguardforward省略。pooledは選択差<0かつ選択差+guard差<0。どれもvalidationを採否に使わず同じ3B抽出で乱数消費を揃える。各30秒、候補数/モデル等は共通。E85_ACCEPTANCE_PROTOCOL.mdに事前登録。
+CPU採択境界7ケース合格。GPUは既存E77全16層感度/共有pool/統計/合法性/FP32 evaluatorを監査後reset。初期準備/監査別記、実学習時計に必要な候補/採否/評価/保存費用を含む。
+現在session15852、ログ/tmp/tdt-e85.log、root tdt_mnist/results/e85-v60-20260921。report_v60_e85.pyで集計/選択。対照+0.30pp以上かつ低CEなら最小CE候補を追加初期化seed1/2各30秒で対照と比較、両方高精度/低CEが必要。未達なら長時間なし。現在未判定。凍結ソースを変更しない。

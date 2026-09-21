@@ -1,0 +1,6 @@
+TDT v6.31 — E81ゲート未達・E82独立seed短時間確認（2026-09-21 UTC）
+同じ推論条件でBackprop+STEを上回る学習則という目標は未達、test0。包括許可に従い継続。
+E81各30秒: rms93.48%/CE0.21110464515686034、beta05 92.34%/CE0.27162950439453126、beta099 93.72%/CE0.20445484504699707。beta099は両指標改善だが精度+0.24ppでE81の+0.30ppゲート未達。E81 failed_short_screenは維持。E80アーカイブ46ファイルはCRC/SHA256検証済み。E81アーカイブ未作成。
+E82はE81判定の遡及変更でなく、ゲート付近で両指標が改善したbeta099を別初期化seed1/2/3で各30秒比較する新しい短時間確認。E81 seed0を判定に含めない。全3seedを結果によらず実施。全3seedで高精度/低CEかつ平均精度+0.20pp以上なら中間状態の短時間確認へ。それ以外は継続しない。長時間確認へ直接進まない。E82_TEMPORAL_REPLICATION_PROTOCOL.mdに実行前登録。
+既存TemporalMomentEngineとE81全16層監査を使用。ReLU/9×10/99954三値/16層/A8/固定scale、原初期化、B128/radius0.05、隣接nested32、FP32選択/独立guard。逆伝播/STE/潜在重みなし。各seed2条件rms(.9)とbeta099(.99)、二次beta.99。
+実行session16512、ログ/tmp/tdt-e82-s1.log、s2.log、s3.logを逐次実行中。root tdt_mnist/results/e82-v60-20260921。report_v60_e82.pyで集計と最終判定。現在未判定、凍結ソースを変更しない。次ターンは同じsessionを確認する。

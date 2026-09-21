@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "selection_delta": -2.0,
+      "guard_delta": -1.0,
+      "actual": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "selection_delta": -2.0,
+      "guard_delta": 1.0,
+      "actual": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "selection_delta": -2.0,
+      "guard_delta": 2.0,
+      "actual": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "selection_delta": -2.0,
+      "guard_delta": 3.0,
+      "actual": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "selection_delta": -2.0,
+      "guard_delta": 0.0,
+      "actual": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "selection_delta": 0.0,
+      "guard_delta": -1.0,
+      "actual": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "selection_delta": 1.0,
+      "guard_delta": -2.0,
+      "actual": [
+        false,
+        false,
+        false
+      ]
+    }
+  ]
+}
