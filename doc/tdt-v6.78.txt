@@ -1,0 +1,5 @@
+TDT v6.78 — E118提案感度のラベル平滑化比較開始（2026-09-21 UTC）
+
+E117未達後E118_SMOOTHED_SENSITIVITY_PROTOCOL.md事前登録。原初期化seed0各30秒、B128/radius.05/RMS/nested32。rms通常CE対s05/s10平滑化率.05/.1。提案感度のみtarget=(1-alpha)*onehot+alpha/10、選択/独立guard/validation/checkpointは通常CE固定。入力/推論モデル共通、逆伝播/STE/潜在重みなし、test0。
+CPU独立NumPy参照312ケース合格、各条件全16層有限差分/共有pool/統計/合法性/FP32評価を監査後reset、ソース凍結。session7958稼働、ログ/tmp/tdt-e118.log、report_v60_e118.py。現在rms学習まで確認。同一sessionを確認し重複起動しない。
+対照+0.30pp以上低CEの最小CE候補のみ独立初期化seed1/2各30秒へ、双方高精度低CEが必要。未達長時間なし。E117以前アーカイブ検証済み、E118未完了なので未作成。目的未達。

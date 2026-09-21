@@ -1,0 +1,5 @@
+TDT v6.76 — E117確率二乗誤差感度比較開始（2026-09-21 UTC）
+
+E116未達後、E117_PROBABILITY_SENSITIVITY_PROTOCOL.md事前登録。原初期化seed0各30秒、B128/radius.05/RMS/nested32、rms提案CE対brier確率二乗誤差対mix CE+.5*brier。提案の有限差分感度のみ変更、選択/独立guard/validation/checkpointは通常CE固定。入力・モデル共通、逆伝播/STE/潜在重みなし、test0。
+CPU独立NumPy loss参照312ケース合格、全16層scalar/vector感度/共有pool/統計/合法候補/FP32採否を監査後reset。ソース凍結、準備監査別記。session7209稼働、ログ/tmp/tdt-e117.log、report_v60_e117.py。同じsessionを確認し重複起動しない。
+対照+0.30pp以上かつ低CEの最小CE候補のみ独立初期化seed1/2各30秒へ、両方高精度低CEを要求。結果未確定、目標未達。E116以前アーカイブ検証済み、E117未完了のため未作成。

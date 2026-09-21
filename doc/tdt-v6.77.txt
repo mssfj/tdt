@@ -1,0 +1,4 @@
+TDT v6.77 — E117確率二乗誤差感度は未達（2026-09-21 UTC）
+
+E117 session7209 exit0、failed_short_screen。原初期化seed0各30秒、rms93.86%/CE0.20963314399719238、brier93.14%/0.2376342315673828、mix93.78%/0.20989601287841797。両候補とも精度CE対照未達、追加seed/長時間なし、test0。変更は提案の有限差分目的関数のみ、採否/validationは通常CE。
+全3条件原初期化code/scale一致、全16層scalar/vector感度・共有pool・統計・合法候補・FP32評価監査合格、凍結ソース一致をINTEGRITY_AUDIT.jsonに保存。CPU312ケース合格。確定結果はCRC/ファイルSHA256/ZIP SHA256検証付きで保全。現在GPU学習なし、目標未達。

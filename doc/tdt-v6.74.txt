@@ -1,0 +1,5 @@
+TDT v6.74 — E116原初期化からの誤分類率併用比較開始（2026-09-21 UTC）
+
+E115後半比較未達後、E116_CLASSIFICATION_SCORE_PROTOCOL.md事前登録。原初期化seed0各30秒、B128/radius.05、rms対p01/p05、採否score CE+lambda誤分類率。同じE115評価器を使用するが初期の経路形成を検証。候補感度はCE、validation/checkpointは通常CE最小、入力/モデル共通、逆伝播/STE/潜在重みなし、test0。
+既存CPU312ケース合格確認。全16層感度と実複合score full forward+NumPy照合を原初期化B128で実行後reset。凍結ソース。session97823稼働、ログ/tmp/tdt-e116.log、report_v60_e116.py。現在rms学習開始を確認。全条件終了後+0.30ppかつ低CEの最小CE候補のみ独立初期化seed1/2へ、双方高精度低CEが必要。重複起動しない。
+E115以前はアーカイブ検証済み、E116未完了なので未作成。目的未達、短時間改善を最終精度としない。
