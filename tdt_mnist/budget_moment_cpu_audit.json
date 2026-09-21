@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "numpy_oracle": true,
+  "common_k32_prefix": true,
+  "rows": [
+    {
+      "case": 0,
+      "maxk": 32,
+      "passed": true
+    },
+    {
+      "case": 0,
+      "maxk": 128,
+      "passed": true
+    },
+    {
+      "case": 0,
+      "maxk": 512,
+      "passed": true
+    },
+    {
+      "case": 1,
+      "maxk": 32,
+      "passed": true
+    },
+    {
+      "case": 1,
+      "maxk": 128,
+      "passed": true
+    },
+    {
+      "case": 1,
+      "maxk": 512,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "maxk": 32,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "maxk": 128,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "maxk": 512,
+      "passed": true
+    }
+  ]
+}

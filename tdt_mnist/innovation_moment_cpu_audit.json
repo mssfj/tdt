@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "numpy_time_series_oracle": true,
+  "rows": [
+    {
+      "case": 0,
+      "mode": "rms",
+      "steps": 50,
+      "max_second_error": 0.0,
+      "passed": true
+    },
+    {
+      "case": 0,
+      "mode": "innovation",
+      "steps": 50,
+      "max_second_error": 0.0,
+      "passed": true
+    },
+    {
+      "case": 1,
+      "mode": "rms",
+      "steps": 50,
+      "max_second_error": 0.0,
+      "passed": true
+    },
+    {
+      "case": 1,
+      "mode": "innovation",
+      "steps": 50,
+      "max_second_error": 6.938893903907228e-18,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "mode": "rms",
+      "steps": 50,
+      "max_second_error": 0.0,
+      "passed": true
+    },
+    {
+      "case": 2,
+      "mode": "innovation",
+      "steps": 50,
+      "max_second_error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "mode": "rms",
+      "steps": 50,
+      "max_second_error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "case": 3,
+      "mode": "innovation",
+      "steps": 50,
+      "max_second_error": 1.1102230246251565e-16,
+      "passed": true
+    }
+  ]
+}

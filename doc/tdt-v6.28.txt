@@ -1,0 +1,5 @@
+TDT v6.28 — 包括許可追記・E78不採択・E79開始（2026-09-21 UTC）
+ユーザー就寝にあたりtdt-v6.0実験にかかわる許可確認事項はすべて許可し継続する旨を明示。EXPERIMENT_AUTHORIZATION.mdに追記済み。既存の同一推論条件、短時間探索、有望候補のみ長時間、test凍結後という目的/手順は維持する。目標未達。
+E78初期30秒: k32 93.28%/CE0.2278247703552246、k128 92.64%/CE0.24188865356445313、k512 92.36%/CE0.25808416442871096。failed_short_screen、追加seedなし。選択/採択上限頻度はsummaryに保存。E77アーカイブ53ファイルは今回CRC/SHA256確認済み。E78アーカイブは未作成。
+E79は小変更k8/k16対k32。原初期化、同じBudgetMomentEngine/RMS/B128/radius0.05/モデル。候補数減少費用も含め各30秒。E79_SMALL_BUDGET_PROTOCOL.mdに事前登録。CPU独立参照を上限8/16/32に適用し9ケース合格。GPU監査は既存audit_v60_e78.pyで各engine.ksに対応。
+実行session79082、ログ/tmp/tdt-e79.log、root tdt_mnist/results/e79-v60-20260921。report_v60_e79.pyで集計・選択。対照+0.30pp以上かつ低CEなら最小CE候補を追加初期化seed1/2で対照と各30秒比較し、両方高精度/低CEが必要。test0。現在未判定。凍結ソースを変更しない。

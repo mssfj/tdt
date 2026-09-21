@@ -1,0 +1,6 @@
+TDT v6.30 — E80不採択・E81時間平均速度比較（2026-09-21 UTC）
+目標は同じ推論条件でBackprop+STEを上回る学習則。未達、test0。包括許可に従い継続。
+E80各30秒: 対照rms93.48%/CE0.21160684432983398、innovation93.80%/CE0.21311763000488282。精度+0.32ppだがCEが悪化しfailed_short_screen。事前登録を後から変更せず追加seed/長時間なし。E79アーカイブ53ファイルは今回CRC/SHA256確認済み。E80アーカイブ未作成。
+E81は原初期化各30秒で一次beta0.9対照rmsとbeta05=0.5/beta099=0.99を比較。二次beta0.99共通、一次/二次バイアス補正、RMS正規化、隣接nested32。ReLU/9×10/99954三値/16層/A8/固定scale、B128/radius0.05、通常FP32選択/独立guard、逆伝播/STE/潜在重みなし。
+E81_TEMPORAL_PROTOCOL.mdに事前登録。temporal_moment_engine.pyの時間平均速度を切り分ける。CPU独立NumPy時系列50step×12ケースで統計・補正score一致を確認済み。GPU audit_v60_e81.pyは全16層有限差分/共有pool/初回一次beta対応/二次統計/合法性/FP32採否を監査してreset。
+現在session24458、ログ/tmp/tdt-e81.log、root tdt_mnist/results/e81-v60-20260921。report_v60_e81.pyで集計/選択。対照+0.30pp以上かつ低CEなら最小CE候補を追加初期化seed1/2で対照と各30秒比較し両方高精度/低CEが必要。現在未判定。凍結ソースを変更しない。
