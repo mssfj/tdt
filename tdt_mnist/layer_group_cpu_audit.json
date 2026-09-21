@@ -1,0 +1,163 @@
+{
+  "passed": true,
+  "numpy_candidate_oracle": true,
+  "group_coverage": true,
+  "rows": [
+    {
+      "widths": [
+        81
+      ],
+      "rule": "pooled",
+      "case": "random",
+      "passed": true
+    },
+    {
+      "widths": [
+        81
+      ],
+      "rule": "pooled",
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "widths": [
+        81
+      ],
+      "rule": "pooled",
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "widths": [
+        81
+      ],
+      "rule": "balanced",
+      "case": "random",
+      "passed": true
+    },
+    {
+      "widths": [
+        81
+      ],
+      "rule": "balanced",
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "widths": [
+        81
+      ],
+      "rule": "balanced",
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "widths": [
+        81,
+        90
+      ],
+      "rule": "pooled",
+      "case": "random",
+      "passed": true
+    },
+    {
+      "widths": [
+        81,
+        90
+      ],
+      "rule": "pooled",
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "widths": [
+        81,
+        90
+      ],
+      "rule": "pooled",
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "widths": [
+        81,
+        90
+      ],
+      "rule": "balanced",
+      "case": "random",
+      "passed": true
+    },
+    {
+      "widths": [
+        81,
+        90
+      ],
+      "rule": "balanced",
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "widths": [
+        81,
+        90
+      ],
+      "rule": "balanced",
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "widths": [
+        90,
+        81
+      ],
+      "rule": "pooled",
+      "case": "random",
+      "passed": true
+    },
+    {
+      "widths": [
+        90,
+        81
+      ],
+      "rule": "pooled",
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "widths": [
+        90,
+        81
+      ],
+      "rule": "pooled",
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "widths": [
+        90,
+        81
+      ],
+      "rule": "balanced",
+      "case": "random",
+      "passed": true
+    },
+    {
+      "widths": [
+        90,
+        81
+      ],
+      "rule": "balanced",
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "widths": [
+        90,
+        81
+      ],
+      "rule": "balanced",
+      "case": "ties",
+      "passed": true
+    }
+  ]
+}

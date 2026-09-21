@@ -1,0 +1,6 @@
+TDT v6.37 — E86再現せず・E87層更新順序（2026-09-21 UTC）
+主目標は同条件Backprop+STE超えの学習則。未達、test0。包括許可に従い継続。
+E86確定failed_short_replication。SiLUはseed0でReLU+0.36pp/低CEだったが追加seed1は93.16→92.98%、seed2は93.36→93.06%でCEも両方悪化。活性化変更は採用せず、SiLU-STE比較は開始しない。leaky05も初回ReLU未達。E86アーカイブ未作成、E85以前は保管済み。
+E87はReLU・標準RMS(.9/.99)・B128/radius.05・nested32・FP32選択/独立guard・同じ入力/三値モデルを固定し、層順序を比較。cyclic0..15、head_interleave0,15,1,15,...,14,15、reverse15..0。原初期化seed0各30秒。層ごとの試行/採択回数を保存。reverseも各層の後続forward有限差分であり逆伝播でない。
+E87_LAYER_SCHEDULE_PROTOCOL.md事前登録。CPUスケジュールの全層被覆/順序/頻度/反復境界確認済み。GPU監査は既存E77全16層感度/共有pool/統計/合法性/FP32後reset。
+現在session70351、ログ/tmp/tdt-e87.log、root tdt_mnist/results/e87-v60-20260921。report_v60_e87.pyで集計/選択。対照+0.30pp以上かつ低CEなら最小CE候補を追加初期化seed1/2各30秒で対照と比較し両方高精度/低CEを必要とする。未達なら長時間なし。現在未判定、凍結ソースを変更しない。

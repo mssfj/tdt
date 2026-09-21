@@ -1,0 +1,249 @@
+{
+  "passed": true,
+  "numpy_score_and_candidate_oracle": true,
+  "rows": [
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "alpha": 0.0,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "alpha": 0.0,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "alpha": 0.0,
+      "case": "sparse",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "alpha": 0.5,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "alpha": 0.5,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "alpha": 0.5,
+      "case": "sparse",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "alpha": 1.0,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "alpha": 1.0,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "alpha": 1.0,
+      "case": "sparse",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        81
+      ],
+      "alpha": 0.0,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        81
+      ],
+      "alpha": 0.0,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        81
+      ],
+      "alpha": 0.0,
+      "case": "sparse",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        81
+      ],
+      "alpha": 0.5,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        81
+      ],
+      "alpha": 0.5,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        81
+      ],
+      "alpha": 0.5,
+      "case": "sparse",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        81
+      ],
+      "alpha": 1.0,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        81
+      ],
+      "alpha": 1.0,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        81
+      ],
+      "alpha": 1.0,
+      "case": "sparse",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "alpha": 0.0,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "alpha": 0.0,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "alpha": 0.0,
+      "case": "sparse",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "alpha": 0.5,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "alpha": 0.5,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "alpha": 0.5,
+      "case": "sparse",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "alpha": 1.0,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "alpha": 1.0,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "alpha": 1.0,
+      "case": "sparse",
+      "passed": true
+    }
+  ]
+}

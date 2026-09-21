@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "numpy_per_example_oracle": true,
+  "rows": [
+    {
+      "ratio": 0.0,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "ratio": 0.0,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "ratio": 0.0,
+      "case": "outlier",
+      "passed": true
+    },
+    {
+      "ratio": 0.0,
+      "case": "tiny",
+      "passed": true
+    },
+    {
+      "ratio": 0.25,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "ratio": 0.25,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "ratio": 0.25,
+      "case": "outlier",
+      "passed": true
+    },
+    {
+      "ratio": 0.25,
+      "case": "tiny",
+      "passed": true
+    },
+    {
+      "ratio": 1.0,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "ratio": 1.0,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "ratio": 1.0,
+      "case": "outlier",
+      "passed": true
+    },
+    {
+      "ratio": 1.0,
+      "case": "tiny",
+      "passed": true
+    }
+  ]
+}

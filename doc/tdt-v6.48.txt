@@ -1,0 +1,10 @@
+TDT v6.48 — E97順位監査不一致で無効化、E97R2開始（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE96実施は進捗。本ターンE97を新規実施、監査不一致をCPUで再現し修正、E97R2へ。
+仮説はRMS感度で同一出力行の三値交換を選抜する後期更新。共通E71 seed0 best（97.64%/CE.07637000694274902、親学習3765.13秒）から各30秒、B8192/radius.01/reset、ReLU/9×10/99954三値/16層/A8/固定scale。対照rms、swap_adj(-1,0)/(0,1)、swap_fullは(-1,1)も含む。1行1組の最小予測差を選び、行間順位でnested最大16組32重み変更、三値個数/行ノルム保存。通常FP32選択/独立guard、逆伝播/STE/潜在連続重みなし、test0。
+E97はGPU監査の候補参照不一致でsession20586 exit1。候補学習未開始、対照も含め全結果無効、results/e97-v60-20260921/INVALIDATED.jsonへ記録。CPUで近±1の初期RMSscoreを使って再現、tdt_mnist/e97_rank_mismatch.npzへ保存。
+原因: row65の2組の予測差float64 -1.999992311000824/-1.9999924302101135がfloat32では同じ-1.9999923706054688。GPU個別min/max法は真の最小score組を選ぶが、全ペアfloat32参照が丸め同点で前のindexを選ぶ。R2は順位用scoreをFP64に変換し差と行間順位を計算、独立NumPy全ペアもFP64で統一。感度/モデル/採否は従来FP32。比較基準を変更しない。
+E97R2_GUIDED_SWAP_PROTOCOL.md事前登録。guided_swap_moment_engine_v2.py、audit_guided_swap_v2_cpu.py、audit_v60_e97r2.py、train_v60_e97r2.py、report_v60_e97r2.py。CPU3形状×2範囲×5ケース30例と保存した不一致の回帰監査合格。
+現在session97870、ログ/tmp/tdt-e97r2.log、root results/e97r2-v60-20260921。GPU監査と各30秒比較を実行中。次回は同じsessionを確認し、終了確認前に再起動しない。監査完了・結果未確認。候補は対照高精度/低CEかつ親+0.04pp/低CEが必要。通過した最小CE候補だけ追加データ順1/2、両方高精度/低CEかつ親精度以上が必要。独立モデルseed確認ではない。未達は長時間なし。
+E96アーカイブ55ファイル、CRC/個別SHA256/全体SHA256合格。E97/E97R2は未アーカイブ、旧失敗も保存する。
+
+追記: E97R2はsession97870 exit0で全条件終了。GPU全層監査通過。CE選択結果rms97.68%/CE.07626578512191773、swap_adj97.62%/.07620405807495118、swap_full97.64%/.07637000694274902。FINAL_DECISION failed_short_screen、追加順・長時間なし。GPU学習は終了、次回は新仮説へ。前段の実行中記述は経過記録。

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "analytic_quadratic_first_second_response": true,
+  "numpy_candidate_oracle": true,
+  "gradient_max_error": 2.3869795029440866e-15,
+  "curvature_max_error": 1.0864920074737938e-13
+}

@@ -1,0 +1,8 @@
+TDT v6.43 — E93感度選抜＋直接辺再評価、初期screen不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE92は進捗、本ターンE93を新規実施。
+E93_GUIDED_DIRECT_PROTOCOL.md事前登録。原初期化seed0各30秒、共通ReLU/9×10/99954三値/16層/A8/固定scale/B128/radius.05/nested32/通常FP32選択・独立guard、逆伝播/STE/潜在連続重みなし、test0。
+対照rms従来方式。g32/g64はRMS感度で合法変更の予測差が小さい上位32/64重みを選び、両隣接方向をDirectEngineで個別評価してnested候補へ再順位付け。直接差<-1e-5のみ提案。安定コード積suffixの近似評価であり、採否は通常FP32。追加prefix/suffix費用も時間/workに計上。感度/直接は別Graph pool。
+CPU合法順位独立参照6ケース合格。全16層感度scalar/vectorと共有pool、全16層直接差4辺×両方向scalar/vector、guided indicesのNumPy順位、guided eager/graph一致、三値合法性、FP32採否を監査して合格。凍結22ソース一致。
+CE選択結果: rms93.56%/CE.22301763763427734、g32 93.68%/.21728200645446777、g64 93.68%/.2198518211364746。候補両方で精度/CEは改善したが+0.12ppで事前登録+0.30ppに届かずfailed_short_screen。追加seed/長時間なし、閾値を事後変更しない。初期30秒だけの結果で後期への効果は未確認。
+root tdt_mnist/results/e93-v60-20260921、report_v60_e93.py、ログ/tmp/tdt-e93.log、session39799 exit0。全3条件終了。次回は最終精度不足を踏まえ後期状態での複合候補など、新たに事前登録した短時間比較を検討する。E93自体の判定は不変。
+E92アーカイブ55ファイル、CRC/個別SHA256/全体SHA256確認済み。E93アーカイブ未作成、全結果とソース保存済み。

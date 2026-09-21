@@ -1,0 +1,8 @@
+TDT v6.51 — E100後期残差ブロック2層同時更新、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE99実施は進捗、本ターンE100を新規実施。
+E100_JOINT_LAYERS_PROTOCOL.md事前登録。共通E71 seed0 best（97.64%/CE.07637000694274902、親学習3765.13秒）から統計reset、各30秒。ReLU/9×10/99954三値/16層/A8/固定scale/B8192/radius.01/nested32/通常FP32選択・独立guard、逆伝播/STE/潜在連続重みなし、test0。同一親データ順比較。
+rmsは16層単独循環、pooled/balancedは(0),(1,2),...,(13,14),(15)の9group循環。同groupは同proposal batch・同モデルで感度を測り2層まとめて採否。pooledは連結RMSscore上位k、balancedはkをceil/ floor半分ずつ配分。全条件最大32重み、追加感度費用を時間/workへ含む。層訪問間隔も方式によって変わる。
+CPU18ケースの独立順位/候補と全16層被覆を確認。実親/B8192で既存全16層監査に加え全groupの候補NumPy一致、全7候補の通常全forwardと選択1e-6未満/guard一致/三値隣接/総変更数を監査し合格。凍結22ソース一致。
+CE選択結果は全3条件が親97.64%/CE.07637000694274902。failed_short_screen、追加順・長時間なし。
+root tdt_mnist/results/e100-v60-20260921、report_v60_e100.py、ログ/tmp/tdt-e100.log、session39946 exit0。GPU学習終了。次回は別の学習則仮説を短時間探索。
+E99アーカイブ68ファイル、CRC/個別SHA256/全体SHA256合格。E100未アーカイブ、全結果とソースはrootに保存済み。

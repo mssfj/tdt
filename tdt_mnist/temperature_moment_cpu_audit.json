@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "numpy_logsumexp_oracle": true,
+  "rows": [
+    {
+      "temperature": 0.5,
+      "scale": 0.0,
+      "passed": true
+    },
+    {
+      "temperature": 0.5,
+      "scale": 1.0,
+      "passed": true
+    },
+    {
+      "temperature": 0.5,
+      "scale": 100.0,
+      "passed": true
+    },
+    {
+      "temperature": 1.0,
+      "scale": 0.0,
+      "passed": true
+    },
+    {
+      "temperature": 1.0,
+      "scale": 1.0,
+      "passed": true
+    },
+    {
+      "temperature": 1.0,
+      "scale": 100.0,
+      "passed": true
+    },
+    {
+      "temperature": 2.0,
+      "scale": 0.0,
+      "passed": true
+    },
+    {
+      "temperature": 2.0,
+      "scale": 1.0,
+      "passed": true
+    },
+    {
+      "temperature": 2.0,
+      "scale": 100.0,
+      "passed": true
+    }
+  ]
+}

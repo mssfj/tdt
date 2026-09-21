@@ -1,0 +1,9 @@
+TDT v6.49 — E98後期確率的guard、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE97/R2監査修正・実験は進捗、本ターンE98を新規実施。
+E98_STOCHASTIC_GUARD_PROTOCOL.md事前登録。共通E71 seed0 best（97.64%/CE.07637000694274902、親学習3765.13秒）から統計reset、各30秒、ReLU/9×10/99954三値/16層/A8/固定scale/B8192/radius.01/nested32。逆伝播/STE/潜在連続重みなし、test0。同一親データ順比較。
+提案RMS/selection最小通常CEは共通。独立guard差delta<0必ず採用、候補は非負差もexp(-delta/T)で採用。対照T0、t0001 T.0001、t001 T.001固定。独立採否RNGで全条件毎step同数を消費。非対称提案でありMCMCの定常分布を主張しない。validationモデル選択は通常CE。
+CPU参照のexp(-1000)が0へunderflowする境界を発見、実装はlog比較で正しく、参照をDecimal80桁へ修正し3108ケース合格。学習前の修正。全16層GPU感度/共有pool/統計/合法性/FP32損失監査合格、全3親状態と凍結ソース一致をINTEGRITY_AUDIT.jsonへ保存。
+CE選択結果: rms97.64%/CE.07637000694274902、t0001 97.66%/.07577098569869996、t00197.64%/.07637000694274902。t0001は精度/CE改善したが親+0.02ppで事前基準+0.04ppに届かずfailed_short_screen。追加順・長時間なし、基準を事後変更しない。
+全条件134step。rmsはguard候補55/採用19/非改善guard採用0、t0001は62/34/15、t001は69/59/35。非改善はdelta>=0でゼロ差を含む。
+root tdt_mnist/results/e98-v60-20260921、report_v60_e98.py、ログ/tmp/tdt-e98.log、session1776 exit0。GPU学習終了。次回は新仮説の短時間比較へ。
+E97/E97R2アーカイブ89ファイル、CRC/個別SHA256/全体SHA256合格。E98未アーカイブ、全結果とソース保存済み。

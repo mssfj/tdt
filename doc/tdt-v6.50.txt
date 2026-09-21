@@ -1,0 +1,7 @@
+TDT v6.50 — E99後期探索の組合せ、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE98実施は進捗、本ターンE99を新規実施。
+E99_COMBINED_EXPLORATION_PROTOCOL.md事前登録。共通E71 seed0 best（97.64%/CE.07637000694274902、親学習3765.13秒）から統計reset、各30秒。ReLU/9×10/99954三値/16層/A8/固定scale/B8192/radius.01/nested32、逆伝播/STE/潜在連続重みなし、test0。独立モデルseedではない。
+4条件: rms(候補順位Gumbel強度0/guard温度0)、diverse(.25/0)、soft_guard(0/.0001)、combined(.25/.0001)。E95とE98の単独判定は維持して組合せのみ新仮説。全条件同数の提案/採否乱数、RNG分離。既存CPU候補12例と採否3108例の監査合格を要求、実親/B8192で全16層感度/共有pool/統計/合法性/FP32/候補順位NumPy一致を監査して全条件合格。凍結23ソース一致。
+全4条件のCE選択モデルは親97.64%/CE.07637000694274902。combinedも改善なし。FINAL_DECISION failed_short_screen、追加データ順・長時間なし。CE最小モデル選択なので、途中の一時的なaccuracyを採択に使わない。
+root tdt_mnist/results/e99-v60-20260921、report_v60_e99.py、ログ/tmp/tdt-e99.log、session18271 exit0。GPU学習終了。次回は別仮説の短時間探索へ。
+E98アーカイブ54ファイル、CRC/個別SHA256/全体SHA256合格。E99未アーカイブ、全結果とソースは保存済み。

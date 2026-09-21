@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "numpy_legal_edge_ranking": true,
+  "rows": [
+    {
+      "count": 32,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "count": 32,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "count": 32,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "count": 64,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "count": 64,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "count": 64,
+      "case": "ties",
+      "passed": true
+    }
+  ]
+}

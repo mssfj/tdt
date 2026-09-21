@@ -1,0 +1,7 @@
+TDT v6.42 — E92採用変更後の感度記憶減衰、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE91実施は進捗、本ターンE92を新規実施。
+E92_ACCEPTED_DISCOUNT_PROTOCOL.md事前登録。原初期化seed0各30秒、ReLU/9×10/99954三値/16層/A8/固定scale/B128/radius.05/nested32/通常FP32選択・独立guard。逆伝播/STE/潜在連続重みなし、test0。
+guardで採用された重み変更のmaskを重み書込前に計算し、その重みの一次感度平均のみretention倍。rms1/half.5/clear0。二乗統計とstep数は維持。減衰後は不偏推定と主張しない。CPU100step×3retentionの独立NumPy監査合格、GPU全16層感度/共有pool/統計/候補/FP32採否に加えmask減衰・二乗統計/step不変を監査して合格。凍結20ソース一致。
+CE選択結果: rms93.56%/CE.2161815258026123、half93.54%/.22188492355346678、clear93.64%/.22169101333618163。clearの精度差は+0.08ppで事前登録+0.30ppに届かず、CEも悪化。failed_short_screen、追加seed・長時間なし。
+root tdt_mnist/results/e92-v60-20260921、report_v60_e92.py、ログ/tmp/tdt-e92.log、session78186。全3条件終了、次回新規仮説を短時間比較。
+E91アーカイブ55ファイル、CRC/個別SHA256/全体SHA256確認済み。E92アーカイブ未作成、ソース・結果はrootに保存済み。

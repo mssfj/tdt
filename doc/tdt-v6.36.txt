@@ -1,0 +1,6 @@
+TDT v6.36 — E86追加seed確認中（2026-09-21 UTC）
+主目標の同条件Backprop+STE超えは未達、test0。包括許可に従い継続。
+E86初回30秒: ReLU93.40%/CE0.22492756614685058、leaky05(傾き0.5)91.98%/CE0.2763261032104492、SiLU93.76%/CE0.20718357734680176。SiLUが+0.36ppかつ低CEで事前ゲートを満たしSELECTION.jsonに選択済み。追加seed1/2のReLU対SiLU各30秒を開始した。
+現在session92181、ログ/tmp/tdt-e86-s1.logと/tmp/tdt-e86-s2.log。root tdt_mnist/results/e86-v60-20260921。直近seed1はReLU93.16%/CE0.2224499725341797、SiLU92.98%/CE0.23068422470092773で両指標悪化。残りseed2は実行中。現時点で全seed改善条件は満たせないが、予定の比較完了後にreport_v60_e86.pyで確定判定を保存する。条件変更しない。
+SiLU改善が再現した場合だけ同じSiLU-STEを用意する計画だったが、まだSTE実験は開始していない。準備としてexperiment_v59.pyのforward/train_bpとE24-manifestを確認したのみ。既存強いSTE条件はgain.5/lr.003/fixedscale/B128/最大100epoch、validation CE改善1e-5、stale5毎lr半減(min1e-5)、epoch30以上かつstale20で停止。この対照を不利な時間予算で制限しない。活性化変更による差を学習則改善と混同しない。
+E85アーカイブ53ファイルは今回CRC/SHA256確認済み。E86は実行中で未アーカイブ。次ターンはsession92181とreportを確認する。

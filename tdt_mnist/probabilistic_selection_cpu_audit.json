@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "decimal_probability_oracle": true,
+  "shift_invariance": true,
+  "cases": 48
+}

@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "numpy_time_series_oracle": true,
+  "rows": [
+    {
+      "kind": "rms",
+      "case": "random",
+      "steps": 100,
+      "passed": true
+    },
+    {
+      "kind": "rms",
+      "case": "zeros",
+      "steps": 100,
+      "passed": true
+    },
+    {
+      "kind": "rms",
+      "case": "alternating",
+      "steps": 100,
+      "passed": true
+    },
+    {
+      "kind": "rms",
+      "case": "outlier",
+      "steps": 100,
+      "passed": true
+    },
+    {
+      "kind": "absolute",
+      "case": "random",
+      "steps": 100,
+      "passed": true
+    },
+    {
+      "kind": "absolute",
+      "case": "zeros",
+      "steps": 100,
+      "passed": true
+    },
+    {
+      "kind": "absolute",
+      "case": "alternating",
+      "steps": 100,
+      "passed": true
+    },
+    {
+      "kind": "absolute",
+      "case": "outlier",
+      "steps": 100,
+      "passed": true
+    }
+  ]
+}

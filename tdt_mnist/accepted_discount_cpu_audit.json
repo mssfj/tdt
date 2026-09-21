@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "numpy_event_sequence": true,
+  "rows": [
+    {
+      "retention": 0.0,
+      "steps": 100,
+      "passed": true
+    },
+    {
+      "retention": 0.5,
+      "steps": 100,
+      "passed": true
+    },
+    {
+      "retention": 1.0,
+      "steps": 100,
+      "passed": true
+    }
+  ]
+}

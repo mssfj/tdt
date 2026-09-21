@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "numpy_oracle": true,
+  "zero_strength_matches_baseline": true,
+  "rows": [
+    {
+      "strength": 0.0,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "strength": 0.0,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "strength": 0.0,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "strength": 0.0,
+      "case": "blocked",
+      "passed": true
+    },
+    {
+      "strength": 0.25,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "strength": 0.25,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "strength": 0.25,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "strength": 0.25,
+      "case": "blocked",
+      "passed": true
+    },
+    {
+      "strength": 1.0,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "strength": 1.0,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "strength": 1.0,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "strength": 1.0,
+      "case": "blocked",
+      "passed": true
+    }
+  ]
+}

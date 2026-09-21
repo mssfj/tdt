@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "numpy_loss_oracle": true,
+  "rows": [
+    {
+      "objective": "ce",
+      "scale": 0.0,
+      "passed": true
+    },
+    {
+      "objective": "ce",
+      "scale": 1.0,
+      "passed": true
+    },
+    {
+      "objective": "ce",
+      "scale": 100.0,
+      "passed": true
+    },
+    {
+      "objective": "softplus",
+      "scale": 0.0,
+      "passed": true
+    },
+    {
+      "objective": "softplus",
+      "scale": 1.0,
+      "passed": true
+    },
+    {
+      "objective": "softplus",
+      "scale": 100.0,
+      "passed": true
+    },
+    {
+      "objective": "sigmoid",
+      "scale": 0.0,
+      "passed": true
+    },
+    {
+      "objective": "sigmoid",
+      "scale": 1.0,
+      "passed": true
+    },
+    {
+      "objective": "sigmoid",
+      "scale": 100.0,
+      "passed": true
+    }
+  ]
+}

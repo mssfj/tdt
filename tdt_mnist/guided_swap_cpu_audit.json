@@ -1,0 +1,222 @@
+{
+  "passed": true,
+  "independent_exhaustive_pair_oracle": true,
+  "rows": [
+    {
+      "shape": [
+        4,
+        9
+      ],
+      "full": false,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        4,
+        9
+      ],
+      "full": false,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        4,
+        9
+      ],
+      "full": false,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "shape": [
+        4,
+        9
+      ],
+      "full": false,
+      "case": "constant_codes",
+      "passed": true
+    },
+    {
+      "shape": [
+        4,
+        9
+      ],
+      "full": true,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        4,
+        9
+      ],
+      "full": true,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        4,
+        9
+      ],
+      "full": true,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "shape": [
+        4,
+        9
+      ],
+      "full": true,
+      "case": "constant_codes",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "full": false,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "full": false,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "full": false,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "full": false,
+      "case": "constant_codes",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "full": true,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "full": true,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "full": true,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "shape": [
+        10,
+        81
+      ],
+      "full": true,
+      "case": "constant_codes",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "full": false,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "full": false,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "full": false,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "full": false,
+      "case": "constant_codes",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "full": true,
+      "case": "random",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "full": true,
+      "case": "zeros",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "full": true,
+      "case": "ties",
+      "passed": true
+    },
+    {
+      "shape": [
+        81,
+        90
+      ],
+      "full": true,
+      "case": "constant_codes",
+      "passed": true
+    }
+  ]
+}

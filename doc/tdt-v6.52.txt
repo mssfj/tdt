@@ -1,0 +1,8 @@
+TDT v6.52 — E101後期確率的候補選択、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE100実施は進捗、本ターンE101を新規実施。
+E101_PROB_SELECTION_PROTOCOL.md事前登録。共通E71 seed0 best（97.64%/CE.07637000694274902、親学習3765.13秒）から統計reset各30秒。ReLU/9×10/99954三値/16層/A8/固定scale/B8192/radius.01/nested32、逆伝播/STE/潜在連続重みなし、test0。同一親データ順比較。
+rmsはselection最小/guard厳密改善、prob_selectは7nested候補（stay含む）をexp(-(CE-minCE)/.0001)比例確率で抽選しguard厳密改善、prob_bothは同抽選とguard温度.0001を組合せ。全条件同数の採否系乱数、data/proposalから分離。重複候補も7indexのまま抽選。stay回数・非改善selection数・非改善guard採用数をsummaryへ保存。validationモデル選択は通常CE。
+CPU48ケースのDecimal累積確率/定数シフト/温度0argmin一致監査合格。学習前の乱数0境界テストで極小確率underflowを検出し、T>0かつu==0は最初の候補を返す処理を追加して修正。既存guard3108例も合格。全16層GPU監査と同一親codes/scales一致、凍結20ソース一致確認済み。
+CE選択結果: rms97.64%/CE.07637000694274902、prob_select97.60%/.07593754205703736、prob_both97.62%/.07628810863494873。両候補はCE改善したが精度低下、failed_short_screen。追加データ順・長時間なし。
+root tdt_mnist/results/e101-v60-20260921、report_v60_e101.py、ログ/tmp/tdt-e101.log、session74039 exit0。GPU学習終了。次回別仮説の短時間探索へ。
+E100アーカイブ57ファイル、CRC/個別SHA256/全体SHA256合格。E101未アーカイブ、全結果とソース保存済み。

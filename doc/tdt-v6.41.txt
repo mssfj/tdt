@@ -1,0 +1,7 @@
+TDT v6.41 — E91提案用CE温度、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE90実施は進捗、本ターンE91を新規実施。
+E91_TEMPERATURE_PROTOCOL.md事前登録。原初期化seed0各30秒、共通ReLU/9×10/99954三値/16層/A8/固定scale/B128/radius.05/nested32/FP32選択・独立guard。逆伝播/STE/潜在連続重みなし、test0。
+有限差分提案用損失だけT*CE(logits/T,y)に変更、rms T1/t05 T.5/t2 T2。通常CEによる採否とvalidation選択を維持。推論温度・モデルに変更なし。CPU NumPy logsumexp9ケースと定数シフト不変性、全条件GPU全16層監査合格。初期重み・scaleがinitial(0)と一致、保存ソース一致をFINAL_INTEGRITY_AUDIT.jsonに記録。
+CE選択結果: rms93.74%/CE.2142858428955078、t05 92.70%/.37417300872802733、t2 93.46%/.24015898323059082。failed_short_screen、追加seed・長時間なし。今回の初期短時間条件では温度変更の効果なし、全条件への一般化はしない。
+root tdt_mnist/results/e91-v60-20260921、report_v60_e91.py、ログ/tmp/tdt-e91.log。session7470終了。次回新しい学習則仮説の短時間比較へ。
+E90アーカイブ57ファイル、CRC/個別SHA256/全体SHA256合格。E91アーカイブ未作成、ソース・結果はrootへ保存済み。

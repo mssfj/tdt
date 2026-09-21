@@ -1,0 +1,8 @@
+TDT v6.47 — E96後期提案用マージン損失、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE95追加検証確定は進捗、本ターンE96を新規実施。
+E96_MARGIN_PROTOCOL.md事前登録。共通E71 seed0 best（97.64%/CE.07637000694274902、親学習3765.1317403898574秒）から統計reset、各30秒。ReLU/9×10/99954三値/16層/A8/固定scale/B8192/radius.01/nested32/通常FP32選択・独立guard、逆伝播/STE/潜在連続重みなし、test0。独立モデルseed比較ではない。
+提案用有限差分の損失のみ変更し、rms通常CE、softplus(max誤答logit-正解logit)、sigmoid(同差)を比較。採否/validation/CEモデル選択は通常CEで固定。E42の採否変更とは別。
+CPU独立NumPy3指標×3尺度・定数シフト不変性に合格。実親/B8192で全16層scalar/vector有限差分相対1%未満、共有pool正逆、初回統計、三値合法性、通常FP32採否1e-6を監査して全条件合格。凍結19ソース一致。
+CE選択結果: rms97.64%/CE.07637000694274902、softplus97.64%/.07637000694274902、sigmoid97.62%/.07635398273468018。対照/softplusは親を選択、sigmoidはわずかなCE改善と精度低下。failed_short_screen、追加データ順・長時間なし。
+root tdt_mnist/results/e96-v60-20260921、report_v60_e96.py、ログ/tmp/tdt-e96.log、session67940終了。次回は別の学習則仮説の短時間比較へ。
+E95アーカイブ94ファイルは前回CRC/個別SHA256/全体SHA256確認済み。E96アーカイブ未作成、全結果とソースはrootに保存済み。

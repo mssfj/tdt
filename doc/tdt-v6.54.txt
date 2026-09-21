@@ -1,0 +1,8 @@
+TDT v6.54 — E103感度絶対値平均正規化、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE102実施は進捗、本ターンE103を新規実施。
+E103_ABSOLUTE_MOMENT_PROTOCOL.md事前登録。原初期化seed0各30秒、ReLU/9×10/99954三値/16層/A8/固定scale/B128/radius.05/nested32/通常FP32選択・独立guard。逆伝播/STE/潜在連続重みなし、test0。
+対照rmsは一次.9/二乗.99のbias補正後mhat/(sqrt(vhat)+1e-8)。absoluteは二乗統計をabs(g)の.99平均へ置換しmhat/(ahat+1e-8)。統計は候補順位専用で潜在重みではない。まれな大きい感度の影響を変える仮説。
+CPU独立NumPy100step×2方式×4ケース8例合格。GPU全16層scalar/vector感度相対1%未満/共有pool/方式別初回統計/合法候補/通常FP32採否合格。原初期化codes/scales一致、凍結21ソース一致確認済み。
+CE選択結果: rms93.84%/CE.20339255905151368、absolute93.52%/.21120137748718262。failed_short_screen、追加seed・長時間なし。
+root tdt_mnist/results/e103-v60-20260921、report_v60_e103.py、ログ/tmp/tdt-e103.log、session6105 exit0。GPU学習終了。次回別仮説の短時間探索へ。
+E102アーカイブ56ファイル、CRC/個別SHA256/全体SHA256合格。E103未アーカイブ、全結果とソース保存済み。

@@ -1,0 +1,8 @@
+TDT v6.53 — E102初期の学習例別感度制限、不採択（2026-09-21 UTC）
+主目標未達、包括許可継続。前ターンE101実施は進捗、本ターンE102を新規実施。
+E102_CLIPPED_SENSITIVITY_PROTOCOL.md事前登録。後期局所探索から原初期化の学習則探索へ戻る。原初期化seed0各30秒、ReLU/9×10/99954三値/16層/A8/固定scale/B128/radius.05/nested32/通常FP32選択・独立guard。逆伝播/STE/潜在連続重みなし、test0。
+層出力CE有限差分感度の例ごとのRMSを取り、ratio×batch平均RMSを超える例の感度を縮小してから入力との積で重み感度へ変換。rms制限なし、clip1 ratio1、clip025 ratio.25。一次.9/二乗.99のRMS正規化は共通。例重み付けは提案専用、通常CE感度の不偏推定とは主張しない。
+CPU12ケース独立NumPy（乱数/零/外れ値/微小値）合格、GPU全16層scalar/vector制限後感度相対1%未満/共有pool/統計/合法性/通常FP32採否合格、原初期化codes/scales一致、凍結20ソース一致確認済み。
+CE選択結果: rms93.48%/CE.2202352897644043、clip1 93.42%/.2218476203918457、clip025 92.98%/.26510149459838867。failed_short_screen、追加seed・長時間なし。
+root tdt_mnist/results/e102-v60-20260921、report_v60_e102.py、ログ/tmp/tdt-e102.log、session65514 exit0。GPU学習終了。次回は別仮説の短時間探索へ。
+E101アーカイブ58ファイル、CRC/個別SHA256/全体SHA256合格。E102未アーカイブ、全結果とソース保存済み。

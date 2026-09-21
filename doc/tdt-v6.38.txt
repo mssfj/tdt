@@ -1,0 +1,7 @@
+TDT v6.38 — E87不採択・E88無効化・E88R2開始（2026-09-21 UTC）
+主目標未達、test0。包括許可に従い継続。
+E87確定: cyclic93.60%/CE0.21270926666259765、head_interleave92.72%/CE0.24013381309509277、reverse92.76%/CE0.22424203796386719。failed_short_screen。追加seed/長時間なし。E86アーカイブ86ファイルはCRC/SHA256確認済み。E87アーカイブ未作成。
+E88は有限差分の二次応答を使う新候補。一次Gと非負対角二次Hをbeta.9で平均し、合法三値差deltaの予測G*delta+0.5*lambda*H*delta^2で順位付け。lambda.1/1対RMS、ReLU/B128/radius.05/原初期化各30秒、FP32選択/独立guard。Hは量子化モデルの真のHessianではなく有限幅の近似。CPU既知二次関数とNumPy候補参照は合格。
+E88実行中にコードレビューでrun()がself.curvature参照を置換し、eager監査後にGraphの書込先と乖離する不備を発見。PID153176のみSIGTERMで停止、session57196 exit143確認。results/e88-v60-20260921/INVALIDATED.jsonとfailure.logに保存、全E88結果除外。旧ソース/ログ/checkpointを保持。
+E88R2はcurvature_moment_engine_v2.pyで二次応答bufferをsuper構築前に確保しrun()内copy_で更新。audit_v60_e88r2.pyは全16層一次/二次scalar/vector相対1%未満、共有pool、buffer data_ptr不変、別batchでeager/Graphの値一致を監査。比較条件/閾値はE88と同じで別rootへ。CPU再監査合格。E88R2_CURVATURE_PROTOCOL.md事前登録。
+現在session33693、ログ/tmp/tdt-e88r2.log、root tdt_mnist/results/e88r2-v60-20260921。report_v60_e88r2.pyで集計/選択。対照+0.30pp以上かつ低CEなら最小CE候補を追加seed1/2各30秒で対照と比較、両方高精度/低CEが必要。未達なら長時間なし。GPU監査未完の段階、結果未判定。凍結ソースを変更しない。次ターンは同じsessionとログを確認する。
