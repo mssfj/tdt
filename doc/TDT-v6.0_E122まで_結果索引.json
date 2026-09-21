@@ -1,0 +1,942 @@
+[
+  {
+    "experiment_root": "tdt_mnist/results/e100-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e100-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e101-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e101-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e102-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e102-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e103-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e103-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e104-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e104-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_replication",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e105-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e105-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e106-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e106-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e107-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e107-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e108-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e108-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e109-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e109-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e110-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e110-v60-20260921/FINAL_DECISION.json",
+        "status": "passed_short_replication",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e111-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e111-v60-20260921/FINAL_DECISION.json",
+        "status": "passed_short_replication",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e112-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e112-v60-20260921/FINAL_STATUS.json",
+        "status": "failed_matched_ste_seed",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e113-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e113-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e114-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e114-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e115-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e115-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e116-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e116-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e117-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e117-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e118-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e118-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e119-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e119-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e120-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e120-v60-20260921/FINAL_DECISION.json",
+        "status": "passed_short_replication",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e121-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e121-v60-20260921/FINAL_DECISION.json",
+        "status": "passed_short_replication",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e122-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e122-v60-20260921/FINAL_STATUS.json",
+        "status": "failed_matched_ste_seed",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e31-e34-v60-20260916",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e35-e36-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e37a-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e38-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e39-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e40-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e41-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e42-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e43-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e43r2-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e43r2-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e44-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e44-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e44b-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e44b-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e45-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e45-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e45b-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e45b-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e46-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e46-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e47-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e47r2-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e47r2-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e48-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e48-v60-20260920/FINAL_STATUS.json",
+        "status": "failed_matched_seed",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e49-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e49-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e50-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e51-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e51-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e52-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e52-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e53-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e53r2-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e54-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e54-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e55-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e56-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e56-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e57-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e57-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e58-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e58-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e59-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e59-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": null
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e60-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e60-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e61-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e61-v60-20260920/REPLICATION_STATUS.json",
+        "status": "complete",
+        "passed": true,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e62-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e62-v60-20260920/REPLICATION_STATUS.json",
+        "status": "complete",
+        "passed": false,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e63-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e63-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e64-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e64-v60-20260920/REPLICATION_STATUS.json",
+        "status": "complete",
+        "passed": true,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e65-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e65-v60-20260920/REPLICATION_STATUS.json",
+        "status": "complete",
+        "passed": true,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e66-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e66-v60-20260920/FINAL_DECISION.json",
+        "status": null,
+        "passed": null,
+        "adopted": false
+      },
+      {
+        "file": "tdt_mnist/results/e66-v60-20260920/REPLICATION_STATUS.json",
+        "status": "complete",
+        "passed": false,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e67-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e67r2-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e67r2-v60-20260920/FINAL_STATUS.json",
+        "status": "failed_matched_ste_seed",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e68-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e68-v60-20260920/SCREEN_FINISHED.json",
+        "status": "complete",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e69-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e69r2-v60-20260920",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e70-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e70-v60-20260920/RESAMPLING_STATUS.json",
+        "status": "complete",
+        "passed": true,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e71-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e71-v60-20260920/FINAL_STATUS.json",
+        "status": "failed_matched_ste_seed",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e72-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e72-v60-20260920/FINAL_DECISION.json",
+        "status": "failed_short_replication",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e73-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e73-v60-20260920/FINAL_DECISION.json",
+        "status": "failed_resampling",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e74-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e74-v60-20260920/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e75-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e75-v60-20260920/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e76-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e76-v60-20260920/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e77-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e77-v60-20260920/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e78-v60-20260920",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e78-v60-20260920/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e79-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e79-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e80-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e80-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e81-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e81-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e82-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e82-v60-20260921/FINAL_DECISION.json",
+        "status": "passed_short_replication",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e83-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e83-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_replication",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e84-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e84-v60-20260921/FINAL_STATUS.json",
+        "status": "failed_matched_ste_seed",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e85-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e85-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e86-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e86-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_replication",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e87-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e87-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e88-v60-20260921",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e88r2-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e88r2-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e89-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e89-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e90-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e90-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e91-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e91-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e92-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e92-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e93-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e93-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e94-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e94-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e95-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e95-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_resampling",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e96-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e96-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e97-v60-20260921",
+    "markers": []
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e97r2-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e97r2-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e98-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e98-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  },
+  {
+    "experiment_root": "tdt_mnist/results/e99-v60-20260921",
+    "markers": [
+      {
+        "file": "tdt_mnist/results/e99-v60-20260921/FINAL_DECISION.json",
+        "status": "failed_short_screen",
+        "passed": null,
+        "adopted": false
+      }
+    ]
+  }
+]
