@@ -1,0 +1,4 @@
+TDT v6.81 — E119難例重視感度は未達（2026-09-21 UTC）
+
+原初期化seed0各30秒。CE選択validationは通常CE感度93.66%/CE0.2259827267、gamma1は93.34%/0.2648521835、gamma2は93.28%/0.3038673294。両候補とも精度・CEが悪化しfailed_short_screen。追加seed・長時間実験なし、test0。提案感度のみ変更し、採否・validationは通常CEを維持。
+全3条件の原初期化code/scale一致、全16層scalar/vector感度・共有pool等の監査合格、凍結ソース一致をINTEGRITY_AUDIT.jsonに保存。独立NumPy loss監査315ケース合格。保存ZIPはCRC・各ファイルSHA256・ZIP SHA256を検証。Backprop+STE超えの目標は未達。

@@ -1,0 +1,2 @@
+TDT v6.88 — E122事前監査合格・原初期化学習開始
+全3段階B128/512/8192で全16層感度・行正規化・候補合法性・候補CEのfull forward一致を確認。PREFLIGHT_REVIEW.jsonに検証結果を保存。seed0原初期化code/scale一致、16層統計ゼロ、ソース20件一致。90秒時点CE選択validation96.54%/CE0.1184049328。最終値ではなくSTE98.10%未達、test0。session14817で事前固定条件の学習継続中。

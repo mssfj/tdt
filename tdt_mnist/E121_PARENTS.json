@@ -1,0 +1,14 @@
+{
+  "0": {
+    "path": "/root/tdt/tdt_mnist/results/e120-v60-20260921/screen/p1-s0/last.pt",
+    "sha256": "7e9140edfdc3fb4e7d5edd092f477118240f0d5d8e553e1860477bbe3e336745"
+  },
+  "1": {
+    "path": "/root/tdt/tdt_mnist/results/e120-v60-20260921/screen/p1-s1/last.pt",
+    "sha256": "3844301227d42585b24448547da8982575a83275348efa4be56f79fa08d16a36"
+  },
+  "2": {
+    "path": "/root/tdt/tdt_mnist/results/e120-v60-20260921/screen/p1-s2/last.pt",
+    "sha256": "91b3c055c1d27ca012fabca1db92b55efb7be7c4bc70767a5ea3ddcbd0532521"
+  }
+}

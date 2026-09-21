@@ -1,0 +1,2 @@
+TDT v6.85 — E121共通途中状態での行スコア正規化
+E120の3seed短時間改善と監査保存完了後、E121_MID_ROW_SCORE_PROTOCOL.mdを事前登録。各seedのE120 p1 last.pt共通親からB512、統計resetで行正規化なし/あり各30秒を比較する。全3seed精度・CE改善かつ平均+0.10ppを要求。長時間学習とtestはまだ実施しない。

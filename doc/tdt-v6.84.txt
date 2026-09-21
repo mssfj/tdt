@@ -1,0 +1,11 @@
+TDT v6.84 — E120出力行スコア正規化の追加seed判定
+
+判定: passed_short_replication。改善学習則としては未採択、test0。
+seed0 p05: CE選択validation精度93.38%、CE0.214521370316、学習30.199秒。
+seed0 p1: CE選択validation精度93.88%、CE0.203441186523、学習30.198秒。
+seed0 rms: CE選択validation精度93.10%、CE0.229595147705、学習30.193秒。
+seed1 p1: CE選択validation精度94.26%、CE0.191534068298、学習30.144秒。
+seed1 rms: CE選択validation精度93.16%、CE0.220976338196、学習30.145秒。
+seed2 p1: CE選択validation精度93.98%、CE0.203604450226、学習30.148秒。
+seed2 rms: CE選択validation精度92.58%、CE0.237632881927、学習30.146秒。
+全7条件の原初期化一致・全16層監査・凍結ソース一致を確認。CPU独立NumPy180ケース合格。短時間比較は最終精度の改善を証明しない。Backprop+STE超えの主目標は未達。

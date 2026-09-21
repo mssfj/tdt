@@ -1,0 +1,5 @@
+TDT v6.80 — E119難例重視感度比較開始（2026-09-21 UTC）
+
+E118未達後E119_FOCAL_SENSITIVITY_PROTOCOL.md事前登録。原初期化seed0各30秒、B128/radius.05/RMS/nested32。rms通常CE対g1/g2：(1-p_correct)^gamma*CE（gamma1/2）の有限差分提案感度。候補採否/validation/checkpointは通常CE固定。入力・モデル共通、逆伝播/STE/潜在重みなし、test0。
+CPU独立NumPy参照315ケース合格。全16層有限差分/共有pool/統計/合法候補/FP32評価監査後reset、ソース凍結。session42369稼働、ログ/tmp/tdt-e119.log、report_v60_e119.py。同一session確認し重複起動しない。対照+0.30pp以上低CEの最小CE候補のみ独立初期化seed1/2へ、双方高精度低CE必要。未達長時間なし。
+E118以前アーカイブ検証済み、E119未完了なので未作成。目的未達。

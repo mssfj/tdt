@@ -1,0 +1,10 @@
+TDT v6.86 — E121共通途中状態での出力行スコア正規化判定
+
+判定: passed_short_replication。未採択、test0。
+seed0 p1: CE選択validation精度95.94%、CE0.139278807449、追加学習30.152秒。
+seed0 rms: CE選択validation精度95.80%、CE0.142107654572、追加学習30.209秒。
+seed1 p1: CE選択validation精度95.68%、CE0.138723229980、追加学習30.157秒。
+seed1 rms: CE選択validation精度95.62%、CE0.144058588791、追加学習30.209秒。
+seed2 p1: CE選択validation精度95.66%、CE0.142336623383、追加学習30.157秒。
+seed2 rms: CE選択validation精度94.76%、CE0.162900856781、追加学習30.160秒。
+各seedの共通親はE120 p1 last.pt。全6条件の親モデル一致・全16層監査・凍結ソース一致を確認。親学習約30秒は別途必要。初期E120の効果とは分離する。短時間比較は最終精度改善を証明しない。Backprop+STE超えの主目標は未達。
