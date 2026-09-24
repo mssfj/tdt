@@ -1,0 +1,7 @@
+{
+  "path": "/root/tdt/tdt_mnist/results/e122-v60-20260921/trajectories/s0/best.pt",
+  "sha256": "24e7068de3f4717cc5870ee2f296b3e2089ce38c970fc0eda40b993824050055",
+  "initialization_seed": 0,
+  "validation_accuracy": 0.9738,
+  "validation_loss": 0.08612858047485351
+}
