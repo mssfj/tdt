@@ -1,0 +1,150 @@
+[
+  {
+    "file": "TDT-v6.0_E133_実験データ.zip",
+    "bytes": 144200959,
+    "sha256": "d7dfc5b136b1b631e566bd8f574197ae4bb578828aa33cc21d8f9648e45521d9",
+    "parts": [
+      {
+        "file": "TDT-v6.0_E133_実験データ.zip.part000",
+        "bytes": 50331648,
+        "sha256": "cfa4ad7ce2bdb8e03d73bc7fd36a3d742e96f00f8ef1e5b6dfae6654413943fc"
+      },
+      {
+        "file": "TDT-v6.0_E133_実験データ.zip.part001",
+        "bytes": 50331648,
+        "sha256": "000cdf8f7db32d4c68a220b391a76b9aa72680225c87591e89356438f371c46f"
+      },
+      {
+        "file": "TDT-v6.0_E133_実験データ.zip.part002",
+        "bytes": 43537663,
+        "sha256": "49f6789c8767781a09994114eaa79bd6626061c1735d24d73b33a61a869ddaf7"
+      }
+    ]
+  },
+  {
+    "file": "TDT-v6.0_E134_実験データ.zip",
+    "bytes": 747691908,
+    "sha256": "103a20de4bacbaa578e3ae08d7eea77a3b1be7ccabf766a3cb0ab183e58f9dfd",
+    "parts": [
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part000",
+        "bytes": 50331648,
+        "sha256": "201e661daa33e63173346a759e9b7637c780f5367a9b07ac43c9f4cee3116720"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part001",
+        "bytes": 50331648,
+        "sha256": "715848c46d990a0909ca22f818fc7f8a9085a98a89ee4a7bb1e13b26c1c3f0dd"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part002",
+        "bytes": 50331648,
+        "sha256": "a4cac8e30ec7948b2bdfc4e79002050b4ca9779128542ba9fd0ea5156f5549e7"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part003",
+        "bytes": 50331648,
+        "sha256": "5ef4e8b0da3fa32935d1278656a46df7b58c8ab0faa94ae50e4a065cc1d8b0f6"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part004",
+        "bytes": 50331648,
+        "sha256": "cd907cdc00642012c9b6fc3a5a660307787d098edb5f6973de24f38d1f6a0745"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part005",
+        "bytes": 50331648,
+        "sha256": "4ff831625c06a07aadec7cc6fb2b21805eb3b493ae396db6403c18ee825de5ee"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part006",
+        "bytes": 50331648,
+        "sha256": "1e08e935cfbf9e651ee15272c0ebb5c9b01aa2b714cbc30a371c22627fcbae00"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part007",
+        "bytes": 50331648,
+        "sha256": "106eac241ca105d3129b3eb31ca879947fd27bd8413c64dc006fba5f56c6893f"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part008",
+        "bytes": 50331648,
+        "sha256": "67f60ee4bf78b6298b0dba38004846888c1eb806e4ca799867b670c91b1d5bea"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part009",
+        "bytes": 50331648,
+        "sha256": "1226ca8cc3a8122cdf5beb819b69dbc8c6740971cd840ade46fc4e236867c84d"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part010",
+        "bytes": 50331648,
+        "sha256": "83457f15ed56a6a659df4ac06556a98b4e05bf08b9b4951500fad8b57006107f"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part011",
+        "bytes": 50331648,
+        "sha256": "20f346e23e61948b07f084c7e681288967d8ceb40f584e7101731b0853a875b7"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part012",
+        "bytes": 50331648,
+        "sha256": "0ce2a59c42ef5bdde85566e5cb39172ecf0f3801389903e2ad3813184ddd7ff1"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part013",
+        "bytes": 50331648,
+        "sha256": "8d5b7cdd3b35761878bf95b6e3ce74a38ead8e4050e224b6a00de9a84b5e33ef"
+      },
+      {
+        "file": "TDT-v6.0_E134_実験データ.zip.part014",
+        "bytes": 43048836,
+        "sha256": "523a5f738936f3ef25850730a9e37a9dcb2f7d4a15f191ac4b0b56b256134de2"
+      }
+    ]
+  },
+  {
+    "file": "TDT-v6.0_E135_実験データ.zip",
+    "bytes": 106192739,
+    "sha256": "aa8f662e6819dacd17aaf870b4c88425ec91cd31f82685d5586ea4b94a5f4b37",
+    "parts": [
+      {
+        "file": "TDT-v6.0_E135_実験データ.zip.part000",
+        "bytes": 50331648,
+        "sha256": "72d4252a86dd2475f444d41776159958ad49033935ee4a9dfcd6d7fcfaceacb0"
+      },
+      {
+        "file": "TDT-v6.0_E135_実験データ.zip.part001",
+        "bytes": 50331648,
+        "sha256": "6d544880e2483ca30682d0e520b00c79b82d6df16bab5008d45ab9795c5a8a8b"
+      },
+      {
+        "file": "TDT-v6.0_E135_実験データ.zip.part002",
+        "bytes": 5529443,
+        "sha256": "b682bfe13f836d10b23594c0b4370686a9845dcf766a2411a08cb269718585a4"
+      }
+    ]
+  },
+  {
+    "file": "TDT-v6.0_E136_実験データ.zip",
+    "bytes": 104367504,
+    "sha256": "af832b815b5963daefdd5924ea7e24a9606e4534fa749eaeb19494ae9aa544c8",
+    "parts": [
+      {
+        "file": "TDT-v6.0_E136_実験データ.zip.part000",
+        "bytes": 50331648,
+        "sha256": "579d833b1c8e502803e1587a9014fd2e2cda8447ea328a6194f744d137a6ef6a"
+      },
+      {
+        "file": "TDT-v6.0_E136_実験データ.zip.part001",
+        "bytes": 50331648,
+        "sha256": "892e626f8cccef5180906f7ef11587baf0bfb133f996d637827e35e2553f5aa4"
+      },
+      {
+        "file": "TDT-v6.0_E136_実験データ.zip.part002",
+        "bytes": 3704208,
+        "sha256": "1345926cd053c2f72fa9d7c8d83dfbe4073c6855cd263156597fa0248b4572fe"
+      }
+    ]
+  }
+]

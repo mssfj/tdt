@@ -1,0 +1,8 @@
+# Python runtime caches
+__pycache__/
+
+# Reconstruct these archives from doc/experiment_archive_parts/
+/doc/TDT-v6.0_E133_実験データ.zip
+/doc/TDT-v6.0_E134_実験データ.zip
+/doc/TDT-v6.0_E135_実験データ.zip
+/doc/TDT-v6.0_E136_実験データ.zip
