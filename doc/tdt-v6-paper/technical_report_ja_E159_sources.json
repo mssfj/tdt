@@ -1,0 +1,242 @@
+{
+  "created": "2026-09-28",
+  "base_commit": "e10f4a870f8cb8e14228bab492ff2a322686aa1a",
+  "scope": "Source documents and code used in this synthesis; no model reevaluation or rerun of historical audits. Hashes identify inputs, not independent verification of every reported number.",
+  "sources": [
+    {
+      "path": "doc/TDT-v6.0_E123_後半行正規化.md",
+      "bytes": 3395,
+      "sha256": "3c8db55a2aad017774469edccd2f42066b4dbc7c30e2df959029b3f067778124"
+    },
+    {
+      "path": "doc/TDT-v6.0_E123_後半行正規化比較.md",
+      "bytes": 2253,
+      "sha256": "a26c81a02e49e22ce0ec328a1e4944df9c2b5e3117eb7ece96f5d0a0a162724e"
+    },
+    {
+      "path": "doc/TDT-v6.0_E124_後半候補品質診断.md",
+      "bytes": 5502,
+      "sha256": "1f358fab3bc983f6194a0df7c4d837fd51c3bb17f2af3f8be9d3e9cfa3627032"
+    },
+    {
+      "path": "doc/TDT-v6.0_E125_履歴長診断.md",
+      "bytes": 5920,
+      "sha256": "0066060728a635eaea6d4d2ef2da6ca37fbf2dc58901c0ff227b8ef36bf1bc41"
+    },
+    {
+      "path": "doc/TDT-v6.0_E126_実測再順位付け.md",
+      "bytes": 4832,
+      "sha256": "cf8a5df7de42b9d5791440f7e643630c98d08955afa6a94911d1bf9af4b1663e"
+    },
+    {
+      "path": "doc/TDT-v6.0_E127_全train適合と採否診断.md",
+      "bytes": 8524,
+      "sha256": "0c5ef2df8633a7c725ce502700102f6e39627ecc401ae081e935875484289434"
+    },
+    {
+      "path": "doc/TDT-v6.0_E128_CE改善と分類遷移.md",
+      "bytes": 7888,
+      "sha256": "7fd6884cfabed5fa86a05f8164f8463ec248dcb86a060d807b5e7967c90add9b"
+    },
+    {
+      "path": "doc/TDT-v6.0_E129_後半統計reset比較.md",
+      "bytes": 5509,
+      "sha256": "4daa99909d07c74341b3f31bfc32faed169c49be0908926081c474f8f0c75b59"
+    },
+    {
+      "path": "doc/TDT-v6.0_E130_過去選抜の再点検.md",
+      "bytes": 12185,
+      "sha256": "4e1c317ddb797cddd72b3a0c55668b4556cb2238abfc4467c36e325c250ca0a5"
+    },
+    {
+      "path": "doc/TDT-v6.0_E131_精度CE分離再確認.md",
+      "bytes": 8528,
+      "sha256": "2facd8324f7d35f87f9487a96d55a4018c29fc8bae93029136f1e93afaa9cbf7"
+    },
+    {
+      "path": "doc/TDT-v6.0_E132_固定1時間長期比較.md",
+      "bytes": 2218,
+      "sha256": "08776a01b5b24856ee5a46fb07496766514a67eae876d2b4a6516ea9f4ba1a67"
+    },
+    {
+      "path": "doc/TDT-v6.0_E133_長期追加seedとmargin診断.md",
+      "bytes": 8665,
+      "sha256": "fdac9ce0498e59799c6371e517e5a2246a9d3c3fbb02c778b00c6efd1f129c44"
+    },
+    {
+      "path": "doc/TDT-v6.0_E134_精度改善候補の存在と候補集合.md",
+      "bytes": 3252,
+      "sha256": "c07bdc9d60157306b305cece198fb2065613e615ea223bb651a9b5600e773cc7"
+    },
+    {
+      "path": "doc/TDT-v6.0_E135_候補生成と精度採否の分離比較.md",
+      "bytes": 3089,
+      "sha256": "e8490ab6a7548ae07cf827c1b344a52c6ae2724947a1bad6be0fe7ba9fd4bd60"
+    },
+    {
+      "path": "doc/TDT-v6.0_E136_候補数固定の順位外探索.md",
+      "bytes": 2468,
+      "sha256": "d7123fda099e9a9609bec85f80af2dd3c07277552fedcbc060983d39007eea9c"
+    },
+    {
+      "path": "doc/TDT-v6.0_E137_交互順位方式の抽出順再現性.md",
+      "bytes": 2713,
+      "sha256": "30b72215d0e748998fe585d53a0bf87236e9ddfda10862a206e356e0f4fe783a"
+    },
+    {
+      "path": "doc/TDT-v6.0_E138_後半のマージン採否.md",
+      "bytes": 2150,
+      "sha256": "69d413f1f55b9753d658f2feba30c97017f9b95e344e05f17fa3b192bd747634"
+    },
+    {
+      "path": "doc/TDT-v6.0_E139_softplus採否の抽出順確認.md",
+      "bytes": 2699,
+      "sha256": "b96f2cef1632c405489aec46299b12de00ccc80f525601e62cb7e0ca4e3f362a"
+    },
+    {
+      "path": "doc/TDT-v6.0_E140_softplusの分類遷移と採否診断.md",
+      "bytes": 2194,
+      "sha256": "3e56326e7a0df8938c57534dd2f354e465a9f104cb6042693a0e728a26cb79a7"
+    },
+    {
+      "path": "doc/TDT-v6.0_E141_全train精度採否の対照実験.md",
+      "bytes": 5268,
+      "sha256": "1ae792626aeeeecadb8ea662c9a277123731f42d444e5b31190ed8b58a42ebd1"
+    },
+    {
+      "path": "doc/TDT-v6.0_E142_train改善と検証改善の対応.md",
+      "bytes": 7315,
+      "sha256": "de93edd3c038a83183180c5fd6a6feba5a5c5851aeb1ed46174f78248ed0ed00"
+    },
+    {
+      "path": "doc/TDT-v6.0_E143_train部分集合の非悪化採否.md",
+      "bytes": 5392,
+      "sha256": "4a6fb85ceeea0237dffecc3f8b655de391e5f9d7a323138023d64a854dde464c"
+    },
+    {
+      "path": "doc/TDT-v6.0_E144_4分割採否の抽出順分割再現性.md",
+      "bytes": 5296,
+      "sha256": "a83928d7e1126f5c1407f270992bcea1319bda8bd7d3c2a33707ae0bac39944c"
+    },
+    {
+      "path": "doc/TDT-v6.0_E145_分類遷移の相殺と候補順位.md",
+      "bytes": 5264,
+      "sha256": "ffe0578738a92c3551f11f64468509262fec585d567b5f92bc6a4bc3d7fcb1c3"
+    },
+    {
+      "path": "doc/TDT-v6.0_E146_提案感度の目的関数比較.md",
+      "bytes": 5078,
+      "sha256": "75204118458adc26c1f08604fd62853ea9eada70293a85fc012671f423af2054"
+    },
+    {
+      "path": "doc/TDT-v6.0_E147_提案目的と統計再推定.md",
+      "bytes": 5836,
+      "sha256": "2e1380ed2544191b3ad14cec9d613df03b77309269d24602310fb91b981fbae3"
+    },
+    {
+      "path": "doc/TDT-v6.0_E148_推論形状に頑健な精度採否.md",
+      "bytes": 4895,
+      "sha256": "88e5460b0b5e32aecae3dc27e329f1b46c1ddda7896f97dc4b80277ed01d5c43"
+    },
+    {
+      "path": "doc/TDT-v6.0_E149_三値更新の相互作用診断.md",
+      "bytes": 5903,
+      "sha256": "41411288e1b6ed4c24b76048de1bf001f469e443c1c4d7c8c820b4e21f8cf58e"
+    },
+    {
+      "path": "doc/TDT-v6.0_E149_学習則としての次実験案.md",
+      "bytes": 3328,
+      "sha256": "a0b13f4fa5896cb355345771f7314762e7c4562c0b83e602c6bfa38c34d180f4"
+    },
+    {
+      "path": "doc/TDT-v6.0_E150_条件付き2座標候補生成.md",
+      "bytes": 6509,
+      "sha256": "475f43c8cfb25300c4d05399c1850ee4a320dbf775eb88517bf588d833a7a125"
+    },
+    {
+      "path": "doc/TDT-v6.0_E151_条件付き感度と有限変更の順位.md",
+      "bytes": 9926,
+      "sha256": "07584a40b2953c9ac952efe0556c149542f4b949395edd0b5a9c9b39e9417faa"
+    },
+    {
+      "path": "doc/TDT-v6.0_E152_条件付き候補順位の連続学習.md",
+      "bytes": 3137,
+      "sha256": "5ccf316c7c48df0d5bb7be21add0934606c09d2f5839656b31ca8e485b99639e"
+    },
+    {
+      "path": "doc/TDT-v6.0_E153_未整理課題の確認.md",
+      "bytes": 7229,
+      "sha256": "6973bb0201efd2d04e999e560a3a9fb7060f060a07aadca6d696777bd16705c3"
+    },
+    {
+      "path": "doc/TDT-v6.0_E154_感度誤差の分解.md",
+      "bytes": 1431,
+      "sha256": "2d9eea154e0332572c61abc68e13c67895c131dfe518d8cb90e8f618622a3d06"
+    },
+    {
+      "path": "doc/TDT-v6.0_E155_未整理課題の確認.md",
+      "bytes": 3925,
+      "sha256": "0d503a95008059bce79ed0e615739beac2bd024468e610b913de6e57c6273b84"
+    },
+    {
+      "path": "doc/TDT-v6.0_E156_未整理課題の確認.md",
+      "bytes": 8575,
+      "sha256": "5d14b5afe35d8a3cd1ec6cc2e2ee3f84114a8322adc7f5837193f682d82fc666"
+    },
+    {
+      "path": "doc/TDT-v6.0_E157_入力二次モーメント補正.md",
+      "bytes": 3316,
+      "sha256": "8207899793de9b3ac0833ff568d2ca17733f36c411af14053ee559f4d6e30040"
+    },
+    {
+      "path": "doc/TDT-v6.0_E158_phase1_補正再現確認.md",
+      "bytes": 2062,
+      "sha256": "e99c8f13f41a3c43e04403e4ee2a4dbf66b7fdf3fd1e37fb91db97f97d38e8d1"
+    },
+    {
+      "path": "doc/TDT-v6.0_E158_phase2_補正再現確認.md",
+      "bytes": 1298,
+      "sha256": "f8e78e5fc259e56c8f6e97bc6f91da630b1926e52218eb5bf4dc1c9a799dffe1"
+    },
+    {
+      "path": "doc/TDT-v6.0_E159_統計更新と抽出再現性.md",
+      "bytes": 4369,
+      "sha256": "5a31176daf77f48b6be1e492c01f44990d091a8e67264e1f9c70b84d7912d6b8"
+    },
+    {
+      "path": "doc/experiment_archive_parts/README.md",
+      "bytes": 1086,
+      "sha256": "441161d06a2fd6c4f58728db919b2f32631cadab218d1e822ce0628f7a4a43c2"
+    },
+    {
+      "path": "doc/tdt-v6-paper/README.md",
+      "bytes": 19218,
+      "sha256": "27c71975a5306ecb0c7514132edc10d00800cdb3d11bdc585326fb36b160ce99"
+    },
+    {
+      "path": "doc/tdt-v6-paper/manuscript_ja.md",
+      "bytes": 31337,
+      "sha256": "19b27fee8f9442d770353380957889099e4e77a7e923553978554c9ce6c7ac2a"
+    },
+    {
+      "path": "doc/tdt-v6-paper/verified_values.json",
+      "bytes": 5329,
+      "sha256": "4fece53adfd64185507624b4910b343777f00fcfd0ee2b811fba53f671e6ea55"
+    },
+    {
+      "path": "tdt_mnist/E159_HISTORY_EXTRACTION_PROTOCOL.md",
+      "bytes": 3604,
+      "sha256": "281374f80319c2372b3fc61308f7ddc9475b56988dcc22d5fa311705f40cf668"
+    },
+    {
+      "path": "tdt_mnist/run_v60_e153_e156.py",
+      "bytes": 30535,
+      "sha256": "e2f007fc8015f7d00fb196ace78e755191335f9700125f12917af1fec31b1f54"
+    },
+    {
+      "path": "tdt_mnist/run_v60_e159.py",
+      "bytes": 25599,
+      "sha256": "d976da32932c1a66b4f4bee871239615fa55cc5f189c6ddccbda53a7acbabc64"
+    }
+  ]
+}
