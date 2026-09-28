@@ -22,3 +22,7 @@ Fixed elapsed time includes generation, extra R/S/fulltrain forwards, normal val
 Stage/task/activation-stratified results; do not pool away sign reversals. Exploratory continuation criterion vs declared control: mean primary accuracy gain>=.04pp, all3seeds nonworse, mean parent gain>=0; same conditions in alternate numeric shape. Fixed96 and coverage reported; elapsed-time result primary. This is an engineering screen, not a statistical significance test. Many comparisons and only3seeds require independent later confirmation; failed criterion means no support here, not proof of no benefit.
 
 Expected training walltime: E153135min + E15554min + E15696min =285min, plus preparation/diagnostics/audits/archive (roughly6–8h total,16h cap). All experiments queued now; progress state distinguishes queued/running/complete/failed. Reports automatically written after each experiment; suite completes only after audits and archive CRC/SHA verification.
+
+## Explicit recovery r1
+
+Original run completed all144 E154 candidate measurements but stopped during summary JSON serialization of a NumPy int64 count; no training runs started. Original results/sources/FAILED and log are retained. r1 converts the count to Python int and uses a new results directory e153-e156-v60-20260926-r1. Measurements are repeated and audited; all scientific conditions, seeds, budgets and criteria unchanged. This is an explicit implementation-error recovery, not an automatic retry or an outcome-dependent redesign.

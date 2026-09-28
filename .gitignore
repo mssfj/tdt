@@ -20,3 +20,24 @@ __pycache__/
 /doc/TDT-v6.0_E150_実験データ.zip
 /doc/TDT-v6.0_E151_実験データ.zip
 /doc/TDT-v6.0_E152_実験データ.zip
+# E153-E159: binary observations are preserved in verified split ZIPs
+/doc/TDT-v6.0_E153-E156_実験データ.zip
+/doc/TDT-v6.0_E157_実験データ.zip
+/doc/TDT-v6.0_E158_実験データ.zip
+/doc/TDT-v6.0_E159_実験データ.zip
+/doc/TDT-v6.0_E153-E156_初回失敗記録.zip
+/tdt_mnist/results/e153-e156-v60-20260926/**/*.npz
+/tdt_mnist/results/e153-e156-v60-20260926/**/*.npy
+/tdt_mnist/results/e153-e156-v60-20260926/**/*.pt
+/tdt_mnist/results/e153-e156-v60-20260926-r1/**/*.npz
+/tdt_mnist/results/e153-e156-v60-20260926-r1/**/*.npy
+/tdt_mnist/results/e153-e156-v60-20260926-r1/**/*.pt
+/tdt_mnist/results/e157-v60-20260927/**/*.npz
+/tdt_mnist/results/e157-v60-20260927/**/*.npy
+/tdt_mnist/results/e157-v60-20260927/**/*.pt
+/tdt_mnist/results/e158-v60-20260927/**/*.npz
+/tdt_mnist/results/e158-v60-20260927/**/*.npy
+/tdt_mnist/results/e158-v60-20260927/**/*.pt
+/tdt_mnist/results/e159-v60-20260928/**/*.npz
+/tdt_mnist/results/e159-v60-20260928/**/*.npy
+/tdt_mnist/results/e159-v60-20260928/**/*.pt

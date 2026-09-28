@@ -12,7 +12,7 @@ from diagnose_v60_e127 import Evaluator, stats
 from diagnose_v60_e150 import order_edges, reference_edges, cpu_moment, measure
 from diagnose_v60_e151 import pool_edges, cpu_preflight
 from train_v60_e152 import sample, put, state
-ROOT=HERE/'results/e153-e156-v60-20260926'
+ROOT=HERE/'results/e153-e156-v60-20260926-r1'
 STAGES=['early','middle','late']; FIXED=[16,32,96,192]
 
 def read(p): return json.loads(p.read_text())
@@ -245,7 +245,7 @@ def diagnostic(data):
  dump(root/'measurements.json',dict(times=ts,rows=rows)); aggregates=[]; lines=['# E154：感度と有限三値変更のずれ','','36固定状態・144候補、同じR8192で比較。普通のA8、感度用stable A8、下流量子化を外した診断を分離。最後の条件は別関数の診断で、元モデルの真の微分ではない。','']
  def bad(pred,actual): return pred < -1e-7 and actual > 1e-7
  for stage in STAGES:
-  rs=[r for r in rows if r['stage']==stage]; part=dict(stage=stage,candidates=len(rs),raw_predicts_improve=sum(r['raw']<-1e-7 for r in rs),raw_improve_ordinary_worse=sum(bad(r['raw'],r['curves']['ordinary']['finite_ce_delta']) for r in rs),raw_improve_stable_direction01_worse=sum(bad(r['raw'],r['curves']['stable']['slopes']['0.01']) for r in rs),stable_direction01_improve_finite_worse=sum(bad(r['curves']['stable']['slopes']['0.01'],r['curves']['stable']['finite_ce_delta']) for r in rs),stable_finite_improve_ordinary_worse=sum(bad(r['curves']['stable']['finite_ce_delta'],r['curves']['ordinary']['finite_ce_delta']) for r in rs),quantized_vs_no_quant_finite_sign_disagree=sum(np.sign(r['curves']['ordinary']['finite_ce_delta'])!=np.sign(r['curves']['no_downstream_quant']['finite_ce_delta']) for r in rs)); aggregates.append(part); lines.append('- '+stage+': '+json.dumps(part,ensure_ascii=False))
+  rs=[r for r in rows if r['stage']==stage]; part=dict(stage=stage,candidates=len(rs),raw_predicts_improve=sum(r['raw']<-1e-7 for r in rs),raw_improve_ordinary_worse=sum(bad(r['raw'],r['curves']['ordinary']['finite_ce_delta']) for r in rs),raw_improve_stable_direction01_worse=sum(bad(r['raw'],r['curves']['stable']['slopes']['0.01']) for r in rs),stable_direction01_improve_finite_worse=sum(bad(r['curves']['stable']['slopes']['0.01'],r['curves']['stable']['finite_ce_delta']) for r in rs),stable_finite_improve_ordinary_worse=sum(bad(r['curves']['stable']['finite_ce_delta'],r['curves']['ordinary']['finite_ce_delta']) for r in rs),quantized_vs_no_quant_finite_sign_disagree=sum(int(np.sign(r['curves']['ordinary']['finite_ce_delta'])!=np.sign(r['curves']['no_downstream_quant']['finite_ce_delta'])) for r in rs)); aggregates.append(part); lines.append('- '+stage+': '+json.dumps(part,ensure_ascii=False))
  ranks=[]
  for seed in range(3):
   for stage in STAGES:
@@ -292,6 +292,10 @@ def finish():
 
 @torch.no_grad()
 def main():
+ import signal
+ def terminate(signum,frame):
+  raise TimeoutError('Suite terminated by time cap or external signal')
+ signal.signal(signal.SIGTERM,terminate)
  configs=freeze(); setup(0); progress(status='preparation'); old=getdata('mnist_old'); diagnostic(old); del old
  active=None; es=ev=alt=data=None
  for experiment in ['E153','E155','E156']:
