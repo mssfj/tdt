@@ -4,10 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 
-
-def digest_file(path):
-    with path.open('rb') as stream:
-        return hashlib.file_digest(stream, 'sha256').hexdigest()
+from archive_common import digest_file, select_archives
 
 
 def main():
@@ -18,9 +15,10 @@ def main():
         default=root.parent.parent / 'archive/doc/experiment_archive_parts',
         help='Directory containing the .zip.partNNN files (default: archive/doc/experiment_archive_parts)',
     )
+    parser.add_argument('--only', nargs='+', metavar='E159', help='Restore only these experiments; default: all ZIPs')
     args = parser.parse_args()
-    archives = json.loads((root / 'manifest.json').read_text())
-    # Check all inputs before writing any ZIP. Fresh clones require an external backup.
+    archives = select_archives(json.loads((root / 'manifest.json').read_text()), args.only)
+    # Check all inputs before writing any ZIP. Fresh clones download preserved chunks from the Release.
     pending = []
     for archive in archives:
         target = root.parent / archive['file']
