@@ -1,7 +1,7 @@
 # Python runtime caches
 __pycache__/
 
-# Reconstruct these archives from doc/experiment_archive_parts/
+# Reconstruct these ZIPs from locally archived chunks using doc/experiment_archive_parts/restore.py
 /doc/TDT-v6.0_E133_実験データ.zip
 /doc/TDT-v6.0_E134_実験データ.zip
 /doc/TDT-v6.0_E135_実験データ.zip
@@ -41,3 +41,9 @@ __pycache__/
 /tdt_mnist/results/e159-v60-20260928/**/*.npz
 /tdt_mnist/results/e159-v60-20260928/**/*.npy
 /tdt_mnist/results/e159-v60-20260928/**/*.pt
+
+# Locally preserved experiment binaries; excluded from Git history
+/archive/
+
+# Incomplete ZIP restoration output
+/doc/*.zip.restoring
