@@ -62,6 +62,10 @@ Markdown内の退避PDF・結果画像へのリンクも、元のパスへ復元
 一覧のMiBはダウンロードする圧縮ファイルの容量です。キャッシュと展開後の容量の両方が必要です。
 展開後の正確なバイト数は、manifest内の各 `files[].bytes` を合計してください。
 
+今回の退避は実験結果168ディレクトリとZIP/PDF106ファイル、合計24,297ファイルです。
+データアーカイブは合計約5.22 GiB、整理前のGit履歴bundleは約4.00 GiBです。
+履歴のダウンロードは `--all` に含まれません。
+
 ## 整合性と中断後の再開
 
 Release側のサイズ・SHA256、ダウンロードファイルのSHA256、TAR内の全ファイルのサイズ・SHA256を検証します。
@@ -104,6 +108,8 @@ print('Git bundle size and SHA256 verified')
 PY
 git bundle verify archive/before-cleanup.bundle
 git clone --mirror archive/before-cleanup.bundle /data/tdt-before-cleanup.git
+# 当時mainはremote-tracking refだけだったため、通常のブランチ名も作る
+git --git-dir=/data/tdt-before-cleanup.git branch main refs/remotes/origin/main
 git clone --branch dev /data/tdt-before-cleanup.git /data/tdt-before-cleanup
 ```
 
