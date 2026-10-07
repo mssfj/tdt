@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "seconds": 32.61434306902811,
+  "max_vram_bytes": 1238246400,
+  "gpu_time_definition": "entire command wall time, includes setup/data/I/O/audits",
+  "test_evaluations": 0
+}

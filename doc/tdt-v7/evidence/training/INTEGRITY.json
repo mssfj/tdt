@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "source_files": 19,
+  "parents": 3,
+  "id_files": 628,
+  "replayed_accepted_transitions": 13917,
+  "full_guard_recomputed": false,
+  "note": "Artifact hashes, IDs, legal transitions, selection/guard reductions and terminal state replay; no claim of full forward replay."
+}

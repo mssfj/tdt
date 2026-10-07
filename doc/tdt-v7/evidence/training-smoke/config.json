@@ -1,0 +1,41 @@
+{
+  "command": "train",
+  "experiment": "E160-TDT-v7",
+  "device": "cuda",
+  "parent_seeds": [
+    0
+  ],
+  "checkpoints": {},
+  "seed": 1605000,
+  "layers": [
+    1,
+    7,
+    13,
+    15
+  ],
+  "proposal_batch": 256,
+  "audit_batch": 1024,
+  "selection_batch": 8192,
+  "chunk": 256,
+  "alternate_chunk": 8192,
+  "m": 8,
+  "exploration": 2,
+  "q": 16,
+  "k": 3,
+  "penalty": 1.0,
+  "pool_edges": 128,
+  "trace_limit": 2,
+  "train_seconds": 8,
+  "train_arms": [
+    "nested",
+    "nested_S2",
+    "nested_P2"
+  ],
+  "pair_cap": 4,
+  "beam": 64,
+  "beam_per_node": 2,
+  "fanout": 8,
+  "gpu_budget_seconds": 3600,
+  "budget_file": "tdt_mnist/results/v7-e160/gpu_budget.json",
+  "protocol": "doc/tdt-v7/E160_PROTOCOL.md"
+}

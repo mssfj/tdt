@@ -1,0 +1,23 @@
+{
+  "doc/tdt-v7/E160_ORIGINAL_REQUEST_JA.md": "a225c2e1f3b2c057cb90c9e3b84088e67c3636f29966a5ac6e2cc8c47e8ad40a",
+  "doc/tdt-v7/E160_PROTOCOL.md": "dbb2d44615141143bc7f699919bd8f891cc95eddb426e3d64276f253995a06c2",
+  "doc/tdt-v7/HANDOFF_E160_20261007.md": "183218694011b32a74b649739588c19c3691a85bef3701d38ec6acc74b38189c",
+  "doc/tdt-v7/README.md": "cf9dd2e8425bafd7dfb2f1b33d94193a5221606ebed59880fb5d4d007be29ec3",
+  "doc/tdt-v7/implementation_review_ja.md": "764b4b21979d88bb9e007cf0cc8c250f0e57fdf704077ba0b50922f5e65e6e50",
+  "doc/tdt-v7/technical_report_ja_E160.md": "9b337fcbfed5a591561ff8f4be4fc130556dcb3ba9530f61f7240820083bf76e",
+  "tdt_mnist/v7/__init__.py": "470575bb8a15db4f125cf29df0c8b40cf5cb6fafdbed6d68b36523a8808ba8cb",
+  "tdt_mnist/v7/audit.py": "55db8e119bcf770c78af4bf354bcff1da38efd4c652d8c8801ae26fb2fc2e6cf",
+  "tdt_mnist/v7/cli.py": "a3de9acd926336901073cc9bd9df167506e953cd7c7638d0cb13573c86175fcd",
+  "tdt_mnist/v7/configs/cpu_smoke.json": "30e708f13d8c379314564556c7ddabec97e7e74ee55dfed2a66dd917ed362545",
+  "tdt_mnist/v7/configs/development.json": "6b620aff7c7fb8a893cdd424ef1e0144f0981b50722a476f70d1c9226c06e471",
+  "tdt_mnist/v7/configs/main.json": "a60993eeae9ff8bf4d751b197ac24b22e64c9e5011ed45cb1bc288b0daa7fb51",
+  "tdt_mnist/v7/configs/smoke.json": "33677166a975356668336dfecd9865318df1856db17b4985a170554b33ed39de",
+  "tdt_mnist/v7/configs/training_smoke.json": "90b58f21ab64c08f845a484eefdebd9e5684b1a0ebbe14accdd5b1b5d986c6b1",
+  "tdt_mnist/v7/model.py": "eb4ec041edd73a2b217069eb464eb2e21e29d1726343795ad851cba41e12943d",
+  "tdt_mnist/v7/pairs.py": "7540e285064fa7c3c87ab96cddaa6b42348fcd6b7e161238d4c10c1f6fa0bb70",
+  "tdt_mnist/v7/proposals.py": "b442ce3f6e365d2017c43ae733d161b4d106d69f1437cbada2b7038b16d9e468",
+  "tdt_mnist/v7/report.py": "a1f5ecae87cdb489d0c2a009f8b05c373f8a13ed4a18fc85c0ebeee4f1805099",
+  "tdt_mnist/v7/reuse.py": "de561b27eeacabb8e09bc92a0364ea6756fc4a476226962f7252c5f551b6f1f3",
+  "tdt_mnist/v7/test_v7.py": "21cd93ad0b4f3a6127f842205e02e7ae067b87560eb092047f7ada23fdcec633",
+  "tdt_mnist/v7/verify.py": "1487b63d68c47471f2695790644db8208154110ec22bd32bd1fec9b6214e6d99"
+}

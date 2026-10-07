@@ -1,0 +1,6 @@
+{
+  "parent_seeds": [0],
+  "layers": [1],
+  "pool_edges": 8,
+  "trace_limit": 1
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-07",
+  "experiments_paused_by_user": true,
+  "active_experiment_processes_at_check": 0,
+  "gpu_budget_lock_present": false,
+  "original_request_sha256": "a225c2e1f3b2c057cb90c9e3b84088e67c3636f29966a5ac6e2cc8c47e8ad40a",
+  "completed": [
+    "cpu-smoke",
+    "gpu-smoke",
+    "development",
+    "diagnostic",
+    "training-smoke",
+    "training",
+    "pairs"
+  ],
+  "not_started": [
+    "reuse"
+  ],
+  "gpu_charged_seconds": 2135.0536679648794,
+  "gpu_remaining_seconds": 1464.9463320351206,
+  "raw_results_local_only": "tdt_mnist/results/v7-e160",
+  "raw_results_pushed": false,
+  "tests": {
+    "passed": true,
+    "count": 28
+  },
+  "push_scope": "v7 code, documents, original request, lightweight evidence; no Release"
+}

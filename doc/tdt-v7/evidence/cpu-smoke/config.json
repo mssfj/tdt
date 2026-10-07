@@ -1,0 +1,38 @@
+{
+  "command": "smoke",
+  "experiment": "E160-TDT-v7",
+  "device": "cpu",
+  "parent_seeds": [
+    0
+  ],
+  "checkpoints": {},
+  "seed": 1605000,
+  "layers": [
+    1
+  ],
+  "proposal_batch": 32,
+  "audit_batch": 64,
+  "selection_batch": 8192,
+  "chunk": 256,
+  "alternate_chunk": 8192,
+  "m": 8,
+  "exploration": 2,
+  "q": 16,
+  "k": 3,
+  "penalty": 1.0,
+  "pool_edges": 4,
+  "trace_limit": 1,
+  "train_seconds": 180,
+  "train_arms": [
+    "nested",
+    "nested_S2",
+    "nested_P2"
+  ],
+  "pair_cap": 4,
+  "beam": 64,
+  "beam_per_node": 2,
+  "fanout": 8,
+  "gpu_budget_seconds": 3600,
+  "budget_file": "tdt_mnist/results/v7-e160/gpu_budget.json",
+  "protocol": "doc/tdt-v7/E160_PROTOCOL.md"
+}
