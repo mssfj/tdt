@@ -63,7 +63,7 @@ python doc/experiment_archive_parts/restore.py --only E159 --archive-dir /data/t
 ```
 
 `--archive-dir` はパーツの保存・参照先です。復元ZIPの出力先は常にこのcloneの `doc/` です。
-現在のマシン `/root/tdt` にはパーツと23個の検証済みZIPが既にあるため、再ダウンロードなしで利用できます。
+既に検証済みのパーツやZIPがある環境では、それらを再利用できます。
 
 ## 容量と中断時の扱い
 
@@ -98,8 +98,8 @@ GitHubの自動生成する「Source code (zip/tar.gz)」には退避データ�
 元のパーツを `archive/doc/experiment_archive_parts/` に配置してから復元してください。
 スクリプトによる取得なら、TARの選択・検証・展開を自動で行います。
 
-E132など従来の通常ZIPは引き続き `doc/` にあります。
-E153〜E159のレポート・JSON・ログ・ソースは `tdt_mnist/results/` にも保存しています。
+E132など従来の通常ZIPと、Gitが追跡していた `tdt_mnist/results/` のレポート・JSON・ログ・ソースは、
+追加の[Releaseと復元手順](../repository_archive/README.md)で元のパスに復元できます。
 配列・チェックポイント（NPZ/NPY/PT）の一次バイナリと初回失敗記録は退避ZIPから復元してください。
 パーツは再生成できるキャッシュではありません。Release・添付ファイルを削除すると、このバックアップを失います。
 復元ZIP、`archive/`、展開データは `.gitignore` の対象なので、利用後もGitへ再登録されません。

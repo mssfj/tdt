@@ -1,6 +1,12 @@
 # Python runtime caches
 __pycache__/
 
+# Experiment outputs and documents are preserved in GitHub Releases.
+/tdt_mnist/results/
+*.zip
+*.pdf
+*.restoring
+
 # Download chunks from GitHub Releases and restore ZIPs using doc/experiment_archive_parts/restore.py
 /doc/TDT-v6.0_E133_実験データ.zip
 /doc/TDT-v6.0_E134_実験データ.zip
