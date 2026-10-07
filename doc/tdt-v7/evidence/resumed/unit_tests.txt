@@ -1,0 +1,35 @@
+test_a8_boundary_and_row_scale (v7.test_v7.V7Tests.test_a8_boundary_and_row_scale) ... ok
+test_actual_v6_model_normal_shape_and_batch_independence (v7.test_v7.V7Tests.test_actual_v6_model_normal_shape_and_batch_independence) ... ok
+test_additional_candidates_dedup_and_next_rank (v7.test_v7.V7Tests.test_additional_candidates_dedup_and_next_rank) ... ok
+test_all_wrong_margin_identity (v7.test_v7.V7Tests.test_all_wrong_margin_identity) ... ok
+test_approximation_is_not_oracle (v7.test_v7.V7Tests.test_approximation_is_not_oracle) ... ok
+test_audit_respects_auxiliary_target_count (v7.test_v7.V7Tests.test_audit_respects_auxiliary_target_count) ... ok
+test_batch_local_zero_source_not_permanently_excluded (v7.test_v7.V7Tests.test_batch_local_zero_source_not_permanently_excluded) ... ok
+test_beam_caps_and_matched_layers (v7.test_v7.V7Tests.test_beam_caps_and_matched_layers) ... ok
+test_cache_invalidated_on_commit (v7.test_v7.V7Tests.test_cache_invalidated_on_commit) ... ok
+test_closed_receivers_kept (v7.test_v7.V7Tests.test_closed_receivers_kept) ... ok
+test_constant_logit_shift_invariance (v7.test_v7.V7Tests.test_constant_logit_shift_invariance) ... ok
+test_finite_ce_formula_matches_ce_difference (v7.test_v7.V7Tests.test_finite_ce_formula_matches_ce_difference) ... ok
+test_finite_crosses_relu_while_tiny_does_not (v7.test_v7.V7Tests.test_finite_crosses_relu_while_tiny_does_not) ... ok
+test_illegal_flip_and_repeated_edge (v7.test_v7.V7Tests.test_illegal_flip_and_repeated_edge) ... ok
+test_injection_actual_positive_negative_zero_fixed_scale (v7.test_v7.V7Tests.test_injection_actual_positive_negative_zero_fixed_scale) ... ok
+test_meter_nested_sections_are_exclusive (v7.test_v7.V7Tests.test_meter_nested_sections_are_exclusive) ... ok
+test_no_opposite_sign_in_top_q (v7.test_v7.V7Tests.test_no_opposite_sign_in_top_q) ... ok
+test_random_and_priority_same_when_saturated (v7.test_v7.V7Tests.test_random_and_priority_same_when_saturated) ... ok
+test_reachability_identity_and_no_softmax (v7.test_v7.V7Tests.test_reachability_identity_and_no_softmax) ... ok
+test_recall_zero_improvements_is_na (v7.test_v7.V7Tests.test_recall_zero_improvements_is_na) ... ok
+test_rmsnorm_changes_other_component_and_residual_merge (v7.test_v7.V7Tests.test_rmsnorm_changes_other_component_and_residual_merge) ... ok
+test_rollback_order_and_exception (v7.test_v7.V7Tests.test_rollback_order_and_exception) ... ok
+test_sigma_shared_across_examples (v7.test_v7.V7Tests.test_sigma_shared_across_examples) ... ok
+test_strict_guard_rejects_accuracy_tie (v7.test_v7.V7Tests.test_strict_guard_rejects_accuracy_tie) ... ok
+test_table_exact_knots_dedup_and_no_extrapolation (v7.test_v7.V7Tests.test_table_exact_knots_dedup_and_no_extrapolation) ... ok
+test_table_vectors_equivalent_to_independent_examples (v7.test_v7.V7Tests.test_table_vectors_equivalent_to_independent_examples) ... ok
+test_targets_per_example_and_ties (v7.test_v7.V7Tests.test_targets_per_example_and_ties) ... ok
+test_two_zero_synergy_actual_different_layers (v7.test_v7.V7Tests.test_two_zero_synergy_actual_different_layers) ... ok
+test_existing_budget_or_lock_is_never_reset (v7.test_recover.RecoveryTests.test_existing_budget_or_lock_is_never_reset) ... ok
+test_tampered_input_and_evidence_rejected (v7.test_recover.RecoveryTests.test_tampered_input_and_evidence_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.599s
+
+OK

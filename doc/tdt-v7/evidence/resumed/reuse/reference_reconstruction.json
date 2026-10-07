@@ -1,0 +1,50 @@
+{
+  "role": "reconstructed_inputs_only_not_recovered_results",
+  "original_diagnostic_status": {
+    "status": "complete",
+    "seconds": 422.93933145608753,
+    "max_vram_bytes": 543848960,
+    "gpu_time_definition": "entire command wall time, includes setup/data/I/O/audits",
+    "test_evaluations": 0
+  },
+  "diagnostic_summary_sha256": "f62e8bc58f4d0f5dd40243c43481ee2f7aa05db0b7eb252480315e20df769b70",
+  "verified_files": {
+    "config.json": "f87aecfd16f6c2c1eeee761eba52b5901065d08decc5fb78649a210e138c1fb1",
+    "parent-s0.pt": "8610842ef34f9166498a5cdde7f037fa2ca4763f1ec94fe3c417b079ebb6c4ec",
+    "parent-s0.json": "c0fab8b4dc746a5dbc5566c2980f67f14fe5f28d8039c1f7232c55e6a422e021",
+    "s0-l01/data_ids.json": "74386ef2a06f229d9f3fc00a7ebff680694f1b8675b3aa16b50bc4061b3fa276",
+    "s0-l01/data_ids.npz": "af807468dacbb815aec0acdef9fae06f1490fae36c855f5c09102315f878510c",
+    "s0-l07/data_ids.json": "a5e4581701d8381f4bb2fb64ec6db5feac3773296dfa35e23eea30fd8e97c2ba",
+    "s0-l07/data_ids.npz": "13bf38687190b8ceb61f7f5b71f880d8eb62bc299b953e9c669c49cf53b98e4f",
+    "s0-l13/data_ids.json": "b099cece99c98552a9f9ec0cb2e420a697d69afeb85f25df8ea7219e2a3f3085",
+    "s0-l13/data_ids.npz": "1f317f42b2581e47ac39ba3cb0ffbdae8ba3a2949d0b89d992444f49abc5bb22",
+    "s0-l15/data_ids.json": "bfdf29a759ad49e5c5d22143c59165541c8fb1c38026242778accb2b0571ec75",
+    "s0-l15/data_ids.npz": "f4a523491aa0f9d19848e846ce381f052ce995b43d1a94b9f8e5c86c5e87e9de",
+    "parent-s1.pt": "05425b46121acfab507a86fc4c4b84a69e665dd80d740d9ef28736e11dc44fc8",
+    "parent-s1.json": "6478c69aac94df3c37fb36937798c77369af997392353e845171140f522bcac0",
+    "s1-l01/data_ids.json": "d1418aa9a6f6f4b7d26e5610dcb3f549f5226b3fbb7d6b2b97f893e7867a02d4",
+    "s1-l01/data_ids.npz": "f8b85f69f86ea888f40c4d98d6f887b0037c83167311f6cd6a5b28e31ea8f987",
+    "s1-l07/data_ids.json": "c85de8155085d7d0b7150e02b868e6f1efc1f950142b7aa6a1206f710fd1cc4c",
+    "s1-l07/data_ids.npz": "9c633b53f899985636c38dfc269202e0a85f9a8f3259cfb20bdc85a47c7db2ce",
+    "s1-l13/data_ids.json": "27b643bff8d9d38438b93ded91915269dc91f1450c80d70c184763c66f41191e",
+    "s1-l13/data_ids.npz": "1bcdc7ea220062e56dd3321dd925fde33bc4856091089dc86d23da5f1773c0be",
+    "s1-l15/data_ids.json": "47cfa841dd3d1e96ff08b4293dc314dfc3a77450e66b05cf908161dbcfd7f4d8",
+    "s1-l15/data_ids.npz": "9250f40aa98931fcd72fda74872a5e32727a2b17feb85907e74ad9b6f9fec706",
+    "parent-s2.pt": "d533a3fbccf9280c5c114dbeffed0968953fc15347584529eb86fa79cb81c33e",
+    "parent-s2.json": "bea0eb2047ee7e2d8bb864758d93def7208bdffc70e11854c692c13c4bdf5583",
+    "s2-l01/data_ids.json": "21e49e55a6da8ffbdf5f7d3571d56c4b991a402396ba156f9d717cf2d5b7a00f",
+    "s2-l01/data_ids.npz": "5606e08c7119bf06a7bcc17228e0380649257a670962e124a3c6a5dc8227b3c2",
+    "s2-l07/data_ids.json": "907f16148ac87e213cb729dbe524f7b73d0d317f463f88088e92fe77841b74fe",
+    "s2-l07/data_ids.npz": "e6f81a4485419c138a588c04ce78ad125eb9f03354f3e0e584ae08643917974b",
+    "s2-l13/data_ids.json": "b65cc79b4eedfdbe335baacfa7650975fb780dc4c848cb2b8bd7e62031d606f6",
+    "s2-l13/data_ids.npz": "726fc97eba6edb18c92fe9196b9addf8242b648946187ad068162ba91b48915d",
+    "s2-l15/data_ids.json": "e5f6e93a239b8380e47cb43de167ccdc430ec7832a9cac3477c73f3f779bfb1e",
+    "s2-l15/data_ids.npz": "6cc21784c8494ee5074126eed422ee3e1e483049bf233a2c68505ad6914d3333"
+  },
+  "evidence_files": {
+    "doc/tdt-v7/evidence/artifact_manifest.json": "6933e9bd4110fc464d89300467c7c6cdbefc76abebbb740d28c189b650ae4e20",
+    "doc/tdt-v7/evidence/summary.json": "aab228bde8773525a22119782ce253e9e1cd752395e525f5f4098aa5477f301f",
+    "doc/tdt-v7/evidence/handoff_state.json": "43c08d23cf97923d2dc64d219bd4331faa50edcd0dbe4b759134f9a7dec7222e"
+  },
+  "prior_gpu_charged_seconds": 2135.0536679648794
+}

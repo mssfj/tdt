@@ -1,0 +1,18 @@
+{
+  "python": "3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]",
+  "torch": "2.12.0a0+0291f960b6.nv26.04.48445190",
+  "numpy": "2.1.0",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "restoration_bytes": 0,
+  "gpu_seconds_remaining": 1464.9463320351206,
+  "max_vram_available_bytes": 16619667456,
+  "max_vram_allocated_before": 0,
+  "threads": 1,
+  "numerical": "FP32 IEEE, deterministic, no autocast",
+  "train_data_sha256": {
+    "train-images-idx3-ubyte": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+    "train-labels-idx1-ubyte": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+  }
+}

@@ -12,8 +12,15 @@ from .audit import measured, delta, rank_metrics
 def run(cfg, out, check):
     train, _, original, _ = load_data(cfg['device'])
     source = REPO/cfg['diagnostic_input']
-    if json.loads((source/'STATUS.json').read_text())['status'] != 'complete':
-        raise ValueError('Completed fixed-state diagnostic required')
+    if (source/'RECONSTRUCTION.json').exists():
+        from .recover import validate_reference
+        reference = validate_reference(source)
+        write(out/'reference_reconstruction.json', reference)
+        diagnostic_digest = reference['diagnostic_summary_sha256']
+    else:
+        if json.loads((source/'STATUS.json').read_text())['status'] != 'complete':
+            raise ValueError('Completed fixed-state diagnostic required')
+        diagnostic_digest = sha(source/'summary.json')
     source_cfg = json.loads((source/'config.json').read_text())
     for key in ['seed','parent_seeds','layers','proposal_batch','chunk','m','exploration','k','penalty']:
         if cfg[key] != source_cfg[key]:
@@ -87,6 +94,6 @@ def run(cfg, out, check):
             write(unit/'summary.json', row)
             print(json.dumps(dict(event='reuse_audit_complete', seed=seed, layer=layer)), flush=True)
     result = dict(status='complete', units=rows, role='development_only_timing_audit_same_initial_parents',
-                  diagnostic_summary_sha256=sha(source/'summary.json'), test_evaluations=0)
+                  diagnostic_summary_sha256=diagnostic_digest, test_evaluations=0)
     write(out/'summary.json', result)
     return result

@@ -1,0 +1,24 @@
+{
+  "completed": [
+    "gpu-smoke-resumed",
+    "reuse",
+    "aux-k2",
+    "aux-lambda0"
+  ],
+  "incomplete": [],
+  "gpu_budget_lock_present": false,
+  "gpu_charged_seconds": 2627.0019756588154,
+  "gpu_remaining_seconds": 972.9980243411846,
+  "regeneration_seconds_excluded": 2.2158765979111195,
+  "raw_results": "tdt_mnist/results/v7-e160",
+  "raw_results_uploaded": false,
+  "historical_raw_results_present": false,
+  "deferred_to_separate_protocol": [
+    "F continuous training",
+    "trained mid/late parents"
+  ],
+  "tests": {
+    "passed": true,
+    "count": 30
+  }
+}

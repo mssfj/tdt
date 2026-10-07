@@ -1,0 +1,6 @@
+{
+  "commit": "38a294af20dcaab3641c844024e3cfd478bec44b",
+  "status": " M doc/tdt-v7/E160_PROTOCOL.md\n M tdt_mnist/v7/reuse.py\n?? tdt_mnist/v7/configs/aux-k2.json\n?? tdt_mnist/v7/configs/aux-lambda0.json\n?? tdt_mnist/v7/configs/reuse-resumed.json\n?? tdt_mnist/v7/configs/smoke-resumed.json\n?? tdt_mnist/v7/recover.py\n?? tdt_mnist/v7/test_recover.py\n",
+  "diff_sha256": "2a58cf7cfdf480a64f0ae46c35d6c0e2cb3f4d2554f840456da6041f56dcba83",
+  "untracked_sources": "included in code.diff and sources/"
+}

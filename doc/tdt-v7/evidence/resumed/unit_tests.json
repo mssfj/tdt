@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "count": 30,
+  "command": "PYTHONPATH=tdt_mnist python -m unittest v7.test_v7 v7.test_recover -v"
+}

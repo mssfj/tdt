@@ -1,0 +1,14 @@
+{
+  "parent_seeds": [
+    0
+  ],
+  "layers": [
+    1
+  ],
+  "proposal_batch": 32,
+  "audit_batch": 64,
+  "selection_batch": 8192,
+  "pool_edges": 4,
+  "trace_limit": 1,
+  "budget_file": "tdt_mnist/results/v7-e160/regeneration_budget.json"
+}

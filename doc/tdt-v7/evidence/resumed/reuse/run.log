@@ -1,0 +1,13 @@
+{"event": "reuse_audit_complete", "seed": 0, "layer": 1}
+{"event": "reuse_audit_complete", "seed": 0, "layer": 7}
+{"event": "reuse_audit_complete", "seed": 0, "layer": 13}
+{"event": "reuse_audit_complete", "seed": 0, "layer": 15}
+{"event": "reuse_audit_complete", "seed": 1, "layer": 1}
+{"event": "reuse_audit_complete", "seed": 1, "layer": 7}
+{"event": "reuse_audit_complete", "seed": 1, "layer": 13}
+{"event": "reuse_audit_complete", "seed": 1, "layer": 15}
+{"event": "reuse_audit_complete", "seed": 2, "layer": 1}
+{"event": "reuse_audit_complete", "seed": 2, "layer": 7}
+{"event": "reuse_audit_complete", "seed": 2, "layer": 13}
+{"event": "reuse_audit_complete", "seed": 2, "layer": 15}
+{"event": "finished", "status": "complete", "seconds": 16.902203508187085}

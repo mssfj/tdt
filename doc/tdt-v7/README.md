@@ -1,8 +1,9 @@
 # TDT-v7 / E160
 
-**再開時の入口：[2026-10-07 引き継ぎ書](HANDOFF_E160_20261007.md)**。
+**最新の再開結果：[E160追加実験報告](E160_RESUMED_20261007.md)**。
+初回の経緯は[2026-10-07 引き継ぎ書](HANDOFF_E160_20261007.md)。
 [当初の実験依頼全文](E160_ORIGINAL_REQUEST_JA.md)、[実行結果の技術報告](technical_report_ja_E160.md)。
-本日の実験は停止済み。以下の実験コマンドは次回の継続指示と予算確認後に実行する。
+継続指示によりH2費用監査・k2/λ0補助診断を追加。実行状態と予算は最新報告を参照する。
 
 「出力誤差→経路・受け手→有限三値遷移→後段出力変化」の初回実験。
 v6のコード・結果は変更しない。[仕様確認](implementation_review_ja.md)、[凍結プロトコル](E160_PROTOCOL.md)。
@@ -27,7 +28,18 @@ python -m v7.report --root tdt_mnist/results/v7-e160 --out doc/tdt-v7/evidence
 ```
 
 既に存在するoutは上書きしない。これらのコマンドは順番に実行する。
+上記は初回のコマンド一覧であり、完了済み実験を一括再実行する指示ではない。
+今回の環境では初回生結果がなく、`v7.recover` で親とIDをhash照合して再生成した。
+H2は `configs/reuse-resumed.json`、補助診断は `configs/aux-k2.json` と
+`configs/aux-lambda0.json` を使用する。再開証跡の集計は次のコマンドで行う。
+
+```bash
+PYTHONPATH=tdt_mnist python -m v7.continuation_report
+```
+
+`evidence/resumed/` へ書き出し、初回の `evidence/summary.json` を保持する。
 GPUコマンドは同じgpu_budget.jsonの累積壁時計3600秒を共有する。oracle・準備・I/Oも課金する保守的な定義。
+ユーザーの追加指示により、実施済み実験の再生成分だけは `regeneration_budget.json` へ別計上する。
 実行後はSTATUS.jsonを確認し、failed/incompleteを完了として扱わない。
 run.log/failure.txtは失敗時も残す。SIGKILL等でlockが残った場合は実行PIDと消費時間を確認してから解除する。
 途中再開は新しいoutに明示再実行する。学習途中の壁時計を継ぎ足すCLIは未実装で、latest.ptは調査・別の事前登録親として利用する。
