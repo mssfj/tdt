@@ -1,0 +1,55 @@
+# Python runtime caches
+__pycache__/
+
+# Experiment outputs and documents are preserved in GitHub Releases.
+/tdt_mnist/results/
+*.zip
+*.pdf
+*.restoring
+
+# Download chunks from GitHub Releases and restore ZIPs using doc/experiment_archive_parts/restore.py
+/doc/TDT-v6.0_E133_実験データ.zip
+/doc/TDT-v6.0_E134_実験データ.zip
+/doc/TDT-v6.0_E135_実験データ.zip
+/doc/TDT-v6.0_E136_実験データ.zip
+/doc/TDT-v6.0_E137_実験データ.zip
+/doc/TDT-v6.0_E139_実験データ.zip
+/doc/TDT-v6.0_E140_実験データ.zip
+/doc/TDT-v6.0_E141_実験データ.zip
+/doc/TDT-v6.0_E142_実験データ.zip
+/doc/TDT-v6.0_E143_実験データ.zip
+/doc/TDT-v6.0_E144_実験データ.zip
+/doc/TDT-v6.0_E145_実験データ.zip
+/doc/TDT-v6.0_E146_実験データ.zip
+/doc/TDT-v6.0_E147_実験データ.zip
+/doc/TDT-v6.0_E149_実験データ.zip
+/doc/TDT-v6.0_E150_実験データ.zip
+/doc/TDT-v6.0_E151_実験データ.zip
+/doc/TDT-v6.0_E152_実験データ.zip
+# E153-E159: binary observations are preserved in verified split ZIPs
+/doc/TDT-v6.0_E153-E156_実験データ.zip
+/doc/TDT-v6.0_E157_実験データ.zip
+/doc/TDT-v6.0_E158_実験データ.zip
+/doc/TDT-v6.0_E159_実験データ.zip
+/doc/TDT-v6.0_E153-E156_初回失敗記録.zip
+/tdt_mnist/results/e153-e156-v60-20260926/**/*.npz
+/tdt_mnist/results/e153-e156-v60-20260926/**/*.npy
+/tdt_mnist/results/e153-e156-v60-20260926/**/*.pt
+/tdt_mnist/results/e153-e156-v60-20260926-r1/**/*.npz
+/tdt_mnist/results/e153-e156-v60-20260926-r1/**/*.npy
+/tdt_mnist/results/e153-e156-v60-20260926-r1/**/*.pt
+/tdt_mnist/results/e157-v60-20260927/**/*.npz
+/tdt_mnist/results/e157-v60-20260927/**/*.npy
+/tdt_mnist/results/e157-v60-20260927/**/*.pt
+/tdt_mnist/results/e158-v60-20260927/**/*.npz
+/tdt_mnist/results/e158-v60-20260927/**/*.npy
+/tdt_mnist/results/e158-v60-20260927/**/*.pt
+/tdt_mnist/results/e159-v60-20260928/**/*.npz
+/tdt_mnist/results/e159-v60-20260928/**/*.npy
+/tdt_mnist/results/e159-v60-20260928/**/*.pt
+
+# Locally preserved experiment binaries; excluded from Git history
+/archive/
+
+# Incomplete ZIP restoration output
+/doc/*.zip.restoring
