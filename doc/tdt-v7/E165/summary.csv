@@ -1,0 +1,5 @@
+seed,mode,final_val_percent,best_observed_val_percent,attempts,accepted,accepted_edges,learning_seconds
+0,margin,86.64,86.82,2295,379,12128,3601.0555010949993
+0,sensitivity,88.78,88.8,2309,499,6209,3601.473033683
+1,margin,85.74000000000001,85.9,2261,388,12416,3600.5016463459997
+1,sensitivity,88.2,88.2,2289,510,6775,3601.3668344979997
