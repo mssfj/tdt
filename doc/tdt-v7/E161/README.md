@@ -1,0 +1,2 @@
+# E161 — MS-SOM-SVM-GA 実MNIST 9,880重み
+2026-11-07のCPU実MNIST実験。元10層コードはZIPにも収録。[レポート](report.md) / [ZIP](artifacts.zip)。評価には公式MNISTテスト10,000件を使用。オリジナルソースを単独でも置いた: [ms_som_svm_ternary_mnist.py](ms_som_svm_ternary_mnist.py)。
