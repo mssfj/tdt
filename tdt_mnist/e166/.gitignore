@@ -1,0 +1,6 @@
+tdt_runs/
+mnist_data/
+run_*/
+__pycache__/
+.pytest_cache/
+*.pyc
