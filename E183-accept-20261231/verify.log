@@ -1,0 +1,2 @@
+Verified 36 trajectories and 3661 attempts, pools, actions, virtual winners, digests, diagnostic indices
+{'setup': 6.2551237859997855, 'bench': 10.028192223999667, 'train': 372.85621146199946, 'test': 7.615520589999505, 'verify': 10.764924428000086} 407.5199724899985

@@ -1,0 +1,3 @@
+unqualified test resolution ModuleSpec(name='test', loader=<_frozen_importlib_external.SourceFileLoader object at 0x7f30294c5e80>, origin='/workspace/scratch/36d82e4af9e7/e169-work/E183-accept-20261231/../E173-transfer-20261230/test.py')
+PASS synthetic three layers, E179 proxy, Base parity, gate fallback, tie, shortage, shared prefix, restore and replay
+{'setup': 6.2551237859997855, 'bench': 10.028192223999667, 'train': 372.85621146199946, 'test': 7.615520589999505} 396.7550480619984
