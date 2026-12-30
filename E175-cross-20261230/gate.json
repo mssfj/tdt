@@ -1,0 +1,48 @@
+{
+  "verdict": "STOP",
+  "criteria": {
+    "uniform": true,
+    "shuffle": true,
+    "fair15": false,
+    "seeds": true
+  },
+  "stats": {
+    "primary_tie": 12,
+    "ID_tie": 0,
+    "sign_tie": 0,
+    "zero_d": 0.9978040059407552,
+    "zero_net": 0.6819661458333334,
+    "shared_ID": 67,
+    "shared_edge": 78,
+    "audit_s": 44.21973211099987,
+    "total_s": 70.85182556799998,
+    "prep": 0.08784413400007907,
+    "main": 0.43482479599992985,
+    "suffix": 192,
+    "fair_seconds": 6.220104474999857,
+    "shuffle1000": 6.885252820000119,
+    "uniform1000": 0.25416552500007583,
+    "direct256": 0.7153149779995829,
+    "direct64": 0.3771294999997963,
+    "actual_changes": 65,
+    "pred_changes": 86,
+    "hits": 45,
+    "mismatch": 61,
+    "inject_mismatch": 0,
+    "shape_mismatch": 0
+  },
+  "hashes": {
+    "a00.gz": "4ddc546c700e61eeebcc87b7a54540258235296db28e1809c7114f2fb8574c23",
+    "a01.gz": "b5454be944f03ee97307e5275558b4d92a15d308f2fae295e7ecc6fdd0a8cb06",
+    "a02.gz": "eee7106ec443b4d4759a3e42674add896e2dd255fc86ebb0a9ed93a37d332314",
+    "a03.gz": "18619f0d60e721d4135e1d53e23f291fe9d78d7763123b7616f5682c5f6715d6",
+    "a04.gz": "2a76856d3438ec44cac0cff316c91feeb32042d2afba0a532735de8d6b39cced",
+    "a05.gz": "6aa6446803dae1aa446ed1c5eac09fbc15fb02c0fdd48cd0df81ab9176d2ab34",
+    "a06.gz": "bd5e919c850918a84ee785dcd9e45fa48da065749ceac62b40507bee29d60be6",
+    "a07.gz": "fcf3fe79596b4816369c195d97744fccc7d5e457a660cf9a38a6d881fc0bff66",
+    "a08.gz": "ed60a55a17b616e5d9fcfbf6ae9e97d436f6784db027781dfb10154f8749b82d",
+    "a09.gz": "03da4b8a74aeabab0cbed5cb41dda3fb966b00013d1b13c1c156fdd8cdca6922",
+    "a10.gz": "1de2ab90616bbbeb4f1f2ddb0202a8cd7b06dc876fa9cb797b633e07a44f0dea",
+    "a11.gz": "87cc5609f6a3f88790f28901e513d329010098dd9e015d27fa42d9ec06545941"
+  }
+}
