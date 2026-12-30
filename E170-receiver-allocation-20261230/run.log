@@ -1,0 +1,18 @@
+3.12.16 2.3.5 active1 unavailable: active order mismatch ['initial-0-13', 'middle-0-13']
+frozen {'draws': '77b90233acc61ea9b4bbda92457de27d7847e10d1a98bc84fc9c085169d254fc', 'source': 'ecfcc8b50498be46c544484495c936a058ab36c79c42414ef244cc11131b1cdb', 'protocol': '1afa6290eea9284ec59f9c378468b067e9b9c5082ae3cfb85f8b32e7466d0a06', 'inputs': '90491dea38196062ccdc89b383378e82c1f2868b775f6f528beb00da6d858a5e', 'activity': "active1 unavailable: active order mismatch ['initial-0-13', 'middle-0-13']"}
+# E170 CPU STOP
+
+active1 unavailable: active order mismatch ['initial-0-13', 'middle-0-13']
+
+|方式|9単位平均|中後期合計|
+|---|---:|---:|
+|legacy|0.888889|4.000|
+|fair|0.888889|4.000|
+|mixed|0.444444|3.000|
+|S2|0.888889|3.000|
+|uniform|0.730667|3.189|
+|random1|0.877111|3.856|
+
+random1 {'reduction': False, 'uniform': False, 'later': True, 'fair': True}
+
+既知seed0の探索。1000回は独立親数に含めない。GPU未実行。

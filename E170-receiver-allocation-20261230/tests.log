@@ -1,0 +1,8 @@
+test_replay (__main__.GateTests.test_replay) ... ok
+test_rules (__main__.GateTests.test_rules) ... ok
+test_shortage (__main__.GateTests.test_shortage) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.472s
+
+OK
