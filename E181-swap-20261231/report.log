@@ -1,0 +1,15 @@
+Verified 36 trajectories, 3551 attempts and 144 fork decisions
+gates {'G1': 'STOP', 'G2_Same': 'PASS', 'G2_Cross': 'PASS'}
+checks {'positive': True, 'better': True, 'parents': False, 'robust': False}
+G1 {'total': 23.0, 'parents': [-2, -2, -1, 26, 7, 11, 6, -11, -8, -2, -2, 1], 'wtl': [5, 0, 7], 'noninferior': 5, 'without_max': -3.0}
+G2 {'Same': {'total': 356.0, 'parents': [23, 24, 32, 57, 29, 33, 21, 35, 25, 28, 34, 15], 'wtl': [12, 0, 0], 'noninferior': 12, 'without_max': 299.0}, 'Cross': {'total': 393.0, 'parents': [22, 32, 30, 87, 31, 28, 32, 30, 19, 26, 41, 15], 'wtl': [12, 0, 0], 'noninferior': 12, 'without_max': 306.0}}
+G3 {'Crosss48-Sames48': {'total': -20.0, 'parents': [4, -11, -3, -18, 7, 8, 5, -1, -3, 2, -10, 0], 'wtl': [5, 1, 6], 'noninferior': 6, 'without_max': -28.0}, 'Sames96-Crosss48': {'total': 272.0, 'parents': [16, 28, 25, 50, 10, 13, 15, 27, 19, 21, 29, 19], 'wtl': [12, 0, 0], 'noninferior': 12, 'without_max': 222.0}, 'Swaps96-Crosss48': {'total': 276.0, 'parents': [15, 26, 29, 63, 11, 8, 21, 19, 15, 19, 30, 20], 'wtl': [12, 0, 0], 'noninferior': 12, 'without_max': 213.0}, 'Swaps48-Sames48': {'total': 9.0, 'parents': [12, 2, 4, 2, 4, -5, 0, -2, -9, 1, -7, 7], 'wtl': [7, 1, 4], 'noninferior': 8, 'without_max': -3.0}, 'Swaps96-Sames96': {'total': 4.0, 'parents': [-1, -2, 4, 13, 1, -5, 6, -8, -4, -2, 1, 1], 'wtl': [6, 0, 6], 'noninferior': 6, 'without_max': -9.0}}
+fork {'0': {'total': -5.0, 'parents': [0.0, -1.0, -1.0, -0.5, 2.0, -2.5, 0.0, -0.5, -0.5, 0.0, -1.0, 0.0], 'wtl': [1, 4, 7], 'noninferior': 5, 'without_max': -7.0}, '24': {'total': 0.0, 'parents': [-0.5, 0.0, 1.0, 0.0, 0.0, -1.0, 0.0, -1.0, 0.5, 1.0, 0.5, -0.5], 'wtl': [4, 4, 4], 'noninferior': 8, 'without_max': -1.0}, '48': {'total': -5.5, 'parents': [0.0, 0.5, -1.0, -2.0, -1.0, 0.5, 0.5, -2.5, 0.0, 0.5, -1.0, 0.0], 'wtl': [4, 3, 5], 'noninferior': 7, 'without_max': -6.0}, 'total': {'total': -10.5, 'parents': [-0.5, -0.5, -1.0, -2.5, 1.0, -3.0, 0.5, -4.0, 0.0, 1.5, -1.5, -0.5], 'wtl': [3, 1, 8], 'noninferior': 4, 'without_max': -12.0}}
+directions [[6, -6, 9, 7], [9, 17, 5, 13], [10, 7, 3, 11]]
+budget {'setup': 0, 'bench': 9.58861914299996, 'train': 393.0030940339998, 'audit': 13.890664546000153}
+t0 [('Same', 0, 0, 0.0), ('Cross', 0, 0, 0.0), ('Swap', 0, 0, 0.0)]
+t4 [('Same', 299, 475, 3.956), ('Cross', 285, 463, 3.969), ('Swap', 280, 448, 3.923)]
+t10 [('Same', 655, 1194, 9.953), ('Cross', 678, 1155, 9.947), ('Swap', 640, 1128, 9.941)]
+s24 [('Same', 168, 288, 2.406), ('Cross', 189, 288, 2.451), ('Swap', 170, 288, 2.52)]
+s48 [('Same', 385, 576, 4.812), ('Cross', 365, 576, 4.967), ('Swap', 394, 576, 5.055)]
+s96 [('Same', 637, 1152, 9.604), ('Swap', 641, 1152, 10.236)]
