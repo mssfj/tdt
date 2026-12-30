@@ -1,0 +1,17 @@
+{
+  "hashes": {
+    "frozen.json": "1274ea1e412a6cae9b2b4d555c7151d77853274f5d99c74edb37783712b18d93",
+    "proposal.npz": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+    "A.npy": "42608766cbf6f6cea181dbebca9a4f27a0d49925a1a2e80b1e5b5706af9527df",
+    "oracle.json": "5dee83eec714078d5ada6d4a62c97dad06f967bcc8d80672970f9460bc028e51"
+  },
+  "times": {
+    "shared": 0.0009131617844104767,
+    "freeze": 0.006580730900168419,
+    "audit_A": 0.15842756163328886,
+    "evidence": 0.0074318284168839455
+  },
+  "elapsed": 0.1741017885506153,
+  "proposal_peak": 355423232,
+  "audit_peak": 356589568
+}

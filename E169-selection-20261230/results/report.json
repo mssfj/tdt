@@ -1,0 +1,193 @@
+{
+  "completed": 12,
+  "planned": 12,
+  "confirmation_completed": 0,
+  "confirmation_planned": 24,
+  "verdict": "UNDETERMINED",
+  "reason": "E157 lacks seed 3/4 middle and late inputs. E168 used both initial parents.",
+  "charged_seconds": 116.12799365259707,
+  "cache_eligible_observed": false,
+  "exploratory": {
+    "1": {
+      "method": "random/stratified/mean",
+      "n": 3,
+      "mean_miss": 0.6666666666666666,
+      "S_miss": 1.6666666666666667,
+      "mean_seconds": 1.6292599942535162,
+      "deadline_seconds": 2.037885558977723
+    },
+    "7": {
+      "method": "random/boundary/mean",
+      "n": 3,
+      "mean_miss": 0.3333333333333333,
+      "S_miss": 1,
+      "mean_seconds": 1.5686263690392177,
+      "deadline_seconds": 1.896426386386156
+    },
+    "13": {
+      "method": "random/stratified/mean",
+      "n": 3,
+      "mean_miss": 0,
+      "S_miss": 0,
+      "mean_seconds": 1.5642089176302154,
+      "deadline_seconds": 1.912433050945401
+    },
+    "15": {
+      "method": "all/P/mean",
+      "n": 2,
+      "mean_miss": 0,
+      "S_miss": 1,
+      "mean_seconds": 1.0252262731082737,
+      "deadline_seconds": 1.9150144211947917
+    }
+  },
+  "excluded": [
+    "late-0-15"
+  ],
+  "shapes": {
+    "initial-0-15": {
+      "boundary": {
+        "compared": 16384,
+        "mismatch": 7
+      },
+      "stratified": {
+        "compared": 16384,
+        "mismatch": 0
+      }
+    },
+    "initial-0-1": {
+      "boundary": {
+        "compared": 16384,
+        "mismatch": 2
+      },
+      "stratified": {
+        "compared": 16384,
+        "mismatch": 0
+      }
+    },
+    "initial-0-7": {
+      "boundary": {
+        "compared": 16384,
+        "mismatch": 2
+      },
+      "stratified": {
+        "compared": 16384,
+        "mismatch": 2
+      }
+    },
+    "initial-0-13": {
+      "boundary": {
+        "compared": 16384,
+        "mismatch": 2
+      },
+      "stratified": {
+        "compared": 16384,
+        "mismatch": 2
+      }
+    },
+    "middle-0-15": {
+      "boundary": {
+        "compared": 4864,
+        "mismatch": 0
+      },
+      "stratified": {
+        "compared": 4864,
+        "mismatch": 0
+      }
+    },
+    "middle-0-1": {
+      "boundary": {
+        "compared": 16384,
+        "mismatch": 2
+      },
+      "stratified": {
+        "compared": 16384,
+        "mismatch": 0
+      }
+    },
+    "middle-0-7": {
+      "boundary": {
+        "compared": 16384,
+        "mismatch": 0
+      },
+      "stratified": {
+        "compared": 16384,
+        "mismatch": 0
+      }
+    },
+    "middle-0-13": {
+      "boundary": {
+        "compared": 16384,
+        "mismatch": 0
+      },
+      "stratified": {
+        "compared": 16384,
+        "mismatch": 0
+      }
+    },
+    "late-0-15": {},
+    "late-0-1": {
+      "boundary": {
+        "compared": 16384,
+        "mismatch": 0
+      },
+      "stratified": {
+        "compared": 16384,
+        "mismatch": 0
+      }
+    },
+    "late-0-7": {
+      "boundary": {
+        "compared": 16384,
+        "mismatch": 1
+      },
+      "stratified": {
+        "compared": 16384,
+        "mismatch": 1
+      }
+    },
+    "late-0-13": {
+      "boundary": {
+        "compared": 16384,
+        "mismatch": 0
+      },
+      "stratified": {
+        "compared": 16384,
+        "mismatch": 0
+      }
+    }
+  },
+  "cache": {
+    "initial-0-15": {
+      "boundary": {
+        "d_mismatch": 1,
+        "logit_mismatch": 9976,
+        "max_abs": 4.76837158203125e-07,
+        "compared": 16384
+      },
+      "stratified": {
+        "d_mismatch": 0,
+        "logit_mismatch": 9973,
+        "max_abs": 4.76837158203125e-07,
+        "compared": 16384
+      },
+      "P": {
+        "d_mismatch": 1,
+        "logit_mismatch": 35989,
+        "max_abs": 7.152557373046875e-07,
+        "compared": 65536
+      }
+    },
+    "initial-0-1": {},
+    "initial-0-7": {},
+    "initial-0-13": {},
+    "middle-0-15": {},
+    "middle-0-1": {},
+    "middle-0-7": {},
+    "middle-0-13": {},
+    "late-0-15": {},
+    "late-0-1": {},
+    "late-0-7": {},
+    "late-0-13": {}
+  }
+}

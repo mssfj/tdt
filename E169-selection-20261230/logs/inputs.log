@@ -1,0 +1,4 @@
+0a3835af0b94c64d5535fe0108f57568b984522ae2f5b4c27144d1f621649cff  parents/s0-late.pt
+7faf01093689d29c2232038a75dc30e08e1d6cd2ba3f68e5a80d836f4335ae52  parents/s0-middle.pt
+ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db  ../tdt_mnist/data/MNIST/raw/train-images-idx3-ubyte
+65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5  ../tdt_mnist/data/MNIST/raw/train-labels-idx1-ubyte

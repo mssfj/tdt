@@ -1,0 +1,8 @@
+pwd && nvidia-smi && df -B1 /workspace && /venv/main/bin/python -c 'import torch; print(torch.__version__,torch.version.cuda,torch.cuda.is_available())'
+Initial bwrap namespace failure (1), individually escalated retry succeeded (0).
+git clone --depth 1 --single-branch --branch dot/e169-20261230 https://github.com/mssfj/tdt.git && cd tdt && git checkout --detach c5977d4770f9ec7c63b6d5903f035b1e69cdab08 && cd E169-selection-20261230 && cat README.md PROTOCOL.md
+bash logs/prep.sh
+source logs/prep.sh
+record gpu timeout 305s python -u run.py explore || true
+export CUDA_VISIBLE_DEVICES=''
+record report python run.py report

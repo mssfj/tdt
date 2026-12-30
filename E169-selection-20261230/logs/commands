@@ -1,0 +1,8 @@
+bash -ec pwd\;\ git\ rev-parse\ HEAD\;\ nvidia-smi\;\ df\ -B1\ /workspace\;\ which\ python\;\ python\ -c\ \"import\ torch\,torchvision\;\ print\(torch.__version__\,torchvision.__version__\,torch.version.cuda\,torch.cuda.is_available\(\)\)\" 
+python restore.py 
+python restore.py 
+python test_e169.py 
+python run.py smoke 
+sha256sum parents/s0-late.pt parents/s0-middle.pt ../tdt_mnist/data/MNIST/raw/train-images-idx3-ubyte ../tdt_mnist/data/MNIST/raw/train-labels-idx1-ubyte 
+timeout 305s python -u run.py explore 
+python run.py report 

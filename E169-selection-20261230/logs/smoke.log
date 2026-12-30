@@ -1,0 +1,5 @@
+smoke ('initial', 0, 15) 24 {'boundary': {'d_mismatch': 0, 'logit_mismatch': 832, 'max_abs': 4.76837158203125e-07, 'compared': 1536}, 'stratified': {'d_mismatch': 0, 'logit_mismatch': 872, 'max_abs': 5.960464477539062e-07, 'compared': 1536}, 'P': {'d_mismatch': 0, 'logit_mismatch': 3285, 'max_abs': 4.76837158203125e-07, 'compared': 6144}} {'boundary': {'compared': 1536, 'mismatch': 0}, 'stratified': {'compared': 1536, 'mismatch': 0}}
+smoke ('initial', 0, 13) 24 {} {'boundary': {'compared': 1536, 'mismatch': 1}, 'stratified': {'compared': 1536, 'mismatch': 0}}
+smoke ('middle', 0, 15) 24 {'boundary': {'d_mismatch': 0, 'logit_mismatch': 780, 'max_abs': 4.76837158203125e-07, 'compared': 1536}, 'stratified': {'d_mismatch': 0, 'logit_mismatch': 708, 'max_abs': 4.76837158203125e-07, 'compared': 1536}, 'P': {'d_mismatch': 0, 'logit_mismatch': 2962, 'max_abs': 9.5367431640625e-07, 'compared': 6144}} {'boundary': {'compared': 1536, 'mismatch': 0}, 'stratified': {'compared': 1536, 'mismatch': 0}}
+smoke ('late', 0, 15) 6 {} {}
+CPU smoke OK. Synthetic data and ID order only. No LegacySensitivity or GPU.

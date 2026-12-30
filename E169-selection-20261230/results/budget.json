@@ -1,0 +1,42 @@
+{
+  "source": {
+    "E169-selection-20261230/PROTOCOL.md": "59f3892eee6e1fd212c04cc559c176e289b157acd4bb03bd07f9dbf62ccf4cb6",
+    "E169-selection-20261230/common.py": "25a357afe9d0ad93a535170200d09a7aedfdbc765d37243bc16dd2ff348f7845",
+    "E169-selection-20261230/report.py": "2f0a245113350a6d0240543dca33fdb9bad7a192d05a8b9bcbd888c4a91d1aea",
+    "E169-selection-20261230/restore.py": "8e4856f4fa1abd0a25931e4f322671cb9c82010613b1d4ddc81eaafa9f5fdaea",
+    "E169-selection-20261230/run.py": "19af1b697d872b4b5085e4e7b8ea9fb0a83a2016ec39fe9da966db6f951518bd",
+    "E169-selection-20261230/selection.py": "50892233dbc7fab96f7a7b425eab0a08e127f99056e0db9fc45361e2c1840334",
+    "E169-selection-20261230/test_e169.py": "2de039208940dff230f0c17fafb2f6ad7757a82046b75f2da16c6f09ff33a550",
+    "E169-selection-20261230/worker.py": "2e7e9b9902c0e10c3527ea64b2cf62d2e8fe771723efe0b11b7a78cf014a2969",
+    "tdt_mnist/activation_quantization.py": "96eb70ce744cf3833cc4b058b1cc3f3dc24df24284321a7a0546eaeb31f260b5",
+    "tdt_mnist/experiment_v59.py": "1ae4ff170ab2d37c8c46ed2e898b2f553194314f3d0f717d5547695ff18b3dbd",
+    "tdt_mnist/experiment_v60.py": "8fe977386a5340b7933c9f5faf93955ecc9567d949b110468b69c18683c4576e",
+    "tdt_mnist/forward_coordinate_engine_v2.py": "5b6d50283cee7895f0f7fef5f6569623a44a32cdb65abeb2ae63d25369c1f079",
+    "tdt_mnist/moment_vector_engine.py": "6c5b1f812429136529b786e83421a3b285156ea473f8f776e8bdb93e23703402",
+    "tdt_mnist/v7/__init__.py": "470575bb8a15db4f125cf29df0c8b40cf5cb6fafdbed6d68b36523a8808ba8cb",
+    "tdt_mnist/v7/audit.py": "55db8e119bcf770c78af4bf354bcff1da38efd4c652d8c8801ae26fb2fc2e6cf",
+    "tdt_mnist/v7/cli.py": "a3de9acd926336901073cc9bd9df167506e953cd7c7638d0cb13573c86175fcd",
+    "tdt_mnist/v7/continuation_report.py": "5f9b6eb9b84b06f2e469468d5c10f6fc7e4156828cbc357058f1d565cdcb7e3c",
+    "tdt_mnist/v7/model.py": "eb4ec041edd73a2b217069eb464eb2e21e29d1726343795ad851cba41e12943d",
+    "tdt_mnist/v7/pairs.py": "7540e285064fa7c3c87ab96cddaa6b42348fcd6b7e161238d4c10c1f6fa0bb70",
+    "tdt_mnist/v7/proposals.py": "b442ce3f6e365d2017c43ae733d161b4d106d69f1437cbada2b7038b16d9e468",
+    "tdt_mnist/v7/recover.py": "2024b8fbe3b26ed37d10318543a3a2b52bfa82c37514de84e881ab30c6792268",
+    "tdt_mnist/v7/report.py": "a1f5ecae87cdb489d0c2a009f8b05c373f8a13ed4a18fc85c0ebeee4f1805099",
+    "tdt_mnist/v7/reuse.py": "669c75d8a0992697df8feaae9774f7b178e612fdd11b08ea13b0b83c71757b45",
+    "tdt_mnist/v7/test_recover.py": "eb36c7b4d1ea883b910ca1f9eb4f9b7855ff632662c5ef5d84825bfb613fc19a",
+    "tdt_mnist/v7/test_v7.py": "21cd93ad0b4f3a6127f842205e02e7ae067b87560eb092047f7ada23fdcec633",
+    "tdt_mnist/v7/verify.py": "1487b63d68c47471f2695790644db8208154110ec22bd32bd1fec9b6214e6d99"
+  },
+  "limit": 300,
+  "attempts": [
+    {
+      "start": 1798618271.5733979,
+      "reserved": 300,
+      "charged": 116.12799365259707,
+      "state": "exited",
+      "returncode": 0,
+      "elapsed": 116.12799365259707,
+      "end": 1798618387.7013938
+    }
+  ]
+}

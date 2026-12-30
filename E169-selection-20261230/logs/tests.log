@@ -1,0 +1,26 @@
+test_atomic_and_report (__main__.TestE169.test_atomic_and_report) ... # E169 固定親診断
+探索 1/12、確認 0/24。最終判定は未判定。
+E157 lacks seed 3/4 middle and late inputs. E168 used both initial parents.
+探索計上 0.000 秒。全候補A監査済みの完了単位のみ集計。
+層別の探索選定（12件未完なら保留）
+
+|層|方式|件数|A取り逃し|S取り逃し|平均秒|固定制限秒|
+|---|---|---|---|---|---|---|
+
+選抜対象外 []
+形状差・高速計算照合は report.json、全方式の分解は summary.csv を参照。
+ok
+test_confirm_blocked (__main__.TestE169.test_confirm_blocked) ... ok
+test_cutoff (__main__.TestE169.test_cutoff) ... ok
+test_deadline (__main__.TestE169.test_deadline) ... No remaining budget
+ok
+test_diversity (__main__.TestE169.test_diversity) ... ok
+test_fallback (__main__.TestE169.test_fallback) ... ok
+test_fill (__main__.TestE169.test_fill) ... ok
+test_pool (__main__.TestE169.test_pool) ... ok
+test_sampling (__main__.TestE169.test_sampling) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.919s
+
+OK

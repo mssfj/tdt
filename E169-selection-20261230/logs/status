@@ -1,0 +1,16 @@
+2026-12-30T08:10:38Z start hardware
+2026-12-30T08:10:44Z end hardware exit=0
+2026-12-30T08:10:44Z start restore
+2026-12-30T08:10:47Z end restore exit=0
+2026-12-30T08:10:47Z start verify
+2026-12-30T08:10:47Z end verify exit=0
+2026-12-30T08:10:47Z start tests
+2026-12-30T08:10:54Z end tests exit=0
+2026-12-30T08:10:54Z start smoke
+2026-12-30T08:11:02Z end smoke exit=0
+2026-12-30T08:11:02Z start inputs
+2026-12-30T08:11:02Z end inputs exit=0
+2026-12-30T08:11:11Z start gpu
+2026-12-30T08:13:08Z end gpu exit=0
+2026-12-30T08:13:08Z start report
+2026-12-30T08:13:08Z end report exit=0
