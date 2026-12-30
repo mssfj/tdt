@@ -1,0 +1,6 @@
+OK 48000 random draws, 240 deterministic submissions, 96480 P/C choices
+OK 48 audit hashes, 48240 regrets and 96480 B single-edge net gains
+loss MC 66.264 exact 66.03473106561039 MCSE 0.1608980801383043
+P_net MC 6.832 exact 6.863139299911374 MCSE 0.23480824285129115
+C_net MC 11.364 exact 11.460849986703055 MCSE 0.23753299965673386
+OK G1 and both G2 decisions
