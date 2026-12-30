@@ -1,0 +1,60 @@
+start results/initial-0-1
+smoke passed
+complete results/initial-0-1 21.65
+start results/initial-0-7
+complete results/initial-0-7 36.32
+start results/initial-0-13
+complete results/initial-0-13 51.13
+start results/initial-0-15
+complete results/initial-0-15 65.66
+start results/initial-1-1
+complete results/initial-1-1 80.73
+start results/initial-1-7
+complete results/initial-1-7 95.48
+start results/initial-1-13
+complete results/initial-1-13 109.92
+start results/initial-1-15
+complete results/initial-1-15 124.51
+start results/initial-2-1
+complete results/initial-2-1 139.74
+start results/initial-2-7
+complete results/initial-2-7 154.69
+start results/initial-2-13
+complete results/initial-2-13 169.45
+start results/initial-2-15
+complete results/initial-2-15 184.09
+start results/initial-3-1
+complete results/initial-3-1 199.12
+start results/initial-3-7
+complete results/initial-3-7 214.03
+start results/initial-3-13
+complete results/initial-3-13 228.68
+start results/initial-3-15
+complete results/initial-3-15 243.29
+start results/initial-4-1
+complete results/initial-4-1 258.36
+start results/initial-4-7
+complete results/initial-4-7 273.23
+start results/initial-4-13
+complete results/initial-4-13 287.79
+start results/initial-4-15
+complete results/initial-4-15 302.28
+start results/middle-0-1
+complete results/middle-0-1 317.24
+start results/middle-0-7
+complete results/middle-0-7 332.0
+start results/middle-0-13
+complete results/middle-0-13 346.42
+start results/middle-0-15
+Traceback (most recent call last):
+  File "/workspace/tdt/E168-CV-racing-20261230/run.py", line 193, in <module>
+    main()
+  File "/workspace/tdt/E168-CV-racing-20261230/run.py", line 189, in main
+    unit(net,cp,stage,s,l,train,original)
+  File "/workspace/tdt/E168-CV-racing-20261230/run.py", line 111, in unit
+    edges,vs=pool(net,l,rng(seed+10000))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/tdt/E168-CV-racing-20261230/race.py", line 10, in pool
+    assert any(groups)
+           ^^^^^^^^^^^
+AssertionError

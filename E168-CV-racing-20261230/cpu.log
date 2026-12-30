@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/tdt/E168-CV-racing-20261230/test_race.py", line 37, in <module>
+    test()
+  File "/workspace/tdt/E168-CV-racing-20261230/test_race.py", line 22, in test
+    vals=[estimate(d,q,gs,i) for i in itertools.product(*gs)]
+          ^^^^^^^^
+NameError: name 'estimate' is not defined

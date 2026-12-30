@@ -1,0 +1,1 @@
+{"base":"4ee18271375e23134c72ff9fa9662336ece4c18a","rng":1680000,"initial":[0,1,2,3,4],"historical":[0,1,2],"layers":[1,7,13,15],"sizes":[32,96,256],"keep":[64,32,16],"wall":1.0,"gpu_cap":1800,"preflight_reserved":10,"run_timeout":1760}

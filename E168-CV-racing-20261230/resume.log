@@ -1,0 +1,35 @@
+infeasible results/middle-0-15 33
+start results/middle-1-1
+complete results/middle-1-1 22.1
+start results/middle-1-7
+complete results/middle-1-7 37.11
+start results/middle-1-13
+complete results/middle-1-13 51.93
+infeasible results/middle-1-15 48
+start results/middle-2-1
+complete results/middle-2-1 66.95
+start results/middle-2-7
+complete results/middle-2-7 81.97
+infeasible results/middle-2-13 126
+infeasible results/middle-2-15 39
+start results/late-0-1
+complete results/late-0-1 97.24
+start results/late-0-7
+complete results/late-0-7 112.11
+start results/late-0-13
+complete results/late-0-13 126.78
+infeasible results/late-0-15 4
+start results/late-1-1
+complete results/late-1-1 142.01
+start results/late-1-7
+complete results/late-1-7 157.06
+start results/late-1-13
+complete results/late-1-13 171.71
+infeasible results/late-1-15 2
+start results/late-2-1
+complete results/late-2-1 186.97
+start results/late-2-7
+complete results/late-2-7 201.92
+start results/late-2-13
+complete results/late-2-13 216.87
+infeasible results/late-2-15 5
