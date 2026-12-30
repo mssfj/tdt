@@ -1,0 +1,2 @@
+-rw-r--r-- 1 agent agent 109 2026-12-31 06:17:59.549280950 +0900 budget.json
+-rw-r--r-- 1 agent agent 361 2026-12-31 06:18:06.022262247 +0900 verify.log

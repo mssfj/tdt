@@ -1,0 +1,3 @@
+Verified 24 trajectories, 24 first steps replayed, 8383 pools, actions, digests, diagnostic indices 0 []
+{'setup': 7.980365427999999, 'bench': 8.61596515299999, 'train': 411.83253363100005, 'verify': 18.478900545999977} 446.907764758 process {'setup': 7.971544504, 'bench': 8.596525133, 'train': 411.57134269799997, 'verify': 18.465527554} 446.604939889
+Including setup reserve 461.907764758 461.604939889

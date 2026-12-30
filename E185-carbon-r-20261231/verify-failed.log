@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/36d82e4af9e7/e169-work/E185-carbon-r-20261231/entry.py", line 27, in <module>
+    runpy.run_path('./report.py')['verify']()
+  File "./report.py", line 38, in verify
+    if key!='seconds': assert test[key]==hist[0][key],key
+                              ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: edges
