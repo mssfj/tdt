@@ -1,0 +1,10 @@
+Explicit test path /workspace/scratch/36d82e4af9e7/e169-work/E187-fixed30-20261231/test.py 6c2434381fe343007fb7dcb594daed46f8ca753becc8dde472c35fd5dfb36d72
+PASS B isolated by ID and pixels
+T8 1 8 [237, 124, 40, 119, 249, 190, 113, 93] 16
+T4 1 4 [237, 124, 40, 119] 16
+T8 7 8 [59, 81, 189, 1, 162, 242, 64, 96] 16
+T4 7 4 [59, 81, 189, 1] 16
+T8 13 8 [171, 123, 26, 248, 207, 139, 31, 234] 16
+T4 13 4 [171, 123, 26, 248] 16
+PASS E187 E186 T8/T4 parity and prefix, 16 suffix, tie, unique legal K, restore/replay
+{'setup': 9.071729105000031} 9.071729105000031 process {'setup': 8.961555506} 8.961555506
