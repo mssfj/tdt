@@ -1,0 +1,8 @@
+test_gate (__main__.Tests.test_gate) ... ok
+test_rank (__main__.Tests.test_rank) ... ok
+test_ties (__main__.Tests.test_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.020s
+
+OK
