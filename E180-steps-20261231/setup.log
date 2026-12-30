@@ -1,0 +1,12 @@
+{'bench': 5.2898629569999684}
+Traceback (most recent call last):
+  File "/workspace/scratch/36d82e4af9e7/e169-work/E180-steps-20261231/steps.py", line 218, in <module>
+    try: {'bench':bench,'train':train,'audit':audit}[mode]()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/36d82e4af9e7/e169-work/E180-steps-20261231/steps.py", line 136, in bench
+    pool,B,h=inventory()
+             ^^^^^^^^^^^
+  File "/workspace/scratch/36d82e4af9e7/e169-work/E180-steps-20261231/steps.py", line 22, in inventory
+    for f,h in read(V/'freeze.json')['raw'].items(): check(sha(raw/f)==h,f)
+                                                               ^^^
+NameError: name 'raw' is not defined
