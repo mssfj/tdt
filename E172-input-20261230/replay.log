@@ -1,0 +1,45 @@
+initial-0-1 CPU repeated and alternate exact, E170 exact, GPU order and membership differences 0 0
+initial-0-7 CPU repeated and alternate exact, E170 exact, GPU order and membership differences 0 0
+initial-0-13 CPU repeated and alternate exact, E170 exact, GPU order and membership differences 24 0
+middle-0-1 CPU repeated and alternate exact, E170 exact, GPU order and membership differences 0 0
+middle-0-7 CPU repeated and alternate exact, E170 exact, GPU order and membership differences 0 0
+middle-0-13 CPU repeated and alternate exact, E170 exact, GPU order and membership differences 61 2
+late-0-1 CPU repeated and alternate exact, E170 exact, GPU order and membership differences 0 0
+late-0-7 CPU repeated and alternate exact, E170 exact, GPU order and membership differences 0 0
+late-0-13 CPU repeated and alternate exact, E170 exact, GPU order and membership differences 0 0
+test_order (__main__.Tests.test_order) ... ok
+test_rules (__main__.Tests.test_rules) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.660s
+
+OK
+frozen ff27c31dca64502e1a3ede5c5fecd9312cc520ec98726944bed16e7ce442d2a7
+# E172 CPU STOP
+
+A観測2304/2304、欠損0。取り逃し合計の反復平均。小さい方が良い。
+
+|方式|初期|中期|後期|中後期|全体|層1|層7|層13|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|HighS|4.000|1.000|1.000|2.000|6.000|4.000|1.000|1.000|
+|HighMinus|3.000|1.000|1.000|2.000|5.000|4.000|1.000|0.000|
+|HighPlus|4.000|1.000|1.000|2.000|6.000|4.000|1.000|1.000|
+|HighRandom|3.511|1.000|1.000|2.000|5.511|4.000|1.000|0.511|
+|LowS|4.000|2.000|2.000|4.000|8.000|5.000|2.000|1.000|
+|InputS|3.000|1.000|2.000|3.000|6.000|4.000|2.000|0.000|
+|LocalIDS|2.000|1.000|1.000|2.000|4.000|4.000|0.000|0.000|
+|WithinS|3.407|1.138|1.530|2.668|6.075|3.766|1.820|0.489|
+|IDminus|1.000|1.000|2.000|3.000|4.000|2.000|2.000|0.000|
+|IDplus|2.000|0.000|1.000|1.000|3.000|3.000|0.000|0.000|
+|IDscore|2.000|1.000|1.000|2.000|4.000|3.000|1.000|0.000|
+|Uniform|3.383|1.259|1.534|2.793|6.176|3.641|1.996|0.539|
+|FairS|4.000|3.000|1.000|4.000|8.000|5.000|3.000|0.000|
+
+{'uniform': True, 'fair': True, 'later': True, 'benchmark': False}
+
+既知seed0のみ。再抽出は独立親ではない。
+features.json identical
+ids.npy.gz identical
+loss.npy identical
+summary.csv identical
+gate.json identical
