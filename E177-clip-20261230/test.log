@@ -1,0 +1,2 @@
+{'available': [3134, 3804, 3176, 3348, 3107, 2696, 3145, 3407, 3071, 3192], 'need': [1433, 1434, 1435, 1436, 1435, 1434, 1433, 1432, 1432, 1432], 'overlap': [12249, 12249], 'initial_overlap': 10481}
+OK capacity, raw disjoint, synthetic boundary, ties, clipping, bench, rollback
