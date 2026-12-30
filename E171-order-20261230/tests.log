@@ -1,0 +1,8 @@
+test_cycle (__main__.Tests.test_cycle) ... ok
+test_draws (__main__.Tests.test_draws) ... ok
+test_gate (__main__.Tests.test_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.860s
+
+OK
