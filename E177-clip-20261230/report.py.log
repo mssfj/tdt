@@ -1,0 +1,14 @@
+{'state': 'GO', 'accuracy': {'uniform': True, 'fair': True, 'cross': True, 'parents': True}, 'speed': {'fair': True, 'direct': True}, 'parent_count': 12, 'legacy_fair15': True, 'legacy_all': True} {'B': {'BClip': np.float64(23.0), 'BRaw': np.float64(22.0), 'RRaw': np.float64(28.0), 'RClip': np.float64(24.0), 'ROwn': np.float64(28.0), 'Margin': np.float64(25.0), 'Cross': np.float64(30.0), 'ActualBClip': np.float64(13.0), 'ActualBRaw': np.float64(13.0), 'ActualRRaw': np.float64(27.0), 'ActualRClip': np.float64(16.0), 'ActualROwn': np.float64(26.0), 'ActualMargin': np.float64(19.0), 'ActualCross': np.float64(18.0), 'FairS': np.float64(34.0), 'Uniform': np.float64(36.634)}, 'P': {'BClip': np.float64(11.0), 'BRaw': np.float64(12.0), 'RRaw': np.float64(14.0), 'RClip': np.float64(12.0), 'ROwn': np.float64(14.0), 'Margin': np.float64(10.0), 'Cross': np.float64(2.0), 'ActualBClip': np.float64(9.0), 'ActualBRaw': np.float64(8.0), 'ActualRRaw': np.float64(11.0), 'ActualRClip': np.float64(11.0), 'ActualROwn': np.float64(11.0), 'ActualMargin': np.float64(6.0), 'ActualCross': np.float64(0.0), 'FairS': np.float64(15.0), 'Uniform': np.float64(21.188)}, 'ms': [27.504230472222464, 444.70814947222306, 61.873187416667164]}
+parent totals BClip, Uniform [[0.    0.   ]
+ [1.    3.359]
+ [1.    3.125]
+ [1.    2.183]
+ [2.    2.74 ]
+ [4.    4.384]
+ [1.    3.983]
+ [1.    2.064]
+ [4.    4.59 ]
+ [3.    3.292]
+ [3.    4.785]
+ [2.    2.129]]
+P, B times [38.63694008300024, 132.85333069500018] {'freeze': 155.28971448299995, 'audit': 138.94016527099996}
