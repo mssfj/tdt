@@ -1,0 +1,3 @@
+Verified all hashes, physical choices, sample disjointness, 18 units and 4608 transitions
+MixS and FairS identical units 18
+{'IDplus': 17.0, 'IDminus': 14.0, 'HighS': 16.0, 'MixS': 18.0, 'FairS': 18.0, 'Uniform': 18.92}
