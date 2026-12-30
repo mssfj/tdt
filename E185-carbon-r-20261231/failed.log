@@ -1,0 +1,14 @@
+Explicit test path /workspace/scratch/36d82e4af9e7/e169-work/E185-carbon-r-20261231/test.py cde9fbbc5c6d7829c82a39c72850600897502c3c1cd93fead105d013f381fbc3
+PASS B isolated by ID and pixels
+T 1 8 [161, 227, 177, 153, 76, 84, 146, 65] 16
+Q 1 8 [161, 227, 153, 76, 84, 142, 214, 203] 16
+Traceback (most recent call last):
+  File "/workspace/scratch/36d82e4af9e7/e169-work/E185-carbon-r-20261231/entry.py", line 22, in <module>
+    runpy.run_path(str(path),run_name='__main__')
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/36d82e4af9e7/e169-work/E185-carbon-r-20261231/test.py", line 60, in <module>
+    assert np.array_equal(np.array(r['pick'])%2,np.random.default_rng([185,0,i,1]).integers(0,2,8))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
