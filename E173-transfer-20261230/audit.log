@@ -1,0 +1,19 @@
+complete 0 [1, 'initial', 1] 256 3.807
+complete 1 [1, 'initial', 7] 256 3.636
+complete 2 [1, 'initial', 13] 256 3.925
+complete 3 [1, 'middle', 1] 256 3.519
+complete 4 [1, 'middle', 7] 256 3.513
+complete 5 [1, 'middle', 13] 256 3.599
+complete 6 [1, 'late', 1] 256 3.366
+complete 7 [1, 'late', 7] 256 3.419
+complete 8 [1, 'late', 13] 256 3.498
+complete 9 [2, 'initial', 1] 256 3.67
+complete 10 [2, 'initial', 7] 256 3.692
+complete 11 [2, 'initial', 13] 256 3.606
+complete 12 [2, 'middle', 1] 256 3.287
+complete 13 [2, 'middle', 7] 256 3.478
+complete 14 [2, 'middle', 13] 256 3.785
+complete 15 [2, 'late', 1] 256 3.7
+complete 16 [2, 'late', 7] 256 3.961
+complete 17 [2, 'late', 13] 256 3.627
+{'freeze': 18.045663003999948, 'audit': 71.77927296399992}
