@@ -1,0 +1,10 @@
+Explicit test path /workspace/scratch/36d82e4af9e7/e169-work/E184-top8-20261231/test.py f4b002fb9dd7b0d8f5bd1d5d5f9d88339ce40d62f603566915613f240fb3acd2
+PASS B isolated by ID and pixels
+layer 1 measured 16 IDs [197, 37, 29, 21, 149, 120, 104, 213, 164, 8, 228, 168, 244, 85, 248, 68]
+layer 1 measured 8 IDs [197, 37, 29, 21, 149, 120, 104, 213]
+layer 7 measured 16 IDs [141, 220, 11, 154, 170, 253, 26, 215, 128, 13, 43, 225, 182, 96, 47, 59]
+layer 7 measured 8 IDs [141, 220, 11, 154, 170, 253, 26, 215]
+layer 13 measured 16 IDs [204, 253, 141, 189, 156, 69, 172, 237, 77, 117, 44, 21, 5, 60, 213, 245]
+layer 13 measured 8 IDs [204, 253, 141, 189, 156, 69, 172, 237]
+PASS E184 3 layers, prefix parity, 16/8 counts, legality, restore, replay, no-op, tie
+{'setup': 9.438194430000294} 9.438194430000294
