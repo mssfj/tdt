@@ -1,0 +1,20 @@
+freeze 0 1 initial 1 256 0.961
+freeze 1 1 initial 7 256 0.671
+freeze 2 1 initial 13 256 0.327
+freeze 3 1 middle 1 256 1.148
+freeze 4 1 middle 7 256 0.634
+freeze 5 1 middle 13 256 0.341
+freeze 6 1 late 1 256 0.944
+freeze 7 1 late 7 256 0.732
+freeze 8 1 late 13 256 0.456
+freeze 9 2 initial 1 256 1.045
+freeze 10 2 initial 7 256 0.613
+freeze 11 2 initial 13 256 0.281
+freeze 12 2 middle 1 256 1.033
+freeze 13 2 middle 7 256 0.656
+freeze 14 2 middle 13 256 0.282
+freeze 15 2 late 1 256 1.095
+freeze 16 2 late 7 256 0.643
+freeze 17 2 late 13 256 0.263
+SHA 9f27b7f4d16690fa9b58b32190ccfb4051abc6cc5b619470c7d3d1ec4226ce45
+{'freeze': 18.045663003999948}

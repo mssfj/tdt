@@ -1,0 +1,8 @@
+test_forward (__main__.Tests.test_forward) ... ok
+test_sensitivity (__main__.Tests.test_sensitivity) ... ok
+test_split (__main__.Tests.test_split) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.199s
+
+OK
