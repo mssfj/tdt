@@ -1,0 +1,245 @@
+{
+  "initial-0-1": {
+    "flippable": 5,
+    "HighS": {
+      "strength": 1.2529617731865983,
+      "nonzero": 0.998046875
+    },
+    "LowS": {
+      "strength": 0.5087392855180042,
+      "nonzero": 0.989501953125
+    },
+    "InputS": {
+      "strength": 0.7473381697896002,
+      "nonzero": 0.9931640625
+    },
+    "LocalIDS": {
+      "strength": 0.8188739036727384,
+      "nonzero": 0.99560546875
+    },
+    "WithinS": {
+      "strength": 0.8106886635991687,
+      "nonzero": 0.9926787109375
+    },
+    "IDscore": {
+      "strength": 0.8289410056563611,
+      "nonzero": 0.99560546875
+    }
+  },
+  "initial-0-7": {
+    "flippable": 5,
+    "HighS": {
+      "strength": 1.2653127894218414,
+      "nonzero": 0.9970703125
+    },
+    "LowS": {
+      "strength": 0.5317674729362807,
+      "nonzero": 0.988037109375
+    },
+    "InputS": {
+      "strength": 0.9044740968329279,
+      "nonzero": 0.9931640625
+    },
+    "LocalIDS": {
+      "strength": 0.8495852061710139,
+      "nonzero": 0.990234375
+    },
+    "WithinS": {
+      "strength": 0.8272120409824743,
+      "nonzero": 0.99162939453125
+    },
+    "IDscore": {
+      "strength": 0.909767384215229,
+      "nonzero": 0.991455078125
+    }
+  },
+  "initial-0-13": {
+    "flippable": 6,
+    "HighS": {
+      "strength": 1.2758674568849528,
+      "nonzero": 0.995361328125
+    },
+    "LowS": {
+      "strength": 0.49891053693363574,
+      "nonzero": 0.982666015625
+    },
+    "InputS": {
+      "strength": 0.9031574163932419,
+      "nonzero": 0.99267578125
+    },
+    "LocalIDS": {
+      "strength": 0.8632517674186602,
+      "nonzero": 0.99169921875
+    },
+    "WithinS": {
+      "strength": 0.8128668410782752,
+      "nonzero": 0.99064892578125
+    },
+    "IDscore": {
+      "strength": 0.8957102493345701,
+      "nonzero": 0.991943359375
+    }
+  },
+  "middle-0-1": {
+    "flippable": 2,
+    "HighS": {
+      "strength": 1.1283397837623852,
+      "nonzero": 0.9951171875
+    },
+    "LowS": {
+      "strength": 0.5270064484575414,
+      "nonzero": 0.98095703125
+    },
+    "InputS": {
+      "strength": 0.7773191268702249,
+      "nonzero": 0.99365234375
+    },
+    "LocalIDS": {
+      "strength": 0.7571663046242065,
+      "nonzero": 0.992919921875
+    },
+    "WithinS": {
+      "strength": 0.7588591761655239,
+      "nonzero": 0.991614501953125
+    },
+    "IDscore": {
+      "strength": 0.7843395379136382,
+      "nonzero": 0.992919921875
+    }
+  },
+  "middle-0-7": {
+    "flippable": 3,
+    "HighS": {
+      "strength": 1.0331567823568548,
+      "nonzero": 0.99658203125
+    },
+    "LowS": {
+      "strength": 0.6097301801069079,
+      "nonzero": 0.9892578125
+    },
+    "InputS": {
+      "strength": 0.8261534146772647,
+      "nonzero": 0.993896484375
+    },
+    "LocalIDS": {
+      "strength": 0.8050825909358537,
+      "nonzero": 0.99365234375
+    },
+    "WithinS": {
+      "strength": 0.8035897861076714,
+      "nonzero": 0.99240185546875
+    },
+    "IDscore": {
+      "strength": 0.7568506288380377,
+      "nonzero": 0.992431640625
+    }
+  },
+  "middle-0-13": {
+    "flippable": 2,
+    "HighS": {
+      "strength": 0.9536265920114602,
+      "nonzero": 0.9931640625
+    },
+    "LowS": {
+      "strength": 0.6494908873569329,
+      "nonzero": 0.985595703125
+    },
+    "InputS": {
+      "strength": 0.7716921607934637,
+      "nonzero": 0.989990234375
+    },
+    "LocalIDS": {
+      "strength": 0.7837693171627507,
+      "nonzero": 0.990478515625
+    },
+    "WithinS": {
+      "strength": 0.8031542157887407,
+      "nonzero": 0.99046875
+    },
+    "IDscore": {
+      "strength": 0.783369103626228,
+      "nonzero": 0.98974609375
+    }
+  },
+  "late-0-1": {
+    "flippable": 3,
+    "HighS": {
+      "strength": 1.2068850375981128,
+      "nonzero": 0.994873046875
+    },
+    "LowS": {
+      "strength": 0.5266874927147001,
+      "nonzero": 0.98486328125
+    },
+    "InputS": {
+      "strength": 0.726410641098937,
+      "nonzero": 0.98876953125
+    },
+    "LocalIDS": {
+      "strength": 0.7062025199211348,
+      "nonzero": 0.989013671875
+    },
+    "WithinS": {
+      "strength": 0.7745970763741461,
+      "nonzero": 0.990117431640625
+    },
+    "IDscore": {
+      "strength": 0.7374244473317049,
+      "nonzero": 0.988525390625
+    }
+  },
+  "late-0-7": {
+    "flippable": 4,
+    "HighS": {
+      "strength": 1.0530487545161122,
+      "nonzero": 0.9912109375
+    },
+    "LowS": {
+      "strength": 0.5670451392938958,
+      "nonzero": 0.994140625
+    },
+    "InputS": {
+      "strength": 0.768769773954773,
+      "nonzero": 0.9921875
+    },
+    "LocalIDS": {
+      "strength": 0.6976893520718477,
+      "nonzero": 0.9921875
+    },
+    "WithinS": {
+      "strength": 0.7849837154080774,
+      "nonzero": 0.992342041015625
+    },
+    "IDscore": {
+      "strength": 0.7263184240878218,
+      "nonzero": 0.991455078125
+    }
+  },
+  "late-0-13": {
+    "flippable": 3,
+    "HighS": {
+      "strength": 0.9534077133134815,
+      "nonzero": 0.993896484375
+    },
+    "LowS": {
+      "strength": 0.6627471067267834,
+      "nonzero": 0.99267578125
+    },
+    "InputS": {
+      "strength": 0.8135063994100165,
+      "nonzero": 0.991943359375
+    },
+    "LocalIDS": {
+      "strength": 0.8150579413459127,
+      "nonzero": 0.994384765625
+    },
+    "WithinS": {
+      "strength": 0.8136282237641562,
+      "nonzero": 0.993329833984375
+    },
+    "IDscore": {
+      "strength": 0.8062865714218788,
+      "nonzero": 0.994140625
+    }
+  }
+}
