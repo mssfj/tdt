@@ -1,0 +1,13 @@
+Explicit test path /workspace/scratch/36d82e4af9e7/e169-work/E186-rank-width-20261231/test.py 48a86e117a93278da160a787f8e93eb3948df112bcc4f138ce37560ae7dc6275
+PASS B isolated by ID and pixels
+T8 1 8 [177, 51, 203, 75, 48, 242, 193, 97] 16
+T4 1 4 [177, 51, 203, 75] 16
+S8 1 8 [107, 144, 33, 12, 88, 80, 47, 166] 16
+T8 7 8 [72, 161, 145, 52, 192, 190, 40, 113] 16
+T4 7 4 [72, 161, 145, 52] 16
+S8 7 8 [72, 113, 130, 227, 59, 11, 230, 129] 16
+T8 13 8 [172, 237, 254, 15, 17, 188, 180, 126] 16
+T4 13 4 [172, 237, 254, 15] 16
+S8 13 8 [37, 140, 191, 226, 178, 9, 39, 183] 16
+PASS E186 T8 E185 parity, T4 prefix, S8 representatives, 16 suffix, tie, unique legal K, restore/replay
+{'setup': 10.516084426000134} 10.516084426000134 process {'setup': 10.130178996} 10.130178996
