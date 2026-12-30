@@ -1,0 +1,3 @@
+Recorded selection overlap {'pool': {'id': 41804, 'raw': 41804, 'total': 41808}, 'B': {'id': 8192, 'raw': 8192, 'total': 8192}}
+Verified 24 trajectories, 24 first steps replayed, 7218 pools, actions, digests, diagnostic indices 0 []
+{'setup': 10.516084426000134, 'bench': 10.699358845000006, 'train': 399.5084098799998, 'verify': 21.996081697000136} 442.7199348480001 process {'setup': 10.130178996, 'bench': 10.647331444, 'train': 398.784928382, 'verify': 21.880069088} 441.44250790999996
