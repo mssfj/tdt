@@ -1,0 +1,9 @@
+test_rules (__main__.Tests.test_rules) ... ok
+test_split (__main__.Tests.test_split) ... ok
+test_tie (__main__.Tests.test_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.103s
+
+OK
+free train 662 diagnostic P 362
