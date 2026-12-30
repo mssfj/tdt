@@ -1,0 +1,3 @@
+OK thresholds, 48000 shared draws, 384 deterministic plus 96 Pool submissions, 192768 plus 96 Pool decisions
+OK all 48 audit hashes, all B gains and regrets, exact Uniform loss, X, Y and symmetric gain 56.97496077627744 13.709790702484188 11.0909272027314 12.400358952607794
+OK cross vs same Uniform differences exactly zero
