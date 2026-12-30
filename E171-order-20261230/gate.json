@@ -1,0 +1,10 @@
+{
+  "verdict": "STOP",
+  "rules": {
+    "uniform": true,
+    "fair15": true,
+    "later": false
+  },
+  "observed": 2304,
+  "missing": 0
+}
