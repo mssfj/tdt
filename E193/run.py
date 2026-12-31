@@ -1,5 +1,6 @@
 """Local smoke or on-host Codex research entry point. No service API calls."""
 from engine import *
+from backup import publish
 from guard import Guard,machine,need
 import argparse,signal,platform,shutil
 def load(path):
@@ -96,8 +97,14 @@ def calibrate(ids,data,device,out,guard,smoke):
             if b.i in points:states[b.i]=b.snapshot()
             if b.i%N==0:
                 f.flush()
+                if not smoke:(out/'progress.live').touch()
                 save(out/'cal-latest.pt',b.snapshot())
                 print('calibration',b.i,b.cost,flush=True)
+                if not smoke and b.i==16*N:
+                    forecast=guard.early(clock()-start)
+                    dump(out/'early.json',forecast)
+                    print('blind forecast',forecast,flush=True)
+
                 guard.check((clock()-start)*(target-b.i)/b.i+300)
     elapsed=clock()-start
     C=b.cost
@@ -178,6 +185,7 @@ def trajectory(ids,data,device,s,p,C,lazy,out,guard,smoke):
             if b.i%unit==0:
                 f.flush()
                 save(snapfile(d,'n'+str(b.i)),current)
+                if not smoke:(out/'progress.live').touch()
                 print('N',s,p,b.i//unit,round(b.cost,3),flush=True)
             if b.i==prefix:save(d/'switch.pt',current)
             if count%44==0:save(d/'latest.pt',current)
@@ -293,14 +301,19 @@ def main(out,smoke):
         python=platform.python_version(),sources={str(p):sha(p) for g in ['*.py','src/*.py','src/*.so'] for p in Path().glob(g)}))
     data=dataset(ids,device)
     C,elapsed,lazy=calibrate(ids,data,device,out,guard,smoke)
+    publish(out,'calibration')
     if not smoke:dump(out/'forecast.json',dict(remaining=guard.release(C,elapsed),deadline=guard.deadline))
     results=[]
     worst=elapsed
     for j,(s,p) in enumerate(work):
+        if j and not smoke:guard.schedule(j,worst)
         guard.check(1.1*worst*(len(work)-j)+getattr(guard,'diag',1800))
         r=trajectory(ids,data,device,s,p,C,lazy,out,guard,smoke)
-        worst=max(worst,r['wall'])
+        saved=clock()
+        publish(out,f'{s}-{p}')
+        worst=max(worst,r['wall']+(clock()-saved))
         results.append(r)
+    if not smoke:guard.schedule(24,worst)
     unit=16 if smoke else N
     common=min(r['steps'] for r in results)//unit*unit
     assert len(results)==(4 if smoke else 24)
@@ -332,4 +345,6 @@ if __name__=='__main__':
     except BaseException as exc:
         dump(root/'status.json',dict(status='INCONCLUSIVE',error=type(exc).__name__))
         raise
+    finally:
+        publish(root,'terminal')
 

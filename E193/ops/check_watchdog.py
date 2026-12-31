@@ -18,8 +18,9 @@ def case(mode):
         return True if m=='PUT' else 'exited'
     with tempfile.TemporaryDirectory() as td,patch.dict(os.environ,CONTAINER_ID='123',CONTAINER_API_KEY='sample'),patch.object(w,'request',api),patch.object(w.time,'time',lambda:100 if mode=='rollback' else now[0]),patch.object(w.time,'monotonic',lambda:now[0]),patch.object(w.time,'sleep',sleep),contextlib.redirect_stdout(io.StringIO()) as output:
         out=Path(td)
-        (out/'rental.json').write_text(json.dumps(dict(instance=123,start_unix=100,transfer_delete_seconds=3000)))
+        (out/'rental.json').write_text(json.dumps(dict(instance=123,start_unix=100,all_in_usd_per_hour=.37,available_usd=14.7,fixed_usd=2.5,auto_topup_verified=True,transfer_delete_seconds=3000)))
         if mode!='cal':(out/'forecast.json').touch()
+        if mode=='stall':(out/'started').touch()
         if mode=='done':(out/'status.json').touch()
         if mode=='retry':(out/'STOP_NOW').touch()
         try:w.watch(out,'321' if mode=='id' else '123')
@@ -30,9 +31,9 @@ def case(mode):
         if mode=='id':assert not calls
         else:
             assert len(puts)==dict(outage=6,retry=3).get(mode,1)
-            assert puts[0]<=dict(done=300,retry=0,cal=7200,bad_auth=0).get(mode,105600)
-            if mode=='normal':assert puts[0]==105300
-for m in ('normal','id','outage','rollback','done','cal','retry','bad_auth'):case(m)
+            assert puts[0]<=dict(stall=920,done=300,retry=0,cal=7200,bad_auth=0).get(mode,170400)
+            if mode=='normal':assert puts[0]==170100
+for m in ('stall','normal','id','outage','rollback','done','cal','retry','bad_auth'):case(m)
 with patch.object(w.http.client,'HTTPSConnection') as ctor:
     conn=ctor.return_value
     r=conn.getresponse.return_value
@@ -50,7 +51,7 @@ from guard import Guard
 with tempfile.TemporaryDirectory() as td,patch.dict(os.environ,CONTAINER_ID='123',CONTAINER_API_KEY='sample'):
     out=Path(td)
     q=dict(gpu='NVIDIA GeForce RTX 5060',driver='580.65.06',cuda='13.0',disk_gb=150,
-        all_in_usd_per_hour=.21,fixed_usd=.3,available_usd=8,browser_interval_minutes=30,
+        all_in_usd_per_hour=.21,fixed_usd=.3,available_usd=18,auto_topup_verified=True,browser_interval_minutes=30,
         backup_ready=True,verified_quote=True,setup_and_calibration_seconds=7200,
         branch_seconds=3500,diagnostic_seconds=1800,transfer_delete_seconds=3000,
         instance='123',start_unix=time.time()-1)
@@ -70,7 +71,17 @@ w.watch(w.Path(sys.argv[1]),'123')"""
             with patch('guard.shutil.disk_usage') as storage:
                 storage.return_value.free=150000000000
                 g=Guard(out)
-                g.release(3500,3500)
+                (out/'calibration.json').write_text(json.dumps(dict(wall=6200,C=6100,steps=84480)))
+                g.release(6100,6200)
+                assert g.deadline>g.start+48*3600
+                (out/'forecast.json').touch()
+                (out/'193001-R0').mkdir()
+                (out/'193001-R0/end.json').touch()
+                g.schedule(1,6600)
+                for _ in range(100):
+                    if log.read_text().count('reforecast')==2:break
+                    time.sleep(.05)
+                assert log.read_text().count('reforecast')==2
             (out/'STOP_NOW').touch()
             assert proc.wait(timeout=4)==0 and 'confirmed_inactive' in log.read_text()
         finally:

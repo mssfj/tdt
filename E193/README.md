@@ -1,6 +1,6 @@
 # E193 | mssfj
 
-**HOLD / INCONCLUSIVE**　GPU未契約。本番校正、24軌道、研究用D/Q解封、判定、実APIの停止検証は未実施。課金開始なし。事前登録は [E192 §3](https://github.com/mssfj/tdt/blob/b191f421215525ed81a1cdc33876465b5292ceb3/E192/DEBATE_E193.md#3-e193合意済み事前登録未実行)。開始承認済み。mssfjの追加指示で固定ドル上限を撤廃。30 GPU時間、校正2時間、研究条件は維持。親Dotが30分ごとにブラウザで確認し、ホストの独立プロセスが自動停止する。実機検証は未実施。
+[初回校正69148507](results/calibration-69148507/README.md)はINCONCLUSIVE。前契約は[削除済み](results/calibration-69148507/OPERATIONS_CLOSE.md)。新規1台での再実行用に運用を更新。mssfjの指示で30/36時間と固定金額の上限を撤廃。起動・校正は2時間以内、[事前登録 §3](https://github.com/mssfj/tdt/blob/b191f421215525ed81a1cdc33876465b5292ceb3/E192/DEBATE_E193.md)の科学条件は維持。校正は同じ別seedで0からやり直す。[起動・監視・退避](OPS.md)参照。実機での再実行は未開始。
 
 ## 固定した実装
 

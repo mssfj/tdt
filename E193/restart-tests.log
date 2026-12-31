@@ -1,0 +1,53 @@
+PASS offline independent timer, clock rollback, calibration timeout, completion, GET identity, PUT retry, outage, redaction
+operational forecast {'done': 0, 'utc': 1798716908.6708882, 'worst': 6200, 'required': 168480.0, 'deadline': 1798901756.6708882, 'projected_usd': 10.128064374818406}
+operational forecast {'done': 1, 'utc': 1798716908.6712518, 'worst': 6600, 'required': 171780.0, 'deadline': 1798905386.6712518, 'projected_usd': 10.320564396027725}
+PASS detached session, live local heartbeat, Guard.release without external files, mocked stop verification
+PASS price, coverage, hardware and time
+PASS synthetic quote, time, driver, budget and paired decisions
+test_fixture (__main__.CoreTest.test_fixture) ... ok
+test_r0 (__main__.CoreTest.test_r0) ... ok
+test_resume (__main__.CoreTest.test_resume) ... ok
+test_schedule (__main__.CoreTest.test_schedule) ... ok
+test_unlock_and_tie (__main__.CoreTest.test_unlock_and_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 8.505s
+
+OK
+N 193198 R0 1 16.0
+N 193198 R0 2 32.0
+N 193198 R0 3 48.0
+N 193198 R0 4 64.0
+N 193198 S 2 32.0
+N 193198 S 3 48.0
+N 193198 S 4 64.0
+N 193197 R0 1 16.0
+PASS synthetic clock 64/65, rollback, thresholds, prefix and rejection 16/18
+backup calibration 189629 7bf18d4e432f45ba646de04f8a352ca811b6a7963298df0e67d32404c2309ae1
+N 193199 R0 1 0.736
+N 193199 R0 2 1.493
+N 193199 R0 3 2.129
+N 193199 R0 4 2.775
+backup 193199-R0 325562 0a35dcf4ddb09267498b453d89450024b959a591e704d5ec24697fd0b0903d30
+N 193199 RA 1 0.657
+N 193199 RA 2 1.261
+N 193199 RA 3 1.823
+N 193199 RA 4 2.478
+backup 193199-RA 328061 937928fb1f0a7c0f86f41e0e444bd5cfa302f53f783a62b02bcbd68d90c88d30
+N 193199 RB 1 0.773
+N 193199 RB 2 1.499
+N 193199 RB 3 2.254
+N 193199 RB 4 3.031
+backup 193199-RB 325961 df8d9fa062fa96d2b61ac0d10801aec6fb8ab8fd409dfefcbae26a1efb90ca94
+N 193199 S 2 1.419
+N 193199 S 3 2.082
+N 193199 S 4 2.789
+backup 193199-S 321228 9beac549bf37803bd9f3a3a298b089959bd1ad44f8943aa89102c59053b59cdb
+backup terminal 5042549 a503d27ad870cc3bd827daea8376495ca4c35703a1246a88be20897e2fdcea8d
+193199-R0.tar.gz: OK
+193199-RA.tar.gz: OK
+193199-RB.tar.gz: OK
+193199-S.tar.gz: OK
+calibration.tar.gz: OK
+terminal.tar.gz: OK
+SMOKE_ONLY 59 frozen hashes verified
