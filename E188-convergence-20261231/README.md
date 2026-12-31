@@ -15,7 +15,7 @@ proof/pilot_ids.npy は元ID配列で先頭5,000が監査、残り45,000がpilot
 
 ## GPU G0とpilot
 
-以下はDotが契約・費用を確認した後、指定ホストのCodexシェルのみで行う。単一RTX 5060/5060 Ti、CUDA 13.0以上、driver 580.65.06以上、150GB。レンタル開始前に提供元側の終了時刻と支出制限を設定する。プログラムは契約を操作しない。ホスト起動・保存・転送・削除まで通算8時間かつ10ドル。開始時刻は実際の課金開始UTC Unix秒、時間単価はディスク等を含む保守的上限、固定額は通信等も含めた上限を入力する。見積上限が不明なら起動しない。外部の実請求を並行確認し、アラームではなく提供元側で支出を確実に制限する。
+以下はDotが契約・費用を確認した後、指定ホストのCodexシェルのみで行う。単一RTX 5060/5060 Ti、CUDA 13.0以上、driver 580.65.06以上、150GB。提供元の強制上限を利用できない場合は、契約前に[独立停止と外部監視](ops/SAFETY.md)を準備し、ホスト起動直後に装備する。研究コードは契約を操作しない。ホスト起動・保存・転送・削除まで通算8時間かつ10ドル。開始時刻は実際の課金開始UTC Unix秒、時間単価はディスク等を含む保守的上限、固定額は通信等も含めた上限を入力する。見積上限が不明なら起動しない。外部から実請求を並行確認する。監視だけでは上限を保証できない。
 
 ```bash
 set -eo pipefail
@@ -24,6 +24,7 @@ export OUT=/workspace/e188-results
 mkdir "$OUT"
 : "${BILL_START:?}" "${MAX_HOURLY_USD:?}" "${FIXED_USD:?}"
 printf '{"start_unix":%s,"all_in_usd_per_hour":%s,"fixed_usd":%s}\n' "$BILL_START" "$MAX_HOURLY_USD" "$FIXED_USD" > "$OUT/rental.json"
+## ここで ops/SAFETY.md の停止監視を起動・照合してから研究シェルへ進む
 codex --version && codex login status
 nvidia-smi
 python -m pip freeze > "$OUT/packages.txt"
