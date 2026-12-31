@@ -1,0 +1,177 @@
+{
+  "checks": {
+    "old": true,
+    "replay": true,
+    "repeats": true,
+    "oracle": true
+  },
+  "pairs": {
+    "device_cpu": {
+      "bitwise": false,
+      "different": 2194,
+      "violations": 246,
+      "rows": 25,
+      "abs": [
+        0.028553366661071777,
+        [
+          22,
+          6
+        ]
+      ],
+      "relative": [
+        2.998074531555176,
+        [
+          46,
+          3
+        ]
+      ]
+    },
+    "device_recheck": {
+      "bitwise": false,
+      "different": 2194,
+      "violations": 246,
+      "rows": 25,
+      "abs": [
+        0.028553366661071777,
+        [
+          22,
+          6
+        ]
+      ],
+      "relative": [
+        2.998074531555176,
+        [
+          46,
+          3
+        ]
+      ]
+    },
+    "recheck_cpu": {
+      "bitwise": true,
+      "different": 0,
+      "violations": 0,
+      "rows": 0,
+      "abs": [
+        0.0,
+        [
+          0,
+          0
+        ]
+      ],
+      "relative": [
+        0.0,
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "replay_cpu": {
+      "bitwise": true,
+      "different": 0,
+      "violations": 0,
+      "rows": 0,
+      "abs": [
+        0.0,
+        [
+          0,
+          0
+        ]
+      ],
+      "relative": [
+        0.0,
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "replay_recheck": {
+      "bitwise": true,
+      "different": 0,
+      "violations": 0,
+      "rows": 0,
+      "abs": [
+        0.0,
+        [
+          0,
+          0
+        ]
+      ],
+      "relative": [
+        0.0,
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "device_replay": {
+      "bitwise": false,
+      "different": 2194,
+      "violations": 246,
+      "rows": 25,
+      "abs": [
+        0.028553366661071777,
+        [
+          22,
+          6
+        ]
+      ],
+      "relative": [
+        2.998074531555176,
+        [
+          46,
+          3
+        ]
+      ]
+    }
+  },
+  "stats": {
+    "base": {
+      "r": -0.06112720202177937,
+      "median_bad": 0.000377655029296875,
+      "median_other": 0.000423431396484375
+    },
+    "edit": {
+      "r": -0.3172241992140866,
+      "median_bad": 3.814697265625e-06,
+      "median_other": 0.00048065185546875
+    }
+  },
+  "logits": {
+    "device": "b6658da4b964a6074cb4dad750dc51446e40088940c5a19b5784cd98f3f538c1",
+    "cpu": "766cacfeb694dee552e1a8ac9eafd4a0e6095ec1db36860ef3aa168dc55a3f63",
+    "recheck": "766cacfeb694dee552e1a8ac9eafd4a0e6095ec1db36860ef3aa168dc55a3f63",
+    "replay": "766cacfeb694dee552e1a8ac9eafd4a0e6095ec1db36860ef3aa168dc55a3f63"
+  },
+  "ids": [
+    27202,
+    22297,
+    37900,
+    21340,
+    25926,
+    54649,
+    41957,
+    25188,
+    52970,
+    42297,
+    13195,
+    22068,
+    44444,
+    26915,
+    18312,
+    11743,
+    10821,
+    37903,
+    11385,
+    18854,
+    43534,
+    55282,
+    52766,
+    31254,
+    55016
+  ],
+  "diagnosis": "reproduced",
+  "cause": "HOLD"
+}
