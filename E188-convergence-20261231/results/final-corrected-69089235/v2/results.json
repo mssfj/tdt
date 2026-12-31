@@ -1,0 +1,237 @@
+{
+  "pairs": [
+    {
+      "seed": 0,
+      "tdt": {
+        "seed": 0,
+        "status": "CONVERGED",
+        "selected": {
+          "ce": 0.3960876166820526,
+          "correct": 4518,
+          "n": 5000,
+          "margin": 2.5562915802001953
+        },
+        "elapsed": 1568.6582970339805,
+        "steps": 35200,
+        "peak": 29655040,
+        "best_i": 21120,
+        "last": {
+          "ce": 0.4932445287704468,
+          "correct": 4382,
+          "n": 5000,
+          "margin": 2.0936055183410645
+        },
+        "log": "1bded733d6c45d684d35fb809ce4663f278e8d4ebd33599b5dc30b75ef538e09"
+      },
+      "ste": {
+        "status": "complete",
+        "config": {
+          "seed": 0,
+          "id": "E188-fixed-s0",
+          "gain": 0.5,
+          "scale_mode": "fixed",
+          "lr": 0.003,
+          "batch": 128,
+          "epochs": 100
+        },
+        "best_validation": {
+          "loss": 0.05414919979572296,
+          "accuracy": 0.9856,
+          "n": 5000
+        },
+        "best_step": 55,
+        "final_validation": {
+          "loss": 0.06319032454490661,
+          "accuracy": 0.9846,
+          "n": 5000
+        },
+        "steps": 75,
+        "updates": 29250,
+        "train_forward_examples": 3744000,
+        "backward_examples": 3744000,
+        "seconds": 54.242117444984615,
+        "test_evaluations": 0
+      },
+      "ste_peak": 92686336,
+      "diff": -410,
+      "same_time": {
+        "i": 704,
+        "age": 0,
+        "elapsed": 30.937422009184957,
+        "ce": 2.166682720184326,
+        "correct": 2016,
+        "n": 5000,
+        "margin": -0.5948964953422546,
+        "best": 2.166682720184326
+      },
+      "target_first_observed": null
+    },
+    {
+      "seed": 1,
+      "tdt": {
+        "seed": 1,
+        "status": "CONVERGED",
+        "selected": {
+          "ce": 0.3927310109138489,
+          "correct": 4482,
+          "n": 5000,
+          "margin": 2.648599624633789
+        },
+        "elapsed": 3687.355069760233,
+        "steps": 82368,
+        "peak": 29655040,
+        "best_i": 68288,
+        "last": {
+          "ce": 0.39442315697669983,
+          "correct": 4467,
+          "n": 5000,
+          "margin": 2.7068300247192383
+        },
+        "log": "2da5f1fde2b82548cf710879e9c1d153394a7c66e56ad961c87e76ec5e74dff9"
+      },
+      "ste": {
+        "status": "complete",
+        "config": {
+          "seed": 1,
+          "id": "E188-fixed-s1",
+          "gain": 0.5,
+          "scale_mode": "fixed",
+          "lr": 0.003,
+          "batch": 128,
+          "epochs": 100
+        },
+        "best_validation": {
+          "loss": 0.061273357486724855,
+          "accuracy": 0.9836,
+          "n": 5000
+        },
+        "best_step": 35,
+        "final_validation": {
+          "loss": 0.070811474609375,
+          "accuracy": 0.9826,
+          "n": 5000
+        },
+        "steps": 55,
+        "updates": 21450,
+        "train_forward_examples": 2745600,
+        "backward_examples": 2745600,
+        "seconds": 39.66345802415162,
+        "test_evaluations": 0
+      },
+      "ste_peak": 126240768,
+      "diff": -436,
+      "same_time": {
+        "i": 704,
+        "age": 0,
+        "elapsed": 39.506547012366354,
+        "ce": 1.850239872932434,
+        "correct": 2523,
+        "n": 5000,
+        "margin": -0.13694606721401215,
+        "best": 1.850239872932434
+      },
+      "target_first_observed": null
+    },
+    {
+      "seed": 2,
+      "tdt": {
+        "seed": 2,
+        "status": "CONVERGED",
+        "selected": {
+          "ce": 0.39821547269821167,
+          "correct": 4480,
+          "n": 5000,
+          "margin": 2.6246180534362793
+        },
+        "elapsed": 3710.040626032278,
+        "steps": 84480,
+        "peak": 29655040,
+        "best_i": 70400,
+        "last": {
+          "ce": 0.45681947469711304,
+          "correct": 4393,
+          "n": 5000,
+          "margin": 2.3941171169281006
+        },
+        "log": "632e9ae8993779648f7b7bcd11e2802fb271fbf1557b62bd431e61f2ee11d6f6"
+      },
+      "ste": {
+        "status": "complete",
+        "config": {
+          "seed": 2,
+          "id": "E188-fixed-s2",
+          "gain": 0.5,
+          "scale_mode": "fixed",
+          "lr": 0.003,
+          "batch": 128,
+          "epochs": 100
+        },
+        "best_validation": {
+          "loss": 0.06008684616088867,
+          "accuracy": 0.9862,
+          "n": 5000
+        },
+        "best_step": 57,
+        "final_validation": {
+          "loss": 0.0635247090101242,
+          "accuracy": 0.9866,
+          "n": 5000
+        },
+        "steps": 77,
+        "updates": 30030,
+        "train_forward_examples": 3843840,
+        "backward_examples": 3843840,
+        "seconds": 55.593167825601995,
+        "test_evaluations": 0
+      },
+      "ste_peak": 159795200,
+      "diff": -451,
+      "same_time": {
+        "i": 704,
+        "age": 0,
+        "elapsed": 30.84280059300363,
+        "ce": 2.1087493896484375,
+        "correct": 2229,
+        "n": 5000,
+        "margin": -0.5668469071388245,
+        "best": 2.1087493896484375
+      },
+      "target_first_observed": null
+    }
+  ],
+  "decision": "STOP",
+  "mean_pp": -8.646666666666667,
+  "se_pp": 0.23953658964295574,
+  "files": {
+    "tdt0/best.pt": "70cc7f8fcec186856294871fc231029995050a25766916293eab521a769b5f51",
+    "ste/runs/E188-fixed-s0/best.pt": "93a93eab02b12d5b00c893e7b032d02695c40adc672cd695c7b45728970da7c5",
+    "tdt0/final.json": "930e0fde8a199d628458eb2c60c13656488915ced2a5c6c848e004e5a34c2f49",
+    "ste/runs/E188-fixed-s0/summary.json": "ebc6d7c6705c122b3244a4337215cf7f23f4df9bbfc36729bb4f21af74222017",
+    "tdt0/steps.jsonl": "1bded733d6c45d684d35fb809ce4663f278e8d4ebd33599b5dc30b75ef538e09",
+    "tdt0/layers.json": "0e191ac96fbc13d8c620b0cdd88f2a55ce01d2bd4562bd9e450200eb568758a6",
+    "tdt0/curve.json": "8c81343a2c2287d5279d2b104065c85106fe5a86cea5156386de83b3c81c0dca",
+    "ste/runs/E188-fixed-s0/metrics.csv": "81922fe3e19033bd9f1ca439ed792b94172677ea8ff74679b3db9e09a4d7aeb2",
+    "tdt0/last.pt": "690190a626f8f2621044bb7972786d016e3c5ce5964a073ef41cf491a95cff5f",
+    "ste/runs/E188-fixed-s0/last.pt": "2c0dd01581b1bc15d81c6ce7a289bc36d70156e4b539e887ec7a931dd12b0a74",
+    "tdt1/best.pt": "a318b1c4e92184040a297adf81904e21176b03333132ece75720f4618440a500",
+    "ste/runs/E188-fixed-s1/best.pt": "9bfb37a69fcb7fc45bb601be741f25d6ed0ea07aa8c4eb3bfb52e33a9c05b73f",
+    "tdt1/final.json": "86475b996c9714abdc3aaefce1cf98ad9d32ed7ae7b15de9562dcc96ce54fee5",
+    "ste/runs/E188-fixed-s1/summary.json": "5638fa688b33988671a10af0a5fcbe2b92661b85caec3dd1aae79676b495f4a5",
+    "tdt1/steps.jsonl": "2da5f1fde2b82548cf710879e9c1d153394a7c66e56ad961c87e76ec5e74dff9",
+    "tdt1/layers.json": "ad68293c15a40aee001ced1163974a341a7a49e3e75e2033ba9a9b0fb49d94a7",
+    "tdt1/curve.json": "3232ca9360a96c8230099236f814cb490162f73f92b712016472d1efc6e5065d",
+    "ste/runs/E188-fixed-s1/metrics.csv": "2325f6ccd475b9b971800f018cbd46099b865c2360688ac87a12cf8ccfd5739e",
+    "tdt1/last.pt": "da6048470cd9fa496756ad4584d19f4b5613ff0cdc2f2c1dec7caa699d23dcc1",
+    "ste/runs/E188-fixed-s1/last.pt": "c712cb69bdfbb04ec92eb0f67303a732efdb06702bc55fe6019f62529a2a1fe9",
+    "tdt2/best.pt": "c98c242ba1351c76f36a1e65a81b52e1f7000e105af29cdb94cea2f8f8de4aa1",
+    "ste/runs/E188-fixed-s2/best.pt": "736414598349481004a19241d3ef47f2f6a5a1c937ab996185c67197542e988f",
+    "tdt2/final.json": "528acafc2017d682af7ff035f3b9d3ae35c12da07e311e01ab7b3edab0a70bbf",
+    "ste/runs/E188-fixed-s2/summary.json": "dc9a59efcf7bf3ccffad9899f3195c20e0772b1c7b87c73a9f6644b1e94d3e01",
+    "tdt2/steps.jsonl": "632e9ae8993779648f7b7bcd11e2802fb271fbf1557b62bd431e61f2ee11d6f6",
+    "tdt2/layers.json": "5a41f56e99589c1c5cd7ed8727d5fe3cf8b601a2a78d99b3f37c14b079be29f3",
+    "tdt2/curve.json": "3aae2b8111bedda32ce3dc741fd6b5865ebcf3cccf8663fc4ed194403e2c4c1d",
+    "ste/runs/E188-fixed-s2/metrics.csv": "83df59481b2d8decc9796ef92fd621330433b5d7b4ac973cbe32904786c46f2f",
+    "tdt2/last.pt": "60163d83cdd3409257eae8a148b21b4357837893969e7d1ec7f7b37d481a5e27",
+    "ste/runs/E188-fixed-s2/last.pt": "ef3434c7b5251491aaafa40b79805de90c18d26a59d72e34596e0cfd853eb9b0"
+  }
+}

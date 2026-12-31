@@ -1,0 +1,32 @@
+{
+  "files": {
+    "core.py": "642fe3e52132bea55e8d25246a97d36928d952e2c5f5ba949c47106bdca39f86",
+    "fixtures.py": "716c5050ef93c32ab531b52a43744186378f51eaae19e7d7592b20e4b6450357",
+    "run.py": "7e48635bb921cb1eb8d32eaf169632fba84c1d2613fd8aefed2093864594db08",
+    "stages.py": "42bb546c3006eb29b07fa8d007cc3513f7c51100c9f8bddba75452b91ed36bb6",
+    "ordered.py": "a813563ff85ffc2cf712020bfe1acaa470bfb4764de9ed8bb3855c1b8e253da6",
+    "matched.py": "003d92fe8b8a8958467ab69c8ad65e66ac8a8daf004256c685644f9869283f4d",
+    "network.py": "dfbe72488a6aa3daeb76f86081739439ac5d4895e34698f0e43db7c55fb72801",
+    "quantizer.py": "79326b61c7000e97a71ae4e7a457b9f2448455301e0176f674fd644e7f08c6b5",
+    "independent.py": "afd1f2ec6155458edc2698881d0b2b9e16ecd520687f46d18366bf403aa3f8fd",
+    "ordered.cu": "d2ec8fd6d3755ee2e711c3a6a319d7e6febb9eba6693cb00cfdd1027a6d80628",
+    "kernels.so": "803dd1b6a6077a8a28fc41afd014e2c5d79d353cdbaca31644804435050aca85",
+    "build.sh": "8ef70ab2cbac3dde38ea9ea4c0affb93f0a75921dcf8360e50d3acde461d21ce",
+    "PROTOCOL.md": "14717b68cf3b03ae4f9ff7778a3344ba089ee8007058363fa70aef67193d998a",
+    "cpu.json": "411f05b243732758ebaf030d2f06b42ecde4bd9dc0857512f5b750c316305a01",
+    "experiment_v59.py": "1ae4ff170ab2d37c8c46ed2e898b2f553194314f3d0f717d5547695ff18b3dbd",
+    "model.py": "eb4ec041edd73a2b217069eb464eb2e21e29d1726343795ad851cba41e12943d",
+    "activation_quantization.py": "96eb70ce744cf3833cc4b058b1cc3f3dc24df24284321a7a0546eaeb31f260b5",
+    "residual_followup_models.py": "e3bf978d492c9c92573b987cdcee6140df55e207cc883a1eaa34223a4f8e9185"
+  },
+  "rental": {
+    "start_unix": 1798682880,
+    "all_in_usd_per_hour": 0.405,
+    "fixed_usd": 4.0
+  },
+  "name": "NVIDIA GeForce RTX 5060 Ti",
+  "driver": "595.58.03",
+  "torch": "2.10.0+cu130",
+  "cuda": "13.0",
+  "numpy": "2.5.4"
+}

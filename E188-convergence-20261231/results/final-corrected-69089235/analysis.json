@@ -1,0 +1,280 @@
+{
+  "pairs": [
+    {
+      "seed": 0,
+      "tdt": {
+        "seed": 0,
+        "status": "CONVERGED",
+        "selected": {
+          "ce": 0.3960876166820526,
+          "correct": 4518,
+          "n": 5000,
+          "margin": 2.5562915802001953
+        },
+        "elapsed": 1568.6582970339805,
+        "steps": 35200,
+        "peak": 29655040,
+        "best_i": 21120,
+        "last": {
+          "ce": 0.4932445287704468,
+          "correct": 4382,
+          "n": 5000,
+          "margin": 2.0936055183410645
+        },
+        "log": "1bded733d6c45d684d35fb809ce4663f278e8d4ebd33599b5dc30b75ef538e09"
+      },
+      "ste": {
+        "status": "complete",
+        "config": {
+          "seed": 0,
+          "id": "E188-fixed-s0",
+          "gain": 0.5,
+          "scale_mode": "fixed",
+          "lr": 0.003,
+          "batch": 128,
+          "epochs": 100
+        },
+        "best_validation": {
+          "loss": 0.05414919979572296,
+          "accuracy": 0.9856,
+          "n": 5000
+        },
+        "best_step": 55,
+        "final_validation": {
+          "loss": 0.06319032454490661,
+          "accuracy": 0.9846,
+          "n": 5000
+        },
+        "steps": 75,
+        "updates": 29250,
+        "train_forward_examples": 3744000,
+        "backward_examples": 3744000,
+        "seconds": 54.242117444984615,
+        "test_evaluations": 0
+      },
+      "ste_peak": 92686336,
+      "transitions": [
+        {
+          "0>-1": 9440,
+          "0>1": 9570,
+          "1>-1": 560,
+          "-1>1": 578,
+          "1>0": 2
+        },
+        {
+          "1>-1": 6673,
+          "-1>1": 6649,
+          "0>1": 70,
+          "0>-1": 75,
+          "1>0": 4,
+          "-1>0": 2
+        }
+      ],
+      "accepted": [
+        20150,
+        13473
+      ],
+      "measured": [
+        84480,
+        56320
+      ],
+      "age": 14080,
+      "late_audits": 20,
+      "late_delta": {
+        "rescue": 6,
+        "harm": 5,
+        "ce": 0.007790744304656982,
+        "margin": 0.028152938233688474
+      },
+      "density": 0.856734097684935,
+      "intervals": 50,
+      "improvement20": 0.0
+    },
+    {
+      "seed": 1,
+      "tdt": {
+        "seed": 1,
+        "status": "CONVERGED",
+        "selected": {
+          "ce": 0.3927310109138489,
+          "correct": 4482,
+          "n": 5000,
+          "margin": 2.648599624633789
+        },
+        "elapsed": 3687.355069760233,
+        "steps": 82368,
+        "peak": 29655040,
+        "best_i": 68288,
+        "last": {
+          "ce": 0.39442315697669983,
+          "correct": 4467,
+          "n": 5000,
+          "margin": 2.7068300247192383
+        },
+        "log": "2da5f1fde2b82548cf710879e9c1d153394a7c66e56ad961c87e76ec5e74dff9"
+      },
+      "ste": {
+        "status": "complete",
+        "config": {
+          "seed": 1,
+          "id": "E188-fixed-s1",
+          "gain": 0.5,
+          "scale_mode": "fixed",
+          "lr": 0.003,
+          "batch": 128,
+          "epochs": 100
+        },
+        "best_validation": {
+          "loss": 0.061273357486724855,
+          "accuracy": 0.9836,
+          "n": 5000
+        },
+        "best_step": 35,
+        "final_validation": {
+          "loss": 0.070811474609375,
+          "accuracy": 0.9826,
+          "n": 5000
+        },
+        "steps": 55,
+        "updates": 21450,
+        "train_forward_examples": 2745600,
+        "backward_examples": 2745600,
+        "seconds": 39.66345802415162,
+        "test_evaluations": 0
+      },
+      "ste_peak": 126240768,
+      "transitions": [
+        {
+          "0>1": 9535,
+          "0>-1": 9316,
+          "1>-1": 564,
+          "-1>1": 576,
+          "1>0": 1
+        },
+        {
+          "-1>1": 28978,
+          "1>-1": 28975,
+          "0>-1": 414,
+          "0>1": 441,
+          "-1>0": 8,
+          "1>0": 11
+        }
+      ],
+      "accepted": [
+        19992,
+        58827
+      ],
+      "measured": [
+        84480,
+        244992
+      ],
+      "age": 61248,
+      "late_audits": 87,
+      "late_delta": {
+        "rescue": 27,
+        "harm": 24,
+        "ce": -0.025945067405700684,
+        "margin": -0.13561650726478547
+      },
+      "density": 0.8606859155211397,
+      "intervals": 117,
+      "improvement20": 0.0
+    },
+    {
+      "seed": 2,
+      "tdt": {
+        "seed": 2,
+        "status": "CONVERGED",
+        "selected": {
+          "ce": 0.39821547269821167,
+          "correct": 4480,
+          "n": 5000,
+          "margin": 2.6246180534362793
+        },
+        "elapsed": 3710.040626032278,
+        "steps": 84480,
+        "peak": 29655040,
+        "best_i": 70400,
+        "last": {
+          "ce": 0.45681947469711304,
+          "correct": 4393,
+          "n": 5000,
+          "margin": 2.3941171169281006
+        },
+        "log": "632e9ae8993779648f7b7bcd11e2802fb271fbf1557b62bd431e61f2ee11d6f6"
+      },
+      "ste": {
+        "status": "complete",
+        "config": {
+          "seed": 2,
+          "id": "E188-fixed-s2",
+          "gain": 0.5,
+          "scale_mode": "fixed",
+          "lr": 0.003,
+          "batch": 128,
+          "epochs": 100
+        },
+        "best_validation": {
+          "loss": 0.06008684616088867,
+          "accuracy": 0.9862,
+          "n": 5000
+        },
+        "best_step": 57,
+        "final_validation": {
+          "loss": 0.0635247090101242,
+          "accuracy": 0.9866,
+          "n": 5000
+        },
+        "steps": 77,
+        "updates": 30030,
+        "train_forward_examples": 3843840,
+        "backward_examples": 3843840,
+        "seconds": 55.593167825601995,
+        "test_evaluations": 0
+      },
+      "ste_peak": 159795200,
+      "transitions": [
+        {
+          "0>-1": 9389,
+          "0>1": 9498,
+          "-1>1": 581,
+          "1>-1": 548
+        },
+        {
+          "1>-1": 29993,
+          "-1>1": 30008,
+          "0>-1": 479,
+          "0>1": 407,
+          "1>0": 15,
+          "-1>0": 4
+        }
+      ],
+      "accepted": [
+        20016,
+        60906
+      ],
+      "measured": [
+        84480,
+        253440
+      ],
+      "age": 63360,
+      "late_audits": 90,
+      "late_delta": {
+        "rescue": 21,
+        "harm": 23,
+        "ce": -0.007441073656082153,
+        "margin": -0.012231609085574746
+      },
+      "density": 0.8625767853212478,
+      "intervals": 120,
+      "improvement20": 0.0
+    }
+  ],
+  "pp": [
+    -8.200000000000003,
+    -8.719999999999999,
+    -9.019999999999996
+  ],
+  "mean_pp": -8.646666666666667,
+  "se_pp": 0.2395365896429538
+}

@@ -1,0 +1,32 @@
+{
+  "tdt0/best.pt": {
+    "loss": 0.3756836314678192,
+    "accuracy": 0.9087,
+    "n": 10000
+  },
+  "ste/runs/E188-fixed-s0/best.pt": {
+    "loss": 0.07247667234470137,
+    "accuracy": 0.9828,
+    "n": 10000
+  },
+  "tdt1/best.pt": {
+    "loss": 0.37294035458564756,
+    "accuracy": 0.9047,
+    "n": 10000
+  },
+  "ste/runs/E188-fixed-s1/best.pt": {
+    "loss": 0.06596622225642204,
+    "accuracy": 0.9821,
+    "n": 10000
+  },
+  "tdt2/best.pt": {
+    "loss": 0.3830114797592163,
+    "accuracy": 0.9059,
+    "n": 10000
+  },
+  "ste/runs/E188-fixed-s2/best.pt": {
+    "loss": 0.0664609879901167,
+    "accuracy": 0.9834,
+    "n": 10000
+  }
+}
