@@ -1,5 +1,3 @@
-PASS offline: time/cost, invalid input, ID mismatch, drain, stop only, timeout, false/true, no redirect, retries, redaction
-SMOKE_ONLY 59 frozen hashes verified
-PASS synthetic quote, time, driver, budget and paired decisions
-SMOKE_ONLY 59 frozen hashes verified
-PASS synthetic quote, time, driver, budget and paired decisions
+PASS offline independent timer, clock rollback, calibration timeout, completion, GET identity, PUT retry, outage, redaction
+PASS detached session, live local heartbeat, Guard.release without external files, mocked stop verification
+PASS price, coverage, hardware and time

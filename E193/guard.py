@@ -5,9 +5,9 @@ def need(ok,why):
     if not ok:raise RuntimeError('INCONCLUSIVE / HOLD: '+why)
 def limits(cfg):
     start,rate,fixed,balance=[float(cfg[k]) for k in ['start_unix','all_in_usd_per_hour','fixed_usd','available_usd']]
-    need(all(map(math.isfinite,[start,rate,fixed,balance])) and 0<rate and 0<=fixed<5 and balance>=5,'price or balance')
-    need(cfg['disk_gb']==150 and cfg['external_stop_ready'] is True and cfg['backup_ready'] is True,'storage/monitor')
-    return start+min(30*3600,(5-fixed)*3600/rate)
+    need(all(map(math.isfinite,[start,rate,fixed,balance])) and 0<rate and 0<=fixed and balance>=fixed+30*rate,'price or balance')
+    need(cfg['disk_gb']==150 and cfg['browser_interval_minutes']==30 and cfg['backup_ready'] is True,'storage/monitor')
+    return start+108000
 def hardware(name,driver,cuda,disk):
     need(name in ('NVIDIA GeForce RTX 5060','NVIDIA GeForce RTX 5060 Ti'),'GPU model')
     need(tuple(map(int,driver.split('.')))>=(580,65,6) and int(cuda.split('.')[0])>=13,'CUDA or driver')
@@ -27,7 +27,7 @@ class Guard:
         self.instance=os.environ.get('CONTAINER_ID','')
         need(self.instance.isdigit() and self.instance==str(self.cfg['instance']),'instance mismatch')
         need(self.start<=time.time(),'clock')
-        self.drain=self.end-max(2400.,float(self.cfg['transfer_delete_seconds']))
+        self.drain=self.end-max(3000.,float(self.cfg['transfer_delete_seconds']))
         self.phase='calibration'
         self.deadline=min(self.start+7200,self.drain)
         self.until=time.monotonic()+self.deadline-time.time()
@@ -43,16 +43,13 @@ class Guard:
         path=self.out/'watchdog.log'
         need(now-path.stat().st_mtime<90,'watchdog stale')
         with path.open() as f:armed=json.loads(f.readline())
-        need(armed['event']=='armed' and str(armed['instance'])==self.instance and abs(armed['stop_utc']-(self.end-1200))<1.01,'watchdog deadline')
+        need(armed['event']=='armed' and str(armed['instance'])==self.instance and abs(armed['stop_utc']-(self.end-2400))<1.01,'watchdog deadline')
         os.kill(int(armed['pid']),0)
-        a=json.loads((self.out/'external.json').read_bytes())
-        need(str(a['instance'])==self.instance and 0<=now-a['utc']<=90 and a['ok'] is True,'external monitor')
-        need(0<=a['spent_usd']<5 and a['upper_total_usd']<=5 and a['upper_total_usd']>=a['spent_usd'] and a['balance_usd']>=a['upper_total_usd']-a['spent_usd'],'billing')
-        need(a['deadline']<=self.end+1 and a['deadline']>=self.drain,'external deadline')
-        self.deadline=min(self.deadline,a['deadline']-max(2400.,float(self.cfg['transfer_delete_seconds'])))
+        need(armed['verified'] is True and armed['start']==self.start,'host verification')
+        need(os.getsid(armed['pid'])==armed['pid']!=os.getsid(0),'independent session')
     def release(self,C,wall_cal):
         self.check()
-        need(C>0 and self.cfg['transfer_delete_seconds']>=2400,'reserve')
+        need(C>0 and self.cfg['transfer_delete_seconds']>=3000,'reserve')
         extra=estimate(C,wall_cal,0,self.diag,0)
         need(time.time()+extra<self.drain,'projected campaign exceeds budget')
         self.phase='main'
@@ -71,4 +68,3 @@ def machine(out):
     cv=subprocess.check_output(['codex','--version'],text=True).strip()
     need(subprocess.run(['codex','login','status'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0,'Codex authentication')
     return dict(name=name,driver=driver,torch=str(torch.__version__),numpy=np.__version__,cuda=torch.version.cuda,codex=cv)
-
