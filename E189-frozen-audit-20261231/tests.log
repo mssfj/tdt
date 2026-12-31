@@ -1,0 +1,9 @@
+test_decisions (__main__.AuditTests.test_decisions) ... ok
+test_order (__main__.AuditTests.test_order) ... ok
+test_splits (__main__.AuditTests.test_splits) ... ok
+test_strict (__main__.AuditTests.test_strict) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.285s
+
+OK

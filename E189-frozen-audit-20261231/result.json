@@ -1,0 +1,10 @@
+{
+ "verdict": "STOP",
+ "winners": [],
+ "cpu": 785.856810556,
+ "core_hours": 0.2182935584877778,
+ "missing": 0,
+ "already_legal": 3,
+ "full256": 91918,
+ "suffix1024": 402
+}
