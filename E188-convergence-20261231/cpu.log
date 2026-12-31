@@ -1,0 +1,7 @@
+full/suffix, rollback and commits 96
+PASS scalar suffix and independent BClip displacement scores, all layers
+checked phase 0
+checked phase 1
+checked phase 2
+PASS restart, 16 layers, stream replay, force 30N, separate train diagnostic
+PASS 96 rank and decision fixtures; pilot history 4984
