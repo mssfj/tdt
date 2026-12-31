@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "config": {
+    "seed": 2,
+    "id": "E188-fixed-s2",
+    "gain": 0.5,
+    "scale_mode": "fixed",
+    "lr": 0.003,
+    "batch": 128,
+    "epochs": 100
+  },
+  "best_validation": {
+    "loss": 0.06008684616088867,
+    "accuracy": 0.9862,
+    "n": 5000
+  },
+  "best_step": 57,
+  "final_validation": {
+    "loss": 0.0635247090101242,
+    "accuracy": 0.9866,
+    "n": 5000
+  },
+  "steps": 77,
+  "updates": 30030,
+  "train_forward_examples": 3843840,
+  "backward_examples": 3843840,
+  "seconds": 55.593167825601995,
+  "test_evaluations": 0
+}

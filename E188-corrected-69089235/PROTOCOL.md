@@ -1,0 +1,30 @@
+# E188 preregistration
+Base 3b2b288151cd350474d58f44b62d6677b0a81ccf. [Agreement §3](../E187-fixed30-20261231/DEBATE_E188.md) and [G0 review](../E187-fixed30-20261231/E188_G0_REVIEW.md) are incorporated in full. [Matched STE](../tdt_mnist/MATCHED_STE_LEARNING_RULE_PROTOCOL.md). E188 uses the agreed three paired seeds only. No selection of additional seeds or data augmentation.
+ 
+ E188 推奨確定計画（実装前にプロトコル・コード・データSHA・pilot seed/IDをコミット）
+### G0 GPU実装と安全
+Vast.ai RTX5060又は5060Tiのみ、CUDA>=13.0、driver>=580.65.06、150GB。Codex導入・認証/バージョン確認、シェルはCodex経由。GPU貸出はユーザー許可後。総8GPU時間かつ$10以内の上限案（準備・pilot・全3seed・STE・保存を含む、追加費用は承認要）。TF32無効、FP32 IEEE、固定形状バッファeagerを基準、動的確保の削減は実装仮説でE167根因確定とは扱わない。CPU/GPUの同一状態・同一batch・同一候補に対する単step照合を初期・中期相当・終期相当の複数状態で、16層全部・全6有向三値遷移を含めて実行。基底全forward、suffixと辺実測、候補順位、採否、更新後コードの検証。境界の浮動小数点差は事前固定の許容基準、正確な再計算、件数・原因・決着の記録を必須とし、非境界の順位/意思決定不一致・違法遷移・メモリ増加/allocator異常は停止。連続CPU/GPU軌跡のビット同一性は必須にしない。独立seedと初期化照合、ログ/チェックポイントを逐次保存。
+
+### G1 小規模GPU K選定（30分以内のpilot）
+train50kから固定分割45k学習/5k監査（元IDと生画像SHA重複なし）。pilot専用の新規2親、各K4/K8 180秒、計720秒＋G0・監査、同一初期状態/データ列/固定seed、順序交互、監査5kは途中候補選定・採択に使わない。監査CE減少量は同親の初期−180s。T8が両親でT4より大きく、2親の平均差(T8−T4)>.005のときのみK8、他はK4。等試行断面・正解数・時間・候補/forward費用を副指標。監査の歴史的利用も記録。N=16×ceil(選択Kの2親平均実測完了試行/s×30/16)（180秒内完了試行のみ、N≥16）。KとNおよびデータSHAを本走前凍結。pilotの重み・乱数状態を引き継がない。時間枠/品質G0/G1を満たさない場合、原因を保存し本走しない。
+
+### 学習則 — E188主群は単一方式
+- 本走train50kに復元し、同条件のs0/1/2原初期化。TDTは三値コード以外の潜在推論重みなし、BP/STEなし。乱数列を分離、毎一巡は16層各1回の乱順、1試行＝1層、拒否でもカウント。train50kをseed固定シャッフル無復元巡回でSame256（選定・実測同じ256枚）、cycle跨ぎも固定方式。BClip境界64、8受け手（その層に8未満の適格受け手しかなければ全員）、128物理辺、1受け手あたり16を基本に非復元、選択済み受け手内で乱順/ラウンドロビン補充、余りはマスク。duplicateなし、欠損/emptyをログ。TDTのstateと乱数を再現可能に保存。
+- 各層は初めOpenのみ、0→−1/+1。層残ゼロが128未満、または当該層直近200試行中61以上の拒否（200試行揃った後）のいずれかで、その層だけ次試行から不可逆に全合法へ。30N試行完了後は未解禁層も強制解禁。全合法は物理辺を現値に依らず抽出し各辺について現値以外の2値を評価、削除±1→0、反転±1→∓1、開通0→±1。固定削除・反転割当は導入せず、全合法でBClip順位と採否が競争。解禁条件自体は新規の事前仮説。候補不足は有効m<Kの場合mのみ実測、m=0なら拒否/無更新。
+- E187 steps.pyの実装を基準にする。具体的には基底logitsからabs(margin)最小64枚を元IDで同点解決、tauは境界上限、正負2応答×受け手8（最大16suffix、全零局所変位は基準応答のみ）、既存clip式、物理辺ごと最高gainの代表1つ、stable降順、E187同様の入力順・Openの負符号先を維持。全合法のtargetは昇順2値で順序を一意化。E187のOpenでtuple最後sは新値そのもの。**E188の局所変位は w'−w** を用い、dz=入力活性×固定layer scale×(w'−w)、反転は±2。受け手delta中央値・正負別有限応答で代理gainを計算し、単なる正負対称化や8suffix化をしない。非線形近似であることを明記、TopKは実際の合法変更を独立にforward評価。入力から出力まで全層のprefix/suffix処理（特に入出力層と残差境界）をG0で検査。代理gainゼロの有効候補を一律に捨てず、マスクと「変更なし」だけを候補外にする。ゼロ変位で真に出力不変なら実測Base採択は拒否。
+- Base採択はE187 choose(): exact候補の正解純増dを第一、同点で平均margin増g、次に候補ID、小さいID優先。最大(d,g)>(0,0)の場合のみ一辺採択、その他無更新。CEは比較やcheckpoint選択用で、学習の採択式に追加しない。実測変更の合法性をcommit直前検査、コードがtargetと一致することを検算。後半に学習以外の独立trainバッチで受理候補の救済/喪失、CE/marginを事前固定頻度で監査して記録する（その試行の学習batchから隔離、過去の学習露出はあり得る、採択/停止/モデル選択には使用禁止）。各層の密度、ゼロ数、6遷移別候補/受理、拒否率、選定/実測/suffix費、受け手集中、正解数/CE/VRAM、学習曲線を保存。
+
+### 収束と判定
+- N試行ごとval 5000枚、一定の通常forward、時刻と進捗を記録。best validation CEでcheckpoint選択（同値先着）、初期と終端保存、Nごとの完全再開可能な状態保存を基本。3seed全走、途中精度でseed中止/条件変更をしない。
+- 50N後かつ全層全合法で20N以上経過しており、直近20Nにおけるbest CEの相対改善<0.001で「運用上収束」。相対改善=(bestCE(t−20N)−bestCE(t))/bestCE(t−20N)。数値ゼロの場合は事前に定義、NaN/Infは異常停止。最大240Nまたは7200秒/seedの早い方。収束条件を満たす前の上限到達=BUDGET、未収束であって精度STOPとは区別。総費用/安全停止は別扱い。予算上限を超えそうなら保存し停止。結果保存・照合後はGPU課金終了処理。
+- STEはE24-fixedと同条件（対応s0/1/2、B128、Adam lr .003、最大100epoch、従来学習率と停止規則）、同じGPU環境で再実行。比較は統一前処理、同一実効初期コード/scale、固定した学習規則・CEによるモデル選択、val 5kでの対応精度。歴史的98.30%とseed別結果も副参照。全3seed収束し、対応STEよりval平均が高く、かつ3seed中2以上精度勝利の場合精度GO。それ以外で全比較完了ならSTOP。BUDGET/不成立は未確定。3seedの差やSE/個別結果・時間/ピークVRAMも示すが、3seedのみで統計的に頑健な優位性や一般化を断言しない。全結果・checkpointを凍結後に公式testを全群1回評価し、過去使用履歴を明記。diagnosticは学習や探索に不使用。
+- ここから次に検証すべきこと：後半の正解純増/CEと再悪化、密度枯渇別の候補品質を見てB512/1024・境界比維持（E189候補）や採否改善、suffixコスト、GPUバッチ化、より深いネットワーク・別データ/小規模言語モデルへ拡張。E188前から精度・速度やLLM適用可能性は主張しない。
+
+
+## Operational decisions before any run
+
+Pilot parents 188005,188006. NumPy default_rng(1880000) permutation of the 50k historical training IDs, first 5000 audit. Train raw SHA256 ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db and labels 65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5. Save IDs, hashes and CPU fixtures before GPU work. Per seed generator [188,seed,role,index] for train cycles, layer cycles, pools, diagnostic draws (roles 0..3). Sample separate 256 train IDs once per N in the second part (first accepted after 30N in each block), excluding the current 256. Pilot has no N, so only the history-based switches apply. Equal pilot attempts use the earlier endpoint per pair. T4 first on odd pilot seed. No pilot weights carried forward.
+ 
+G0 uses initial, edited and dense fixture states (synthetic, no performance inference). IEEE FP32 logits tolerance absolute 2e-5 plus relative 2e-5. For true displacement injection only, FP32 addition order can change an A8 code. Require exact full recomputation from the modified layer with its actual matrix, trace the first differing A8 code per affected row to a half-integer within 0.002 quantizer units and preceding scaled values differing by <=0.002. Keep counts and worst errors. Reject unexplained differences. Cross-device decisions and ranking require identical discrete results, including code update. On a difference log and repeat on CPU at identical state, stop even on ambiguous ties. Do not waive failures. Stop on nonfinite scores, unexpected allocator retries/OOM, or >64 MiB growth of live allocations across repeated warmed fixtures. Fixed padded working shapes for selector and 16 suffix responses, serial exact normal forwards; no promise of zero eager temporaries. STE smoke is a separate process.
+ 
+Relative improvement at zero best CE is zero. At a complete validation boundary check convergence before 240N, but wall limit takes precedence. Budget is not evidence against accuracy. G1 feasibility uses slower of selected pilot speed and all-legal benchmark, measured validation and checkpoint overhead and 10% margin; require 50N fit for all three, plus comparator and save reserve. Include setup time and fees from rental start, stop early to retain transfer reserve. Record elapsed, memory and logs. External rental enforcement and verified GitHub archival required by operator. Historical test was previously used. Test access only after result freeze.

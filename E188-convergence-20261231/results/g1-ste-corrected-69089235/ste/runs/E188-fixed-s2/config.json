@@ -1,0 +1,9 @@
+{
+  "seed": 2,
+  "id": "E188-fixed-s2",
+  "gain": 0.5,
+  "scale_mode": "fixed",
+  "lr": 0.003,
+  "batch": 128,
+  "epochs": 100
+}
