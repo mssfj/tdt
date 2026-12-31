@@ -1,0 +1,15 @@
+0 cpu scalar [0, 8]
+0 cpu tensor [0, 8]
+0 cpu reciprocal [8, 0]
+0 cuda scalar [8, 0]
+0 cuda tensor [0, 8]
+0 cuda reciprocal [8, 0]
+first [14, 37900, True, 1, 76, 63.499996185302734, 63.50000762939453, 63.0, 64.0] 29 29
+1 cpu scalar [0, 8]
+1 cpu tensor [0, 8]
+1 cpu reciprocal [8, 0]
+1 cuda scalar [8, 0]
+1 cuda tensor [0, 8]
+1 cuda reciprocal [8, 0]
+first [14, 37900, True, 1, 76, 63.49999237060547, 63.500003814697266, 63.0, 64.0] 25 25
+allocator {'num_alloc_retries': 0, 'num_ooms': 0}

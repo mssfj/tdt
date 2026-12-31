@@ -1,0 +1,17 @@
+cpu-0 159 verified 3 repeats
+cuda-0 159 verified 3 repeats
+violations,rows,max 286 29 0.03674978
+earliest [14, 37900, True, 1, 76, 63.499996185302734, 63.50000762939453, 63.0, 64.0]
+max t gap at first flip 2.288818359375e-05
+native,codes,scales,both [[286, 29, 0.03674978017807007], [0, 0, 9.5367431640625e-07], [251, 28, 0.03844448924064636], [0, 0, 4.76837158203125e-07]]
+cpu-1 159 verified 3 repeats
+cuda-1 159 verified 3 repeats
+violations,rows,max 246 25 0.028553367
+earliest [14, 37900, True, 1, 76, 63.49999237060547, 63.500003814697266, 63.0, 64.0]
+max t gap at first flip 3.0517578125e-05
+native,codes,scales,both [[246, 25, 0.028553366661071777], [0, 0, 9.5367431640625e-07], [193, 22, 0.03909039497375488], [0, 0, 4.76837158203125e-07]]
+old archive logits ['device', 'cpu', 'recheck', 'replay']
+device same bytes as archived True
+cpu same bytes as archived True
+recheck same bytes as archived True
+replay same bytes as archived True
