@@ -1,0 +1,9 @@
+N 193198 R0 1 16.0
+N 193198 R0 2 32.0
+N 193198 R0 3 48.0
+N 193198 R0 4 64.0
+N 193198 S 2 32.0
+N 193198 S 3 48.0
+N 193198 S 4 64.0
+N 193197 R0 1 16.0
+PASS synthetic clock 64/65, rollback, thresholds, prefix and rejection 16/18

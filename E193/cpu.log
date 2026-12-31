@@ -1,0 +1,10 @@
+test_fixture (__main__.CoreTest.test_fixture) ... ok
+test_r0 (__main__.CoreTest.test_r0) ... ok
+test_resume (__main__.CoreTest.test_resume) ... ok
+test_schedule (__main__.CoreTest.test_schedule) ... ok
+test_unlock_and_tie (__main__.CoreTest.test_unlock_and_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 8.806s
+
+OK
