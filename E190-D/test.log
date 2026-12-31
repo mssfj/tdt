@@ -1,0 +1,8 @@
+test_design (__main__.Frozen.test_design) ... ok
+test_reference_and_selection (__main__.Frozen.test_reference_and_selection) ... ok
+test_thresholds (__main__.Frozen.test_thresholds) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.608s
+
+OK
