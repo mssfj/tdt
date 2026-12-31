@@ -1,0 +1,10 @@
+test_boundaries (__main__.Verification.test_boundaries) ... ok
+test_budget (__main__.Verification.test_budget) ... ok
+test_plan (__main__.Verification.test_plan) ... ok
+test_raw (__main__.Verification.test_raw) ... ok
+test_replay (__main__.Verification.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 16.627s
+
+OK
