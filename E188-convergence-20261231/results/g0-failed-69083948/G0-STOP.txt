@@ -1,0 +1,14 @@
+E188 GPU G0 — STOP
+STE グラフ確認成功 / STE smoke PASS: graph=true, reset=true, loss=2.607405662536621.
+同一状態照合失敗 / Same-state FAIL: fixtures.py:67 all6, seed 0, layer 0 (v=0, u=2), −1 → 0. Saved edge (0,0,2,0) matched proof/cpu.json.
+不一致 / Mismatch 246/2560 (9.6%), max abs 0.02855337 at (22,6), atol=rtol=2e-5.
+原因未確定。G1・学習・公式テスト未実施。 / Cause undetermined. No pilot, training or official test.
+環境 / RTX 5060 Ti, driver 595.99.02, Torch 2.10.0+cu130, CUDA runtime 13.0 (driver supports 13.2), NumPy 2.5.4 (README 2.3.5).
+凍結ソース / dot/e188-20261231 @ 98ea19179af4017c5a9ab8fcdac485e3baaa2ead
+実行コマンド / Stage commands from /workspace/tdt (separate shells, same setup)
+set -eo pipefail
+cd E188-convergence-20261231
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 OUT=/workspace/e188-results
+run188() { python -u "$PWD/run.py" "$1" --out "$OUT" 2>&1 | tee -a "$OUT/$1.log"; }
+run188 smoke
+run188 gpu
