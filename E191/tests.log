@@ -1,0 +1,9 @@
+test_design (__main__.Tests.test_design) ... ok
+test_gate_from_raw (__main__.Tests.test_gate_from_raw) ... ok
+test_ties_and_thresholds (__main__.Tests.test_ties_and_thresholds) ... ok
+test_trajectories (__main__.Tests.test_trajectories) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.849s
+
+OK
