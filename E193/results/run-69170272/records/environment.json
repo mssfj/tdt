@@ -1,0 +1,126 @@
+{
+  "smoke": false,
+  "work": [
+    [
+      193001,
+      "R0"
+    ],
+    [
+      193001,
+      "RA"
+    ],
+    [
+      193001,
+      "RB"
+    ],
+    [
+      193001,
+      "S"
+    ],
+    [
+      193002,
+      "R0"
+    ],
+    [
+      193002,
+      "RB"
+    ],
+    [
+      193002,
+      "S"
+    ],
+    [
+      193002,
+      "RA"
+    ],
+    [
+      193003,
+      "R0"
+    ],
+    [
+      193003,
+      "S"
+    ],
+    [
+      193003,
+      "RA"
+    ],
+    [
+      193003,
+      "RB"
+    ],
+    [
+      193004,
+      "R0"
+    ],
+    [
+      193004,
+      "RA"
+    ],
+    [
+      193004,
+      "RB"
+    ],
+    [
+      193004,
+      "S"
+    ],
+    [
+      193005,
+      "R0"
+    ],
+    [
+      193005,
+      "RB"
+    ],
+    [
+      193005,
+      "S"
+    ],
+    [
+      193005,
+      "RA"
+    ],
+    [
+      193006,
+      "R0"
+    ],
+    [
+      193006,
+      "S"
+    ],
+    [
+      193006,
+      "RA"
+    ],
+    [
+      193006,
+      "RB"
+    ]
+  ],
+  "hardware": {
+    "name": "NVIDIA GeForce RTX 5060 Ti",
+    "driver": "595.99.02",
+    "torch": "2.10.0+cu130",
+    "numpy": "2.5.4",
+    "cuda": "13.0",
+    "codex": "codex-cli 0.180.0"
+  },
+  "python": "3.12.15",
+  "sources": {
+    "backup.py": "d004fd53b636479879da4d6c90697d22ca7ac196effcb73a0554412ab14b9b72",
+    "engine.py": "14a7151a20162eadc5bc608cc67a85ae26c3435cff2cae4a1931793778ea598f",
+    "guard.py": "ca43b041821e87c51ad6a5e7a934d0aba5637c6accaa39ff22dd01e48c564e20",
+    "preflight.py": "7a601442c8958bf9103b352da39d16b9045c9236bfffac318e44a7448b0cb8ae",
+    "run.py": "6392f3434e5223fb15a93ddf40a94ca7e980b5852fb847e79a25a57b4c3914d7",
+    "test_ops.py": "beee6193857d1422794a95e3cbd3685106a2fe6462590eb5584a98d0bed24b51",
+    "verify.py": "92a8f8b7889c7fc7cead5dc520150a144ce6569a5242e861c8588215066b820a",
+    "src/core.py": "642fe3e52132bea55e8d25246a97d36928d952e2c5f5ba949c47106bdca39f86",
+    "src/network.py": "dfbe72488a6aa3daeb76f86081739439ac5d4895e34698f0e43db7c55fb72801",
+    "src/ordered.py": "a813563ff85ffc2cf712020bfe1acaa470bfb4764de9ed8bb3855c1b8e253da6",
+    "src/quantizer.py": "79326b61c7000e97a71ae4e7a457b9f2448455301e0176f674fd644e7f08c6b5",
+    "src/fixtures.py": "716c5050ef93c32ab531b52a43744186378f51eaae19e7d7592b20e4b6450357",
+    "src/matched.py": "5f03ba6038e9e94fe1bf6a7bf042232fda2677ea802db12474d38afc3d67deab",
+    "src/kernels.so": "ed68e9e3de1b8dc3c5710671ca378ab9baecc7508af76d94ac2c6ab820096ff5"
+  }
+}
