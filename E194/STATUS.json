@@ -1,0 +1,23 @@
+{
+  "all6": 96,
+  "legacy_max_abs": 0.02715429663658142,
+  "pilot_steps": [],
+  "audit_unit": 5.134065159999977,
+  "peak": {},
+  "torch": "2.16.0+cpu",
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "operations": "PASS mock",
+  "E71_original_run_layers": 16,
+  "cpu": "PASS",
+  "gpu": "BLOCKED_UNTIL_LIVE_PREFLIGHT",
+  "science_started": false,
+  "deep_replay": [
+    "F",
+    "S",
+    "C",
+    "width-0",
+    "width-1"
+  ],
+  "bp": "eager Adam STE CPU, differentiable sqrt shim"
+}
