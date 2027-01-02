@@ -1,0 +1,4 @@
+set -eu
+export CUDA_VISIBLE_DEVICES='' OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
+ulimit -t 1800
+python -u audit.py "$@"
