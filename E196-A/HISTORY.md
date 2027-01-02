@@ -1,0 +1,3 @@
+# mssfj 重複確認 / 4dba709dae2ee8a815214813f827b75c8fb23769
+非省略recursive treeからresults/ archive/ E194 E195と評価データ名を除きpy/md/cu/cpp/rs、さらにE195-A/audit.py、B1/model.py、B2/diag.pyのみ追加。本文1115件、全てGit blob SHA1照合。[検索記録](search.gz.b64)はbase64 -d後gzip -dc。類似度整合、局所頭の英日表記はscan.py参照。一致はE159技術報告のブロック別補助分類器未検証の記述のみ。名称違いを排除する完全証明ではない。
+E71学習則文書、train_v60_e71.py、moment_vector_engine.pyでは最終CE有限差分、候補選択、guard。E159までの感度や入力momentと、実活性の教師Gram直接最適化は別。E160経路、161–166報告と誤差補正、168–193の選抜・候補・margin・交互検証・convergence・S等は下流損失系。E167単独ファイルはtreeに見つからずcommit検索も0件、討議録の履歴に依拠。E194は指示により直接アクセスせず、既存議事録のF/S/C/P対照の記述のみ。E195の実装は最終CE近接と後段を使った自由T。検索範囲では同条件のP/M実験なし。release退避物は対象外。
