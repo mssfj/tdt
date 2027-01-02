@@ -1,0 +1,15 @@
+{
+  "decision": "STOP",
+  "reason": "gate failure",
+  "missing": [],
+  "bad": [],
+  "parity": "PASS",
+  "historical": "FAIL",
+  "scored": 0,
+  "fixture": "PASS",
+  "numpy": "2.3.5",
+  "replayed": 24,
+  "passed": 0,
+  "cpu": 6.057463859,
+  "rss_KiB": 585296
+}

@@ -1,3 +1,5 @@
+**Final outcome after authorized private restoration: [historical replay STOP](resume/README.md).** The original missing-input report follows unchanged.
+
 # E198 · mssfj · STOP at input gate
 
 The CPU diagnostic exited normally at the missing-input gate. **0/24 scored. Historical inference unavailable.** This is neither evidence of a historical GPU acceptance error nor evidence against the guard hypothesis. No learning, GPU, new candidates, original downloads, D2/Q/Vsel or official validation/test evaluations. No E199.
